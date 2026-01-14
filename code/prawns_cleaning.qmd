@@ -2,7 +2,7 @@
 title: "Prawns Cleaning Script"
 author: "Kaijage Laurian"
 format: html
-date: "2024-04-25"
+date: "2025-04-18"
 date-modified: "today"
 institute: "Mambao Coastal Community"
 toc: true
@@ -33,19 +33,171 @@ require(summarytools)
 
 ```{r import}
 
-prawns.sheet.1 = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_for_2_4.25.xlsx", sheet = 1)
+#### FORM 2 ####
 
-
-prawns.sheet.2 = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_for_2_4.25.xlsx", sheet = 2)
-
-prawns.comp = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_for_1_4.25.xlsx", sheet = 2) |> 
+prawns.sheet.1 = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_form_2_4.25.xlsx", sheet = 1) |>
+  select(date = "Tarehe",
+         data_recorder = "Jina la Mwandishi",
+         landing_site = "Bandari/Mwalo",
+         species = "Jina la Samaki",
+         id = "_id",
+         uuid = "_uuid"
+         ) |> 
   glimpse()
+
+
+prawns.sheet.2 = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_form_2_4.25.xlsx", sheet = 2) |>
+  select(tl_cm = "Urefu wa Jumla (cm) TL",
+         cl_cm = "Urefu wa kichwa (cm) CL",
+         weight_g = "Uzito (gm)",
+         sex = "Jinsia (Me/Ke/I)",
+         maturity = "Hatua ya Kukomaa (I-V)",
+         carapace_hardness = "Ugumu wa Magamba (Chagua X kama ni Laini, O kama ni Ngumu)",
+         submission__id = "_submission__id",
+         submission__uuid = "_submission__uuid") |> 
+  glimpse()
+
+#### FORM 1 ####
+
+prawns.catch = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_form_1_4.25.xlsx", sheet = 2) |> 
+  select(date = "Tarehe",
+         boat_no = "Numba ya Boti (Mfano 1, 2, n.k)",
+         vessel = "Aina ya Chombo",
+         fisher_name = "Jina la Mvvuvi",
+         fisher_age = "Umri",
+         number_per_group = "Idadi ya Wavuvi",
+         gear = "Mtego uliotumika",
+         time_out = "Muda wa Kuondoka",
+         time_back = "Muda wa Kurudi",
+         fishing_ground = "Eneo la Uvuvi",
+         type_substrate = "Aina ya chini ya Bahari",
+         landing_site = "Bandari ya kushushia",
+         weather = "Hali ya Bahari",
+         P.monodon = "Kaji", 
+         F.indicus = "Kamba weupe",
+         M.monoceros = "Brown",
+         Monobranchium.sp = "Kitumbo") |> 
+  distinct() |> 
+  mutate(village = case_when(landing_site %in% c("Muhembo","Panduka","Dahali") ~ "Pangani Mashariki",
+ landing_site %in% c("Matakani","Jasini","Buyuni","Mwinyiheri" ) ~ "Msaraza"),
+P.monodon = ifelse(is.na(P.monodon), 0, P.monodon),
+ F.indicus = ifelse(is.na(F.indicus), 0, F.indicus),
+M.monoceros = ifelse(is.na(M.monoceros), 0, M.monoceros),
+Monobranchium.sp = ifelse(is.na(Monobranchium.sp), 0, Monobranchium.sp)) |> 
+  glimpse()
+
+
 
 ```
 
-## Merging 
+## Merging for form 2
 
 ```{r merge}
-prawns.bio = merge(Prawns_data2_4.24.sheet01, prawns_data2_4.24.sheet02, by.x = c("_id", "_uuid"), by.y = c("_submission__id", "_submission__uuid"))
+
+prawns.bio = merge(prawns.sheet.1, prawns.sheet.2, by.x = c("id", "uuid"), by.y = c("submission__id", "submission__uuid")) |> 
+  select(-id,-uuid) |> 
+  distinct() |> 
+  mutate(village = case_when(landing_site %in% c("Muhembo","Magarawani") ~ "Pangani Mashariki",
+ landing_site %in% c("Matakani","Jasini" ) ~ "Msaraza")) |> 
+  glimpse()
+
+```
+# SUMMARIES 
+
+```{r summaries}
+
+prawns.catch |> 
+  dfSummary() |> 
+  print(method = "render")
+
+prawns.bio |> 
+  dfSummary() |> 
+  print(method = "render")
+
+
+```
+
+## Descriptive stats
+
+```{r}
+
+prawns.bio |> 
+  group_by(species) |>  
+  summarise(frequency = n(),
+            tl_mean = mean(tl_cm, na.rm = T),
+            cl_mean = mean(cl_cm, na.rm = T),
+            weight_mean = mean(weight_g, na.rm = T)) 
+
+```
+
+
+```{r descr}
+prawns.bio |> 
+  descr() |> 
+  print(memthod = "render")
+```
+
+
+## distribution 
+
+```{r qqline}
+
+prawns.bio |>  
+  ggplot(aes(sample = tl_cm, color = species))+
+  stat_qq()+
+  stat_qq_line()
+
+#cl
+prawns.bio |> 
+  ggplot(aes(sample = cl_cm, color = species))+
+  stat_qq()+
+  stat_qq_line()
+
+#weight
+
+prawns.bio |>  
+  ggplot(aes(sample = weight_g, color = species))+
+  stat_qq()+
+  stat_qq_line()
+
+```
+
+### Histograms
+
+```{r hist}
+
+prawns.bio |>  
+  ggplot(aes(x = tl_cm, fill = species))+
+  geom_density(alpha = 0.5)
+
+prawns.bio |> 
+  ggplot(aes(x = cl_cm, fill = species))+
+  geom_density(alpha = 0.5)
+
+prawns.bio |>  
+  ggplot(aes(x = weight_g, fill = species))+
+  geom_density(alpha = 0.5)
+```
+
+
+
+## Normality test
+
+```{r normality test}
+
+prawns.bio |> 
+  group_by(species) %$%
+  shapiro.test(x = tl_cm) |> 
+  report::report()
+
+prawns.bio |> 
+  group_by(species)%$%
+  shapiro.test(x = cl_cm) |> 
+  report::report()
+
+prawns.bio %$%
+  shapiro.test(x = weight_g) |> 
+  report::report()
+
 ```
 

@@ -1,0 +1,228 @@
+---
+title: "Prawns Plots"
+author: "Kaijage Laurian"
+format: html
+date: "2025-04-18"
+date-modified: "today"
+institute: "Mambao Coastal Community"
+toc: true
+toc-depth: 6
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+---
+
+# CPUE TREND
+
+Maybe try heatmaps
+
+```{r}
+file_path = "C:/Users/USER/Documents/prawns_tnc/results"
+```
+
+
+```{r CPUE}
+
+ggplot(species.village.cpue |>       
+  filter(species %in% c("F.indicus","P.monodon")) , aes(x = interaction(month,year), y = mean_cpue, group = species)) +
+    geom_line(aes(color = species)) +
+  geom_point(aes(color = species), size = 2) +
+  scale_x_discrete(guide = "axis_nested")+
+  labs(x = "Month and year", y = "Mean CPUE") +
+  theme_bw()+
+  facet_grid(~village)
+
+ggsave(filename = paste0(file_path,  "/species_cpue.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+
+ggplot(village.cpue , aes(x = interaction(month,year), y = mean_cpue, group = village)) +
+    geom_line(aes(color = village)) +
+  geom_point(aes(color = village), size = 2) +
+  scale_x_discrete(guide = "axis_nested")+
+  labs(x = "Month and year", y = "Mean CPUE") +
+  theme_bw()
+
+ggsave(filename = paste0(file_path,  "/village_cpue.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+# GEAR COMPO
+
+```{r blank theme}
+
+blank_theme = theme_bw()+
+  theme(
+  axis.title.x = element_blank(),
+  axis.title.y = element_blank(),
+  panel.border = element_blank(),
+  panel.grid=element_blank(),
+  axis.ticks = element_blank(),
+  plot.title=element_text(size=14, face="bold")
+  )
+
+```
+
+
+
+
+```{r gear}
+
+PieDonut(gear.comp, aes(gear, village, count = gear_counts), 
+          title = "Gear Composition per Location (%)",
+          donutLabelSize = 2.7, pieLabelSize = 2.6,ratioByGroup = FALSE,start=2*pi/2,labelpositionThreshold=1, r0 = 0.45, r1 = 0.9)
+
+require(scales)
+
+ggplot(data = gear.comp, aes(x="", y=gear_percent, fill=gear))+
+geom_bar(width = 1, stat = "identity")+
+  coord_polar("y", start=0)+ 
+  scale_fill_brewer("Blues") + blank_theme +
+  theme(axis.text.x=element_blank())+
+  geom_text(aes(y = gear_percent/2 + c(0, cumsum(gear_percent)[-length(gear_percent)]), 
+                label = percent(gear_percent/100)), size=5)
+
+
+ggplot(data = gear.comp, aes(x = village, y = gear_percent, , fill = gear))+
+  geom_bar(stat = "identity", position = "fill", color = "black")+
+  labs(x = "Village", y = "Proportion)" )+
+  scale_color_manual(values = c("#0a7d9a", "#b44f18"))+
+  scale_fill_manual(values = c("#0a7d9a", "#b44f18" ))+
+  theme(axis.text.x = element_text(angle = 90, hjust = 1, face = "bold"),
+        axis.text.y = element_text(size = 12, face = "bold"),
+        axis.title = element_text(size = 14, face = "bold")
+        )+
+  theme_bw()
+
+
+```
+
+# SEX COMPOSITION 
+
+```{r sex comp}
+
+# this is an ineractive plot vicible in r
+
+PieDonut(sex.comp, aes(sex, village, count = sex_counts), 
+          title = "Gear Composition per Location (%)",
+          donutLabelSize = 2.7, pieLabelSize = 2.6,ratioByGroup = FALSE,start=2*pi/2,labelpositionThreshold=1, r0 = 0.45, r1 = 0.9)
+
+
+ggplot(data = sex.comp, aes(x="", y=sex_percent, fill=sex))+
+geom_bar(width = 1, stat = "identity")+
+  coord_polar("y", start=0)+ 
+  scale_fill_brewer("Blues") + 
+  theme(axis.text.x=element_blank())+
+  blank_theme+
+  geom_text(aes(y = sex_percent/5+ c(0, cumsum(sex_percent)[-length(sex_percent)]), 
+                label = percent(sex_percent/100)), size=5)+
+  facet_grid(~ village)
+
+ggplot(data = sex.comp, aes(village,  sex_percent, , fill = sex))+
+  geom_bar(stat = "identity", position = "fill", color = "black")+
+  labs(x = "Village", y = "Proportion" )+
+  scale_color_manual(values = c("#0a7d9a", "#d6c300"))+
+  scale_fill_manual(values = c("#0a7d9a", "#d6c300" ))+
+  theme(axis.text.x = element_text(angle = 90, hjust = 1, face = "bold"),
+        axis.text.y = element_text(size = 12, face = "bold"),
+        axis.title = element_text(size = 14, face = "bold")
+        )+
+  theme_bw()
+
+ggsave(filename = paste0(file_path,  "/sex_proportion.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+# HARDNESS COMP
+
+```{r hardness}
+
+PieDonut(hardness.comp, aes(carapace_hardness,  count = hardnes_counts), 
+          title = "Gear Composition per Location (%)",
+          donutLabelSize = 2.7, pieLabelSize = 2.6,ratioByGroup = FALSE,start=2*pi/2,labelpositionThreshold=1, r0 = 0.45, r1 = 0.9)
+
+```
+
+# MATURITY LEVEL 
+
+## Composition
+
+```{r maturity}
+
+ggplot(data = maturity.level, aes(interaction(month, year),  freq, , fill = maturity))+
+  geom_bar(stat = "identity", position = "fill", color = "black")+
+  scale_x_discrete(guide = "axis_nested")+
+  labs(x = "Date", y = "Proportion" )+
+  scale_color_manual(values = c("#0a7d9a", "#b44f18", "#169674", "#d6c300", "purple", "orange"))+
+  scale_fill_manual(values = c("#0a7d9a", "#b44f18", "#169674", "#d6c300", "purple", "orange"))+
+  facet_grid(species ~ village)+
+  theme(axis.text.x = element_text(angle = 90, hjust = 1, face = "bold"),
+        axis.text.y = element_text(size = 12, face = "bold"),
+        axis.title = element_text(size = 14, face = "bold")
+        )+
+  theme_bw()
+
+#ggsave(filename = paste0(file_path,  "/maturity.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+
+```
+## Weight, Length and CL VS Maturity
+
+```{r}
+
+  ggplot(data = prawns.bio |> 
+           filter(sex == "Ke"),aes(x = maturity, y = tl_cm))+
+  geom_boxplot(fill = "violet", color = "black", size = .3)+
+  facet_grid(village~species)
+
+ggsave(filename = paste0(file_path,  "/maturity_tl.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+
+  ggplot(data = prawns.bio |> 
+           filter(sex == "Ke"),aes(x = maturity, y = cl_cm))+
+  geom_boxplot(fill = "aquamarine3", color = "black", size = .3)+
+  facet_grid(village~species)
+  
+  ggsave(filename = paste0(file_path,  "/maturity_cl.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+  
+  ggplot(data = prawns.bio |> 
+           filter(sex == "Ke"),aes(x = maturity, y = weight_g))+
+  geom_boxplot(fill = "orangered", color = "black", size = .3)+
+  facet_grid(village~species)
+  
+  ggsave(filename = paste0(file_path,  "/maturity_weight.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+  
+```
+
+
+# LWR
+
+## cl-w
+
+```{r cl-w}
+
+ggplot(data = cl.w.rln, aes(x = cl_cm, y = weight_g)) +
+  geom_point() +
+  scale_x_continuous(trans = scales::log10_trans(), name = "Carapace length (cm)")+
+  scale_y_continuous(trans = scales::log10_trans(), name = "Weight (gram)")+
+  geom_smooth(method = "lm", se = FALSE)+
+  ggpmisc::stat_correlation()+
+  theme_bw()+
+  facet_grid(species~village)
+
+ggsave(filename = paste0(file_path,  "/clw.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+```
+
+## tl-w
+
+```{r tl-w}
+
+ggplot(data = tl.w.rln, aes(x = tl_cm, y = weight_g)) +
+  geom_point() +
+  scale_x_continuous(trans = scales::log10_trans(), name = "Total length (cm)")+
+  scale_y_continuous(trans = scales::log10_trans(), name = "Weight (gram)")+
+  geom_smooth(method = "lm", se = FALSE)+
+  ggpmisc::stat_correlation()+
+  theme_bw()+
+  facet_grid(species~village)
+
+```
+

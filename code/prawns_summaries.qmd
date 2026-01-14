@@ -1,0 +1,150 @@
+---
+title: "Prawns Summaries"
+author: "Kaijage Laurian"
+format: html
+date: "2025-04-18"
+date-modified: "today"
+institute: "Mambao Coastal Community"
+toc: true
+toc-depth: 6
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+---
+# INTRO 
+
+Time trend of cpue
+cpue per fishing ground
+cpue per gear
+number of gear used
+species composition
+sex composition
+LW relationship
+maturity level composition
+size class composition
+
+# CPUE
+## CPUE per site
+
+```{r cpue}
+
+species.catch = prawns.catch |>
+  select(village, date,boat_no,number_per_group,fishing_ground,gear,P.monodon,F.indicus,M.monoceros,Monobranchium.sp ) |> 
+  pivot_longer(cols = c( P.monodon,F.indicus,M.monoceros,Monobranchium.sp), names_to = "species", values_to = "weight_g") |> 
+  mutate(cpue = weight_g / number_per_group,
+         month = lubridate::month(date, label = TRUE),
+         year = lubridate::year(date)) |>  
+  glimpse()
+
+
+species.village.cpue = species.catch |> 
+  group_by(month, year,village, species) |> 
+  summarise(mean_cpue = mean(cpue))  
+
+village.cpue = species.catch |> 
+  group_by(month, year,village) |>
+  summarise(mean_cpue = mean(cpue))
+    
+
+```
+## CPUE per fishing ground
+
+```{r}
+
+fground.cpue = species.catch |> 
+    group_by(date,fishing_ground, species) |> 
+  summarise(mean_cpue = median(cpue)) |> 
+  mutate(month = lubridate::month(date, label = TRUE),
+         year = lubridate::year(date))
+  
+```
+## CPUE per gear 
+
+```{r gear cpue}
+
+gear.cpue = species.catch |> 
+    group_by(date,gear, species) |> 
+  summarise(mean_cpue = median(cpue)) |> 
+  mutate(month = lubridate::month(date, label = TRUE),
+         year = lubridate::year(date))
+
+```
+# LWR
+
+## CL-W
+
+```{r lwr}
+
+cl.w.rln = prawns.bio |> 
+  select(village, species,cl_cm,weight_g) |> 
+  print()
+
+
+```
+
+## TL-W 
+
+```{r tl-w}
+
+tl.w.rln = prawns.bio |> 
+  select(village, species,tl_cm,weight_g,village) |> 
+  print()
+
+```
+
+# GEAR COMPOSITION
+
+```{r gear comp}
+
+gear.comp = prawns.catch |> 
+  select(village,gear) |> 
+  group_by(village,gear) |> 
+    summarize(gear_counts = n()) |> 
+  mutate(gear_percent = (gear_counts/sum(gear_counts))*100) |>  
+  print()
+
+```
+
+# SEX COMPOSITION
+
+```{r sex comp}
+
+sex.comp = prawns.bio |> 
+  select(village,sex) |> 
+  group_by(village,sex) |> 
+    summarize(sex_counts = n()) |> 
+  mutate(sex_percent = (sex_counts/sum(sex_counts))*100) |>  
+  print()
+
+```
+# HARDNESS
+
+```{r hardnes}
+
+hardness.comp = prawns.bio |> 
+  select(village,carapace_hardness,species) |> 
+  group_by(village,carapace_hardness,species) |> 
+    summarize(hardnes_counts = n()) |> 
+  mutate(gear_percent = (hardnes_counts/sum(hardnes_counts))*100) |>
+  print()
+
+```
+
+# MATURITY LEVELS
+
+```{r maturity}
+
+maturity.level = prawns.bio |> 
+  select(village,species,maturity, date, sex ) |> 
+  filter(sex == "Ke") |> 
+    mutate(month = lubridate::month(date, label = TRUE),
+         year = lubridate::year(date)) |> 
+  group_by(village,species,maturity, month, year ) |> 
+  summarise(freq = n()) |> 
+  print()
+
+
+```
+

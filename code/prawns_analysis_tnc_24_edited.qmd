@@ -744,6 +744,7 @@ cpue_trend_data_entry
 ```
 
 #species catch trends 
+
 ```{r}
 prawns_species = prawns_catch |>
   select(Shehia, Fisher_number, Date, Month,  Landing_site , Number_per_group, Fishing_ground, Habitat , Weather, Method,  `P_monodon_(Kaji)`, `F_indicus_(Weupe)`, `M_monoceros_(Dura)`, `Monobranchium_(Kitumbo)` ) 

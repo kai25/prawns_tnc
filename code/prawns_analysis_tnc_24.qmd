@@ -226,17 +226,7 @@ prawns %$%
 
 ```{r}
 
-prawns |>  
-  ggplot(aes(x = tl_cm, fill = species))+
-  geom_density(alpha = 0.5)
 
-prawns |> 
-  ggplot(aes(x = cl_cm, fill = species))+
-  geom_density(alpha = 0.5)
-
-prawns |>  
-  ggplot(aes(x = weight_g, fill = species))+
-  geom_density(alpha = 0.5)
 
 ```
 
