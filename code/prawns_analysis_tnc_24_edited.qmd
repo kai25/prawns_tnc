@@ -1,0 +1,802 @@
+---
+title: "Prawns Analysis_ TNC_MWAMBAO_2024"
+format: html
+author: "Kaijage Laurian"
+date: "2024-04-25"
+date-modified: "today"
+institute: "Mambao Coastal Community"
+toc: true
+toc-depth: 6
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+bibliography: myref.bib
+---
+#insatlling packages and libraries
+```{r}
+
+require(tidyverse)
+require(readxl)
+#require(writexl)
+#require(openxlsx)
+require(skimr)
+require(ggh4x)
+#require(magrittr)
+require(descriptr)
+require(report)
+require(webr)
+```
+
+# BASIC ANALYSIS FORM 1 
+
+CPUE = catch per fisher per day
+Species composition
+Total landing 
+Spatial distribution of general species per fishing ground
+also per habitat
+average time spent in fishing activity 
+frequency of visit
+CPUE PER FISHING GROUND
+
+# BASIC ANALYSIS FORM 2
+
+Size class per species using CL
+Sex composition per species 
+Maturity level 
+?age at maturity 
+LW
+Growth pattern using hardness 
+Spawning potential ratio 
+
+
+#data from kobo
+
+## merging and cleaning 
+
+Data was merged in R and later exported to excel for initial cleaning.
+Unnecessary columns were removed 
+Length and weight were checked to validate them 
+This was done by Recorders name, Species wise, etc
+
+After data is imported back to R for exploration 
+```{r merge data}
+
+Prawns_data2_4.24.sheet01 = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_form_2_7.24.xlsx", sheet = 1)
+
+
+prawns_data2_4.24.sheet02 = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_form_2_7.24.xlsx", sheet = 2)
+
+prawns_individual = merge(Prawns_data2_4.24.sheet01, prawns_data2_4.24.sheet02, by.x = c("_id", "_uuid"), by.y = c("_submission__id", "_submission__uuid"))
+
+prawns_individual
+
+write.csv(prawns_individual, "prawns_individual_3.csv")
+```
+
+# R data cleaning and exploration 
+
+
+```{r explore}
+
+prawns = read.csv("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_individual_2.csv") |> 
+  janitor::clean_names() 
+
+
+prawns |> 
+  glimpse() 
+
+prawns = prawns |> 
+  distinct()
+
+prawns |> 
+  summary()
+
+```
+# trying to see what we can do about the data 
+
+```{r}
+
+#Renaming 
+
+prawns = prawns |> 
+  rename(date = 1,
+         recorder = 2,
+         landing_site = 3,
+         species = 4,
+         tl_cm = 5,
+         cl_cm = 6,
+         weight_g = 7,
+         sex = 8,
+         maturity_level = 9,
+         carapace_hard = 10) |> 
+  filter(!species == "Dura") |> 
+  mutate(date = as.Date(date))
+  
+
+# prawns = prawns |> 
+#   mutate(sex = str_replace(string = sex, pattern = "I", "Ke"))
+
+prawns |> 
+  glimpse()
+ 
+
+prawns = prawns |> 
+  mutate(location = if_else(landing_site %in% c("Matakani", "Jasini"), "Msaraza", "P_Mashariki"), .after = landing_site)
+
+```
+
+## exploration
+
+```{r}
+prawns |> 
+  group_by(species) |> 
+  #filter(!species == "Dura") |> 
+  summarise(frequency = n(),
+            tl_mean = mean(tl_cm, na.rm = T),
+            cl_mean = mean(cl_cm, na.rm = T),
+            weight_mean = mean(weight_g, na.rm = T)) 
+```
+
+## box ploting 
+
+```{r distribution}
+
+require(cowplot)
+#total length
+box_tl = ggplot(prawns, aes(x = species, y = tl_cm))+
+  geom_boxplot()
+
+
+# Calculate boxplot statistics for a specific column
+# boxplot_stats <- boxplot.stats(prawns$tl_cm)
+
+# Extract outliers
+# boxplot_stats$out
+
+#carpus length
+box_cl = ggplot(prawns, aes(x = species, y = cl_cm))+
+  geom_boxplot()
+
+# Calculate boxplot statistics for a specific column
+# boxplot_stats <- boxplot.stats(prawns$cl_cm)
+
+# Extract outliers
+# boxplot_stats$out
+
+#weight 
+box_weight = ggplot(prawns, aes(x = species, y = weight_g))+
+  geom_boxplot()
+
+# Calculate boxplot statistics for a specific column
+# boxplot_stats <- boxplot.stats(prawns$weight_g)
+# boxplot_stats
+# # Extract outliers
+# boxplot_stats$out
+
+box_LW = plot_grid(box_cl, box_tl,box_weight, labels = "AUTO")
+
+file_path = "C:/Users/USER/Documents/prawns_tnc/results/"
+
+ggsave(filename = paste0(file_path, "/box_LW.jpg"), plot = box_LW, width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+# Checking normality 
+
+```{r}
+
+#tl
+
+tl_qqline = prawns |>  
+  ggplot(aes(sample = tl_cm, color = species))+
+  stat_qq()+
+  stat_qq_line()
+
+#cl
+cl_qqline = prawns |> 
+  #filter(!species == "Dura") |> 
+  ggplot(aes(sample = cl_cm, color = species))+
+  stat_qq()+
+  stat_qq_line()
+
+#weight
+
+weight_qqline = prawns |> 
+  #filter(!species == "Dura") |> 
+  ggplot(aes(sample = weight_g, color = species))+
+  stat_qq()+
+  stat_qq_line()
+
+qqline_LW = plot_grid(tl_qqline, cl_qqline,weight_qqline, labels = "AUTO")
+
+
+ggsave(filename = paste0(file_path, "/qqline_LW.jpg"), plot = qqline_LW, width = 10, height = 6, units = "in", dpi = 300)
+
+
+```
+## shapiro test for normality
+
+```{r shapiro}
+
+# prawns |> 
+#   group_by(species) %$%
+#   shapiro.test(x = tl_cm) |> 
+#   report::report()
+# 
+# prawns %$%
+#   shapiro.test(x = cl_cm) |> 
+#   report::report()
+# 
+# prawns %$%
+#   shapiro.test(x = weight_g) |> 
+#   report::report()
+
+```
+
+## histogram
+
+```{r}
+
+prawns |>  
+  ggplot(aes(x = tl_cm, fill = species))+
+  geom_density(alpha = 0.5)
+
+prawns |> 
+  ggplot(aes(x = cl_cm, fill = species))+
+  geom_density(alpha = 0.5)
+
+prawns |>  
+  ggplot(aes(x = weight_g, fill = species))+
+  geom_density(alpha = 0.5)
+
+```
+
+
+# LW RELATIONSHIPS 
+
+```{r}
+
+cl_weight_rln = prawns |>  
+  ggplot( aes(x = cl_cm, y = weight_g, color = species)) +
+  geom_point() +
+  scale_x_continuous(trans = scales::log10_trans(), name = "Total length (cm)")+
+  scale_y_continuous(trans = scales::log10_trans(), name = "Weight (gram)")+
+  geom_smooth(method = "lm", se = FALSE)+
+  ggpmisc::stat_correlation()+
+  theme(legend.position = c(.85,.3))
+
+
+ggsave(filename = paste0(file_path, "/cl_weight_rln.jpg"), plot = cl_weight_rln, width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+
+
+```{r}
+mashariki_cl_weight = prawns_mashariki |> 
+  ggplot( aes(x = cl_mm, y = weight_g, color = species)) +
+  geom_point() +
+  scale_x_continuous(trans = scales::log10_trans(), name = "Total length (cm)")+
+  scale_y_continuous(trans = scales::log10_trans(), name = "Weight (gram)")+
+  geom_smooth(method = "lm", se = FALSE)+
+  ggpmisc::stat_correlation()+
+  theme(legend.position = c(.85,.3))
+
+
+msaraza_cl_weight = prawns_msaraza |>  
+  ggplot( aes(x = cl_mm, y = weight_g, color = species)) +
+  geom_point() +
+  scale_x_continuous(trans = scales::log10_trans(), name = "Total length (cm)")+
+  scale_y_continuous(trans = scales::log10_trans(), name = "Weight (gram)")+
+  geom_smooth(method = "lm", se = FALSE)+
+  ggpmisc::stat_correlation()+
+  theme(legend.position = c(.85,.3))
+
+seperate_village_LW = plot_grid(mashariki_cl_weight, msaraza_cl_weight, labels = "AUTO")
+
+
+ggsave(filename = paste0(file_path, "/seperate_village_LW.jpg"), plot = seperate_village_LW, width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+## separate different recorders and draw their box plot per species per site to see who b rings about more outliers 
+
+```{r recorders charts}
+
+prawns |> 
+  ggplot(aes(x = species, y = tl_cm))+
+  geom_boxplot()+
+  facet_grid(location~recorder)
+
+prawns |> 
+  ggplot(aes(x = species, y = cl_cm))+
+  geom_boxplot()+
+  facet_grid(location~recorder)
+
+prawns |> 
+  ggplot(aes(x = species, y = weight_g))+
+  geom_boxplot()+
+  facet_grid(location~recorder)
+
+```
+
+# box plots of maturity levels 
+
+```{r}
+maturity_tl = prawns |> 
+  ggplot(aes(x = maturity_level, y = tl_cm))+
+  geom_boxplot()+
+  facet_grid(location~species)
+
+maturity_cl = prawns |> 
+  ggplot(aes(x = maturity_level, y = cl_cm))+
+  geom_boxplot()+
+  facet_grid(location~species)
+
+maturity_weight = prawns |> 
+  ggplot(aes(x = maturity_level, y = weight_g))+
+  geom_boxplot()+
+  facet_grid(location~species)
+
+maturity_LW = plot_grid(maturity_tl, maturity_cl,maturity_weight, labels = "AUTO")
+
+
+ggsave(filename = paste0(file_path, "/maturity_LW.jpg"), plot = maturity_LW, width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+# Size class per species using CL
+## Sex composition per species
+
+
+```{r filtering site data}
+
+
+prawns_msaraza = prawns |> 
+  filter(location == "Msaraza") |> 
+  mutate(cl_mm = cl_cm*10,
+         tl_mm = tl_cm*10,
+        year_month = format(date, "%Y-%m"),
+        year = lubridate::year(date),
+    month = lubridate ::month(date, label = TRUE)
+    )
+
+
+prawns_mashariki = prawns |> 
+  filter(location == "P_Mashariki") |> 
+  mutate(cl_mm = cl_cm*10,
+         tl_mm = tl_cm*10,
+          year_month = format(date, "%Y-%m"),
+         year = lubridate::year(date),
+    month = lubridate ::month(date, label = TRUE)
+    )
+
+prawns_mashariki
+prawns_msaraza
+
+```
+
+# drawing size classes per species per year 
+
+```{r size class}
+
+# Create a histogram with 2.5 mm interval size classes
+classsize_msaraza = ggplot(prawns_msaraza, aes(x = cl_mm)) +
+  geom_histogram(binwidth = 2.5, color = "black", fill = "blue") +  # Set binwidth to 2.5
+  scale_x_continuous(breaks = seq(floor(min(prawns_msaraza$cl_mm)), ceiling(max(prawns_msaraza$cl_mm)), by = 2.5)) +
+  facet_grid(month~species, scale = "free_y")+
+  labs(x = "Carpus length (mm)", y = "Count", title = "Size Classes with 2.5 mm Intervals Msaraza") +
+  theme_minimal()
+
+
+classsize_mashariki = ggplot(prawns_mashariki, aes(x = cl_mm)) +
+  geom_histogram(binwidth = 2.5, color = "black", fill = "firebrick") +  # Set binwidth to 2.5
+  scale_x_continuous(breaks = seq(floor(min(prawns_mashariki$cl_mm)), ceiling(max(prawns_mashariki$cl_mm)), by = 2.5)) +
+  facet_grid(month~species, scales = "free_y")+
+  labs(x = "Carpus length (mm)", y = "Count", title = "Size Classes with 2.5 mm Intervals Mashariki") +
+  theme_minimal()+
+  theme(axis.text.x = element_text(angle = 90, hjust = 1, face = "bold")
+  )
+
+classsize = plot_grid(classsize_mashariki, classsize_msaraza, labels = "AUTO")
+
+
+ggsave(filename = paste0(file_path, "/classsize_mashariki.jpg"), plot = classsize_mashariki, width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+# sex composition 
+
+```{r sex composition}
+
+
+sex_compo = prawns |>  
+  group_by(location, sex) |>  
+  summarise(N = n(),.groups = "drop")
+
+PieDonut(sex_compo, aes(sex, location, count = N), 
+          title = "Sex Composition per Location (%)",
+          donutLabelSize = 2.7, pieLabelSize = 2.6,ratioByGroup = FALSE,start=2*pi/2,labelpositionThreshold=1, r0 = 0.45, r1 = 0.9
+          )
+
+
+ggsave(filename = paste0(file_path, "/donutLabelSize.jpg"), width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+# sex composition per month
+
+```{r subseting data}
+
+sex_mashariki = prawns_mashariki |> 
+  group_by(species,sex, month, year ) |> 
+  summarise(freq = n()) |> 
+  ggplot(aes(interaction(month,year),  freq, , fill = sex))+
+  geom_bar(stat = "identity", position = "fill")+
+  labs(x = "Date", y = "Percentage (%)" )+
+  scale_x_discrete(guide = "axis_nested")+
+  scale_color_manual(values = c("#0a7d9a", "#b44f18"))+
+  scale_fill_manual(values = c("#0a7d9a", "#b44f18"))+
+  facet_wrap(~species)+
+  theme(axis.text.x = element_text(angle = 90, hjust = 1, face = "bold"),
+        axis.text.y = element_text(size = 12, face = "bold"),
+        axis.title = element_text(size = 14, face = "bold")
+        )
+
+
+
+sex_msaraza = prawns_msaraza |> 
+  group_by(species,sex, month, year ) |> 
+  summarise(freq = n()) |> 
+  ggplot(aes(interaction(month,year), y = freq, , fill = sex))+
+  geom_bar(stat = "identity", position = "fill")+
+  labs(x = "Date", y = "Percentage (%)" )+
+  scale_x_discrete(guide = "axis_nested")+
+  scale_color_manual(values  = c("#0a7d9a", "#b44f18"))+
+  scale_fill_manual(values = c("#0a7d9a", "#b44f18"))+
+  facet_wrap(~species)+
+  theme(axis.text.x = element_text(size = 12, angle = 90, hjust = 1, face = "bold"),
+        axis.text.y = element_text(size = 12, face = "bold"),
+        axis.title = element_text(size = 14, face = "bold"))
+
+sex_general  = plot_grid(sex_mashariki, sex_msaraza, labels = "AUTO")
+
+
+ggsave(filename = paste0(file_path, "/sex_general.jpg"), plot = sex_general, width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+# Maturity
+
+```{r maturity stacked}
+
+
+maturity_level_mashariki = prawns_mashariki |> 
+  filter(sex == "Ke") |> 
+  group_by(species,maturity_level, month, year ) |> 
+  summarise(freq = n()) |> 
+  ggplot(aes(interaction(month, year),  freq, , fill = maturity_level))+
+  geom_bar(stat = "identity", position = "fill")+
+  scale_x_discrete(guide = "axis_nested")+
+  labs(x = "Date", y = "Frequency (%)" )+
+  scale_color_manual(values = c("#0a7d9a", "#b44f18", "#169674", "#d6c300", "purple", "white"))+
+  scale_fill_manual(values = c("#0a7d9a", "#b44f18", "#169674", "#d6c300", "purple", "white"))+
+  facet_wrap(~species)+
+  theme(axis.text.x = element_text(angle = 90, hjust = 1, face = "bold"),
+        axis.text.y = element_text(size = 12, face = "bold"),
+        axis.title = element_text(size = 14, face = "bold")
+        )
+
+
+maturity_levels_msaraza = prawns_msaraza |> 
+  filter(sex == "Ke") |> 
+  group_by(species,maturity_level, month, year ) |> 
+  summarise(freq = n()) |> 
+  ggplot(aes(x = interaction(month,year), y = freq, , fill = maturity_level))+
+  geom_bar(stat = "identity", position = "fill")+
+  scale_x_discrete(guide = "axis_nested")+
+  labs(x = "Date", y = "Frequency (%)")+
+  scale_color_manual(values  = c("#0a7d9a", "#b44f18", "#169674", "#d6c300", "purple", "white"))+
+  scale_fill_manual(values = c("#0a7d9a", "#b44f18", "#169674", "#d6c300", "purple", "white"))+
+  facet_wrap(~species)+
+  theme(axis.text.x = element_text(angle = 90, hjust = 1, face = "bold"),
+        axis.text.y = element_text(size = 12, face = "bold"),
+        axis.title = element_text(size = 14, face = "bold")
+        )
+
+maturity_level = plot_grid(maturity_level_mashariki, maturity_levels_msaraza, labels = "AUTO")
+ maturity_level
+
+ggsave(filename = paste0(file_path, "/maturity_level.jpg"), plot = maturity_level, width = 10, height = 6, units = "in", dpi = 300)  
+
+```
+
+
+
+# initial analysis
+
+```{r}
+# 
+# # Check the structure of the merged data frame
+# str(prawns_landings)
+# prawns_landings %>% glimpse()
+# 
+# # Write the merged data frame to a new Excel file
+# write.xlsx(prawns_landings, "C:/Users/USER/Documents/prawns_tnc/dataa/prawns_landings.xlsx", row.names = FALSE)
+
+prawns_landings = read_csv("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_landings_edit.csv")
+
+unique(prawns_landings$`Jinsia (Me/Ke/I)`)
+
+sex_proprtion = prawns_landings |> 
+  group_by(`Jinsia (Me/Ke/I)`, `Bandari/Mwalo`) |> 
+  summarise(N = n())
+
+
+
+# Assuming 'sex_proportion' is your summarized dataframe
+
+# Create a stacked bar graph
+ggplot(sex_proprtion, aes(x = `Bandari/Mwalo`, y = N, fill = `Jinsia (Me/Ke/I)`)) +
+  geom_bar(stat = "identity", position = "dodge") +
+  labs(x = "Bandari/Mwalo", y = "Count", fill = "Jinsia") +
+  ggtitle("Counts of Jinsia by Bandari/Mwalo") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+
+maturity_levels = prawns_landings |> 
+  group_by(`Jina la Samaki`, `Hatua ya Kukomaa (I-V)`,Tarehe,`Bandari/Mwalo`) |> 
+   filter(`Jinsia (Me/Ke/I)` == "Ke") |> 
+    summarise(Count = n())
+
+maturity_levels$Month <- month(maturity_levels$Tarehe, label = TRUE)
+
+maturity_levels <- maturity_levels %>%
+  mutate(Shehia = case_when(
+    `Bandari/Mwalo` %in% c("Muhembo", "Mkoma", "Magarawani", "Panduka" ) ~ "Muhembo",
+    `Bandari/Mwalo` %in% c("Matakani", "Jasini") ~ "Matakani",
+    TRUE ~ "Other"
+  ))
+
+maturity_level_kobo = ggplot(maturity_levels, aes(x = Month, y = Count, fill =  `Hatua ya Kukomaa (I-V)`)) +
+  geom_bar(stat = "identity") +
+  labs(x = "Date", y = "Count", fill = "Maturity") +
+  facet_wrap(~ `Jina la Samaki`+ Shehia)
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+  
+maturity_level_kobo  
+file_path = "C:/Users/USER/Documents/prawns_tnc/results"
+
+# save image 
+#ggsave(filename = paste0(file_path,  "/maturity_level_kobo.pdf"), plot = maturity_level_kobo, width = 10, height = 6, units = "in", dpi = 300)
+
+
+
+unique(prawns_landings$`Bandari/Mwalo`)
+
+
+```
+
+#kobo total catch 
+```{r}
+prawns_catch1 = read_csv("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_kobo1.csv")
+
+prawns_catch1 |> glimpse()
+
+# Calculate CPUE for each catch
+prawns_catch1 <- prawns_catch1 %>%
+  mutate(CPUE = uzito_wa_jumla / Idadi_ya_Wavuvi) |> 
+  filter(CPUE !=0)
+
+prawns_catch1 |> 
+  pull(CPUE) |> 
+  median()
+
+summary(prawns_catch1)
+
+#check distribution
+ggplot(prawns_catch1, aes(x = CPUE))+
+  geom_histogram()
+
+prawns_catch1$Month <- month(prawns_catch1$Tarehe, label = TRUE)
+
+# Aggregate CPUE values by month
+cpue1 <- prawns_catch1 %>%
+  group_by(Month) %>%
+  summarise(mean_CPUE = median(CPUE))
+
+
+
+
+# Convert the 'Months' column to a factor with the desired order
+cpue1 <- cpue1 %>%
+  mutate(Month = factor(Month, levels = month_order))
+
+
+# Visualize CPUE trends
+cpue_trend_kobo = ggplot(cpue1, aes(x = Month, y = mean_CPUE, group = 1)) +
+  geom_line() +
+  labs(x = "Month", y = "Mean CPUE", title = "CPUE Trends Over Time") +
+  theme_minimal()
+
+cpue_trend_kobo
+
+
+# save image 
+#ggsave(filename = paste0(file_path, "/cpue_trend_kobo.pdf"), plot = cpue_trend_kobo, width = 10, height = 6, units = "in", dpi = 300)
+
+
+```
+
+#species trend for kobo form
+```{r}
+#prawns_species1 = prawns_catch1 |>
+ # select(Shehia, Fisher_number, Date, Month,  Landing_site , Number_per_group, Fishing_ground, Habitat , Weather, Method, Kaji, Kamba_weupe, Dura, Kitumbo ) 
+
+#transform species individual columns to rows 
+prawns_species1 = prawns_catch1 |> 
+  pivot_longer(cols = c(Kaji, Kamba_weupe, Dura, Kitumbo), names_to = "species", values_to = "catch")
+
+# Calculate CPUE for each species 
+prawns_species1 <- prawns_species1 %>%
+  mutate(CPUE = catch / Idadi_ya_Wavuvi) |> 
+  filter(CPUE !=0)
+
+
+# Aggregate CPUE values by month and species
+cpue_species1 <- prawns_species1 %>%
+  group_by(Month, species) %>%
+  summarise(mean_CPUE = median(CPUE))
+
+
+# Visualize CPUE trends
+cpue_trend_species_kobo = ggplot(cpue_species1, aes(x = Month, y = mean_CPUE, group = species)) +
+  geom_line(aes( color = species)) +
+  labs(x = "Month", y = "Mean CPUE", title = "CPUE Trends Over Time") +
+  theme_minimal()
+
+cpue_trend_species_kobo
+
+# save image 
+#ggsave(filename = paste0(file_path, "/cpue_trend_species_kobo.pdf"), plot = cpue_trend_species_kobo, width = 10, height = 6, units = "in", dpi = 300)
+
+```
+
+#DATA ENTRY DF
+
+```{r}
+prawns_catch =  read_csv("C:/Users/USER/Documents/prawns_tnc/dataa/Prawns_tnc.csv")
+prawns_catch %>% glimpse()
+str(prawns_catch)
+summary(prawns_catch)
+prawns_analysis %>% skim()
+
+prawns_total_catch <- prawns_catch %>% 
+  select(Shehia, Fisher_number, Date,Day, Month,  Landing_site , Number_per_group, Fishing_ground, Habitat , Weather, Method, Total_weight)
+
+#, `P_monodon_(Kaji)`, `F_indicus_(Weupe)`, `M_monoceros_(Dura)`, `Monobranchium_(Kitumbo)` ) 
+
+prawns_total_catch$Shehia <- as.factor(prawns_total_catch$Shehia)
+prawns_total_catch$Fisher_number <- as.factor(prawns_total_catch$Fisher_number)
+prawns_total_catch$Date <- as.Date(prawns_total_catch$Date)
+prawns_total_catch$Landing_site <- as.factor(prawns_total_catch$Landing_site )
+prawns_total_catch$Number_per_group <- as.numeric(prawns_total_catch$Number_per_group)
+prawns_total_catch$Fishing_ground <- as.factor(prawns_total_catch$Fishing_ground)
+prawns_total_catch$Method <- as.factor(prawns_total_catch$Method)
+prawns_total_catch$Total_weight <- as.numeric(prawns_total_catch$Total_weight)
+prawns_total_catch$Habitat <- as.factor(prawns_total_catch$Habitat)
+# prawns_analysis$`P_monodon_(Kaji)`<- as.numeric(prawns_analysis$`P_monodon_(Kaji)`)
+# prawns_analysis$`F_indicus_(Weupe)`<- as.numeric(prawns_analysis$`F_indicus_(Weupe)`)
+# prawns_analysis$`M_monoceros_(Dura)`<- as.numeric(prawns_analysis$`M_monoceros_(Dura)`)
+# prawns_analysis$`Monobranchium_(Kitumbo)`<- as.numeric(prawns_analysis$`Monobranchium_(Kitumbo)`)
+```
+
+#total catch analysis 
+```{r}
+# Calculate CPUE for each catch
+prawns_total_catch <- prawns_total_catch %>%
+  mutate(CPUE = Total_weight / Number_per_group) |> 
+  filter(CPUE !=0)
+
+prawns_total_catch |> 
+  pull(CPUE) |> 
+  median()
+
+summary(prawns_total_catch)
+
+#check distribution
+ggplot(prawns_total_catch, aes(x = CPUE))+
+  geom_histogram()
+
+# Define the desired order of months
+month_order <- c("Jan", "Feb", "Mar", "Apr", "May", "Jun",
+                 "Jul", "Aug", "Sep", "Oct", "Nov", "Dec")
+
+# Aggregate CPUE values by month
+cpue <- prawns_total_catch %>%
+  group_by(Month) %>%
+  summarise(mean_CPUE = median(CPUE))
+
+
+
+
+# Convert the 'Months' column to a factor with the desired order
+cpue <- cpue %>%
+  mutate(Month = factor(Month, levels = month_order))
+
+
+# Visualize CPUE trends
+cpue_trend_data_entry = ggplot(cpue, aes(x = Month, y = mean_CPUE, group = 1)) +
+  geom_line() +
+  labs(x = "Month", y = "Mean CPUE", title = "CPUE Trends Over Time") +
+  theme_minimal()
+
+cpue_trend_data_entry
+
+# save image 
+#ggsave(filename = paste0(file_path, "/cpue_trend_data_entry.pdf"), plot = cpue_trend_data_entry, width = 10, height = 6, units = "in", dpi = 300)
+
+
+#), P_monodon = sum(`P_monodon_(Kaji)`), F_indicus = sum(`F_indicus_(Weupe)`), M_monoceros = sum(`M_monoceros_(Dura)`), Monobranchium_sp = sum(`Monobranchium_(Kitumbo)`)
+```
+
+#species catch trends 
+```{r}
+prawns_species = prawns_catch |>
+  select(Shehia, Fisher_number, Date, Month,  Landing_site , Number_per_group, Fishing_ground, Habitat , Weather, Method,  `P_monodon_(Kaji)`, `F_indicus_(Weupe)`, `M_monoceros_(Dura)`, `Monobranchium_(Kitumbo)` ) 
+
+#transform species individual columns to rows 
+prawns_species = prawns_species |> 
+  pivot_longer(cols = c( `P_monodon_(Kaji)`, `F_indicus_(Weupe)`, `M_monoceros_(Dura)`, `Monobranchium_(Kitumbo)`), names_to = "species", values_to = "catch")
+
+# Calculate CPUE for each species 
+prawns_species <- prawns_species %>%
+  mutate(CPUE = catch / Number_per_group) |> 
+  filter(CPUE !=0)
+
+
+# Aggregate CPUE values by month and species
+cpue_species <- prawns_species %>%
+  group_by(Month, species) %>%
+  summarise(mean_CPUE = median(CPUE))
+
+
+
+# Convert the 'Months' column to a factor with the desired order
+cpue_species <- cpue_species %>%
+  mutate(Month = factor(Month, levels = month_order))
+
+
+# Visualize CPUE trends
+cpue_trend_species_data_entry = ggplot(cpue_species, aes(x = Month, y = mean_CPUE, group = species)) +
+  geom_line(aes( color = species)) +
+  labs(x = "Month", y = "Mean CPUE", title = "CPUE Trends Over Time") +
+  theme_minimal()
+
+cpue_trend_species_data_entry
+
+# save image 
+#ggsave(filename = paste0(file_path, "/cpue_trend_species_data_entry.pdf"), plot = cpue_trend_species_data_entry, width = 10, height = 6, units = "in", dpi = 300)
+
+unique(prawns_catch$Habitat)
+
+  
+```
+
+
+# Introduction
+
+## Background
+
+## Objectives
+
+## Justification
+
+# Methods
+##Analysis
+
+
+## Study area

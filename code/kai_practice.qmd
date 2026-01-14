@@ -1,0 +1,740 @@
+---
+title: "The basic of R programming"
+author: 
+  - Masumbuko Semba
+  - Kulwa Mtaki
+  - Bernard xxx
+  - Others
+format: html
+date: "2024-04-10"
+date-modified: "today"
+institute: 
+  - Nelson Mandela African Instituton of Science and Technology
+  - Marine Parks and Reserve Units
+toc: true  #table of content
+toc-depth: 6
+lof: true  #list of figures
+lot: true  #list of tables
+number-sections: true
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+bibliography: myref.bib  
+  
+---
+
+```{r}
+require(tidyverse)
+```
+
+# Introduction
+
+## Background
+
+## Objectives
+
+## Justification
+
+
+# Methods
+
+## Study area
+
+This study was conducted along the coastal districts of Tanzania. These districts include Mafia, Kilwa, Mkinga, Mtwara Rural, and Kinondoni [pike2024dynamic]. 
+
+## Data
+
+### Primary Data
+The length and weight data of selected of fish was collected along the major landing sites. 
+
+```{r}
+chinook = read_csv("R with semba/Data/chinook_lw.csv")
+```
+
+
+### Secondary data
+
+#### Population
+
+#### Socio-economic
+
+### Basemaps
+#### National boundaries
+#### Regional boundaries
+#### Districts
+
+
+
+
+
+
+# Results
+
+## Length and weight relationship
+The Chinook salmon (Oncorhynchus tshawytscha), renowned as the largest Pacific salmon species, plays a crucial ecological role in North Pacific ecosystems. With individuals often surpassing 1.5 meters in length and 45 kilograms in weight, these fish undergo a complex life cycle, starting as eggs in freshwater streams before migrating to the ocean to feed and mature. Their return to natal streams for spawning sustains not only their populations but also the intricate web of life in these habitats. However, Chinook salmon face significant threats, including habitat degradation, overfishing, pollution, and climate change.
+
+Conservation efforts must prioritize habitat restoration, sustainable fishing practices, and mitigating human impacts to ensure the long-term viability of Chinook salmon populations and the ecosystems they inhabit. Preserving Chinook salmon populations is paramount not only for their intrinsic value but also for maintaining the health and resilience of entire aquatic ecosystems and the communities that depend on them. The length and weight of chinook salmon species sampled in three different sites is shown in @tbl-table1. 
+
+```{r}
+#| label: tbl-table1
+#| tbl-cap: The length and weigh of chinook fish
+#| 
+chinook |> 
+  head() |> 
+  flextable::flextable()
+```
+
+Understanding the relationship between length and weight in Chinook salmon is fundamental for assessing population health and productivity. Research indicates a strong positive correlation between length and weight in these fish, with larger individuals typically exhibiting greater mass (@fig-fig1). This relationship is influenced by various factors, including age, sex, and environmental conditions such as food availability and competition. By studying length-weight relationships, biologists can estimate population biomass, monitor growth rates, and assess the impact of factors like fishing pressure and habitat degradation on Chinook salmon populations. Such data informs management strategies aimed at maintaining healthy and sustainable populations of this iconic species.
+
+```{r}
+#| label: fig-fig1
+#| fig-cap: The length and weight of chinook
+#| fig-pos: H
+#| 
+ggplot(data = chinook, aes(x = tl, y = w, color = loc)) +
+  geom_point() +
+  scale_x_continuous(trans = scales::log10_trans(), name = "Total length (mm)")+
+  scale_y_continuous(trans = scales::log10_trans(), name = "Weight (gram)")+
+  geom_smooth(method = "lm", se = FALSE)+
+  ggpmisc::stat_correlation()+
+  theme(legend.position = c(.85,.3))
+```
+
+# inserting picture
+There is high diversity of fish in kukuu including species such as pufferfish (@fig-picha)  
+in parenthesis you put the label of the picture
+{#fig-picha} this is the tag which names the figure
+
+![pufferfish dering in water monitoring at kukuu](GOPR1429.JPG){#fig-picha}
+
+
+# Discussion
+
+# References
+
+# Descriptive statistcis
+```{r}
+chinook %>% glimpse()
+#install.packages("psych")
+require(psych)
+```
+## central tendacy theorem
+
+
+
+#Descriptive statistics 
+```{r}
+#base r
+chinook$tl |> mean()
+mean(chinook$tl)
+#modern r
+chinook |> 
+  pull(tl) |> 
+  mean()
+
+chinook |> 
+  pull(tl) |> 
+  median()
+
+chinook |> 
+  pull(tl) |> 
+  range()
+
+chinook |> 
+  pull(tl) |> 
+  mean()
+
+chinook |> 
+  pull(tl) |> 
+  sd()
+
+chinook |> 
+  pull(tl) |> 
+  var()
+```
+
+##random data generatiion
+```{r}
+rnorm(n = 30, mean = 25,sd = 0.5)
+
+rnorm(n = 3000, mean = 25,sd = 0.1) |> 
+  tibble() |> 
+  rename(temperature = 1) |> 
+  ggplot()+
+  geom_histogram(aes(x= temperature) )
+#key statistical metrics are mean n sd (this are parametrics) used in parametric test
+```
+
+
+```{r}
+chinook |> psych::describe()
+  
+```
+
+
+```{r}
+chinook |> summary() 
+
+```
+
+#data manipulation
+```{r}
+
+#install.packages("janitor")
+require(janitor)
+lfq = read_csv("/Users/macbookair/Documents/R with semba/Data/LFQ_sample_1.csv")
+lfq.sample = readxl::read_excel ("/Users/macbookair/Documents/R with semba/Data/LFQ_sample_1.xls") |> 
+  janitor::clean_names()
+
+#janitor packages cleans the names
+
+#pay attention to the data you want and in the format you want, glimpse helps understand internal data structure
+
+lfq.sample |> 
+  glimpse()
+
+lfq
+
+lfq |> 
+  names()
+
+```
+
+data is analysed based on rows and not columns
+ basic verbs in dplyr
+# Rename
+ 1. rename = names zipo kwenye variables
+ changing the names of existing variables in df
+ #rename
+```{r}
+#renaming can be used either by assigning the number of position of column or the name, the new name is stays on the left of the = and the old name stays on the right of =
+#u can also use column number instead of name
+
+# lfq.sample = lfq.sample |> 
+#   rename(date = "Date",
+#          species = "Species", 
+#          size_cm = "size (cm)",
+#          size_class = "Size Class",
+#          gear_type = 5, 
+#          landing_site = 6)
+
+lfq.sample
+
+lfq.sample |> 
+  filter(size_cm > 16 & species == "Siganus sutor")
+
+lfq.sample |> 
+  FSA::headtail() |> 
+  flextable::flextable() |> 
+  flextable::autofit()
+
+```
+
+#filter
+2. filter = deals with observations/records (rows)
+must use logical operations (<, >, <=, >=, &, |, ==)
+only records which meet criteria are displayed
+
+```{r}
+lfq.sample |> 
+  summary()
+
+lfq.sample |> 
+  filter(size_cm > 16 & species == "Siganus sutor")
+```
+# slice
+3. slice = getting some portion of your data in terms of records
+```{r}
+lfq.sample |> 
+  slice(311:325)
+
+#for random selection of samples
+#sample_n(size=) used to specify number of columns required 
+lfq.sample |> 
+  sample_n(size = 5)
+
+lfq.sample
+#sample_frac(size =) used to specify fraction or a percent of the data that is required 
+lfq.sample |> 
+  sample_frac(size = .1)
+  
+```
+
+# select
+4. select = deals with variables/fields (columns)
+chagua variables of interest
+```{r}
+lfq.sample |>  
+  select(date, landing_site, species,size_cm)
+```
+# mutate
+5. mutate = creating new column
+```{r}
+lfq.sample |> 
+  select(date,species,size_cm) |> 
+  mutate(
+    year = lubridate::year(date),
+    month = lubridate ::month(date, label = TRUE),
+    day = lubridate :: day(date),
+    hour = lubridate :: hour(date)
+  )
+
+#there are functions of time and seconds in lubridate
+
+#the .after commands where you want the new variable to be positioned
+lfq.sample |> 
+  mutate(size_mm = size_cm *100,
+         .after = size_cm)
+
+```
+
+
+
+#arrange
+6. arrange = variables (ascending or descending, they are integer or aphabetic)
+```{r}
+lfq.sample |> 
+  arrange (desc(size_cm))
+
+lfq.sample |> 
+  arrange(size_cm)
+```
+
+7. summarise
+
+#distinct
+9. distinct = choosing unique variables
+use evaluate function to false to remove the analysis from the rendered html documents
+```{r}
+#| eval: false
+#| 
+lfq.sample |> 
+  distinct(species)
+```
+
+
+in writing names haipaswi kua na space
+variable names are recommendate to have lower case
+
+# group by
+8. group_by
+goes hand in hand with summarize
+similar to pivoting in r 
+```{r}
+lfq.sample |> 
+  group_by(species) |> 
+  summarise(
+    n = n(),
+    mean_cm = mean(size_cm),
+    median_cm = median(size_cm),
+    std_cm = sd(size_cm)
+  )
+#count () and tally ()function the sam3
+lfq.sample |>  
+  group_by(landing_site, gear_type) |> 
+  tally() |> 
+  #arrange(desc(n)) |> 
+    mutate(pecentage = n/sum(n)*100)
+
+lfq.sample |>  
+  group_by(landing_site, gear_type) |>
+  summarise(frequency= n())
+
+lfq.sample |> 
+  group_by(landing_site) |> 
+  summarize(
+    frequency = n(),
+    min_size = min(size_cm),
+    max_size = max(size_cm),
+    mean_size = mean(size_cm),
+    median_size = median(size_cm),
+    sd_size = sd(size_cm)
+  )
+
+
+lfq.sample |> 
+  group_by(species, landing_site) |> 
+  summarise(size_mean = mean(size_cm)) |> 
+  write_csv("mysummary.csv")
+
+
+```
+# Mutating Joins 
+when joining data from different sources 
+joins more than one table.
+there must be a common element for the joining
+
+```{r}
+gdp = readxl::read_excel ("R with semba/Data/National_Accounts_of_Tanzania_Mainland_Tables_2022.xlsx",
+                          skip = 558,
+                          n_max = 26
+                          ) 
+gdp
+
+gdp |> 
+  names()
+
+gdp = gdp |> 
+  rename(Region = `REGION/YEAR`) |> 
+  mutate(Region = str_replace(string = Region, pattern = "Dar -es Salaam", "Dar es Salaam"))
+
+#option 2
+# gdp = gdp |> 
+#   mutate(
+#     Region = str_replace(
+#       string = Region, 
+#             pattern = "Dar -es Salaam",
+#             replacement="Dar es Salaam"
+#       )
+#   )
+```
+
+```{r}
+zones <- data.frame(
+  Region = c("Dodoma", "Singida", "Tabora", "Dar es Salaam", "Lindi", "Morogoro", "Mtwara", "Pwani", "Geita", "Kagera", "Mara", "Mwanza", "Shinyanga", "Simiyu", "Arusha", "Kilimanjaro", "Manyara", "Tanga", "Iringa", "Mbeya", "Njombe", "Rukwa", "Ruvuma", "Songwe", "Katavi", "Kigoma", "Mjini Magharibi", "Pemba North", "Pemba South", "Unguja North", "Unguja South"),
+  Zone = c("Central", "Central", "Central", "Coastal", "Coastal", "Coastal", "Coastal", "Coastal", "Lake", "Lake", "Lake", "Lake", "Lake", "Lake", "Northern", "Northern", "Northern", "Northern", "Southern Highlands", "Southern Highlands", "Southern Highlands", "Southern Highlands", "Southern Highlands", "Southern Highlands", "Western", "Western", "Zanzibar", "Zanzibar", "Zanzibar", "Zanzibar", "Zanzibar")
+)
+```
+
+## inner_joining 
+has to have primary keys that joins the tables 
+intersection. any observations without primary key will be dropped
+same as semi_join
+
+## left_join
+uses the left df as the key df
+joins data frame from the right based on the primary key on the left df
+maintains the observations on the left and eliminates observations on right df that don't match
+```{r}
+gdp |> 
+  left_join(zones) |> 
+  relocate (Zone, .after = Region)
+
+gdp |> 
+  left_join(zones, by = "Region") |> 
+  relocate (Zone, .after = Region) |> 
+  rename(zone = Zone, region = Region) |> 
+  pivot_longer(cols = 3:9, names_to = "years", values_to = "gdp_millions") |> 
+  mutate(years = str_remove(years, "r")) |> 
+  mutate(years = str_remove(years, "p")) |> 
+  mutate(years = as.integer(years))
+```
+
+## right_join
+uses the right df as key df 
+joins df from the left based on the primary key on the right side
+```{r}
+gdp |> 
+  right_join(zones, by = "Region")
+```
+
+
+## full_join
+joins all values
+```{r}
+gdp |> 
+  full_join(zones, by = "Region")
+```
+
+
+## anti_join
+all values that are don't have a primary key in both df
+opposite of inner_join
+maintain rows taht dont match
+no matching observations are retained
+those that don't match completley
+```{r}
+gdp |> 
+  anti_join(zones)
+```
+
+
+
+
+
+
+## mean 
+
+## median
+
+#mode
+
+#tidy data 
+1. each row has its own column
+2. each observation has its own row
+3. values has its own cell
+in long format (variables in column and observations in rows) and not wide format 
+```{r}
+#pivot_wider() converts long form to wide form
+#pivot_longer() coverts wide form to long form
+
+lfq.sample |> 
+  group_by(species, landing_site) |> 
+  summarise(size_mean = mean(size_cm)) |> 
+  pivot_wider(names_from = landing_site, values_from = size_mean) |> 
+  flextable::flextable() |> 
+  flextable::autofit()
+
+#install.packages("kableExtra")
+require(kableExtra)
+
+#na.rm = true means exclude NA values and only compute numeric values
+lfq.sample |> 
+  group_by(species, landing_site) |> 
+  summarise(size_mean = mean(size_cm, na.rm = TRUE)) |> 
+  pivot_wider(names_from = landing_site, values_from = size_mean) |>
+  #round(digits = 1) |> 
+  kableExtra::kbl(format = "html",col.names = c("Species", "Bahari", "Pwani")) |>
+      kableExtra::kable_styling () |> 
+        kableExtra::add_header_above(c("","landing site" = 2))
+
+#round is for rounding off to certain number of decimal places
+
+
+```
+
+new name of df is tibble
+bar plots are for categorical data and to show trend we use line graphs
+
+# practical data manipulation  may 21 2024
+
+## absolute path 
+lazima itokee kama ilivo kwenye computer yako the exact place where your file is stored
+You always have to define that path
+ukihamisha data kuweka kwenye data base itagoma kupata the files
+
+# bolding and italics 
+**kai** bolding
+*jage* italics
+
+# numbering 
+key main objectives
+
+1. to understand
+1. to know
+1. to see;
+
+i. using flextable
+i. using results
+
+
+## relative path
+
+it doesnt change as long as you move the project to any other computer 
+
+# introducing a formula 
+
+\frac commanding that its a fraction
+\sqrt to introduce a squareroot
+{}seperates the denominators
+
+$$
+se = \frac {sd}{\sqrt(n)}
+$${#eq-se}
+
+$$
+BMI = \frac{\omega}{\alpha^2}
+$${#eq-bmi}
+
+where: $BMI$ represent body mass index, $omega$ is weight of individual an $alpha$ is height of individual
+and citating in the text is @eq-bmi
+
+::: call-out 
+
+the key board pipe operator is return+command+M
+
+:::
+
+
+# CONDITIONS EXPRESIONS
+includes expressions such as **if()**, **if_else()**, **case_when()** they are used with logical expressions such as >,>,=. 
+if_else() is used to create a new variable that depends on an existing variable
+case_when() make a new variable deepending on existing variables and can be used with other logical 
+
+
+```{r}
+my_data = tibble(
+a = seq(1,20,1)
+)
+
+my_data
+
+```
+
+## if_else()
+in if else command the first statement you create a condition, then what it writes if the condition is met, then what is done when the condition is not met 
+
+if_else(condition, "what to happen when data is met" , "when data is not met")
+only two output can come out that is when the condition is met and an output of when the condition is met
+```{r}
+my_data |> 
+mutate(b = if_else(a < 10, "less that 10", "Greater than 10"))
+
+```
+
+## case_when()
+is used when u need more than 2 output 
+
+mutate(your new column name (case_when(your existing variable then a logical expression (=,>=, <=,) then a ~ what the name of the new record)) if you want to add you add a comma , then continue
+& is used to add another expression in one command 
+
+when output is a character put a string ""
+if the output would be numeric then string is not needed 
+
+c is called concertnate 
+
+```{r}
+my_data |> 
+mutate(grade = case_when(a >= 16 ~ "A",
+a >= 12 & a < 16 ~ "B+" ,
+a >= 8 & a < 16 ~ "B",
+a >= 5 & a < 8 ~ "C", 
+a >= 3 & a < 5 ~ "D",
+a >= 1 ~ "E" ),
+status = if_else( grade < 8 , "fail", "pass"))
+
+my_data |> 
+mutate(grade = case_when(a >= 16 ~ "A",
+a >= 12 & a < 16 ~ "B+" ,
+a >= 8 & a < 16 ~ "B",
+a >= 5 & a < 8 ~ "C", 
+a >= 3 & a < 5 ~ "D",
+a >= 1 ~ "E" ),
+status = if_else( grade == c("C", "D"), "FAILED", "PASSED" ))
+
+my_data |> 
+mutate(pass_mark = if_else(a < 8, "Pass", "Fail" ))
+
+my_data |> 
+mutate (c = case_when(a >= 10 ~ a*5,
+a >= 5 & a  < 10 ~ a*3,
+a >= 1 & a < 5 ~ a*2))
+```
+
+```{r}
+chinook |> 
+summary()
+
+chinook_new = chinook |> 
+mutate(category = case_when(tl > mean(tl) ~ "taller",
+tl >= 50 & tl < mean(tl) ~ "moderate",
+tl < 50 ~ "shorter" ))
+
+chinook_new |> 
+ggplot(aes(x= tl, y = w, col = category))+
+geom_point()+
+theme_bw()
+
+chinook_new |> 
+ggplot(aes(x= tl, y = w, col = category))+
+geom_point()+
+facet_wrap(~loc)+
+theme_bw()
+
+```
+
+you can use the expression from more than one variable 
+in the following example case when was used using both tl and w in the chinook df
+
+```{r}
+chinook |> 
+mutate(category = case_when(tl > mean(tl) & mean(w) ~ "Giant",
+tl >= 50 & tl < mean(tl) & w >= 4 & w < mean(w) ~ "Moderate",
+tl < 50 & w < 4 ~ "Small",
+tl > 50 & w < mean(w) ~ "moderate small",
+tl > 50 & w > mean(w) ~ "moderate large"))
+```
+
+## reference
+r prefers citation in Bibtex citation format:
+
+```
+@article{baranov2024recent,
+  title={Recent Advances in Studying the Regulation of Fruit Ripening in Tomato Using Genetic Engineering Approaches},
+  author={Baranov, Denis and Timerbaev, Vadim},
+  journal={International Journal of Molecular Sciences},
+  volume={25},
+  number={2},
+  pages={760},
+  year={2024},
+  publisher={MDPI}
+}
+
+```
+
+for referencing you put the reference in bibtex in a separate text file in R. for in bracket citation we use [] and put the identifier of the article for example [@mcclanahan2024testing].
+for citation not inside a square bracket we put an at  @dplyr
+
+for more than one citation [@mcclanahan2024testing; @dplyr]
+
+
+# nesting interacting variabkes in x axis 
+
+## The defaults are suited for interaction variables
+
+```{r}
+ggplot(mpg, aes(interaction(cyl, class), hwy)) +
+  geom_boxplot() +
+  scale_x_discrete(guide = "axis_nested")
+```
+
+
+## using the date as it is without mutating 
+  
+```{r scaling}
+
+prawns_mashariki |> 
+  group_by(species,sex, date ) |> 
+  summarise(freq = n()) |> 
+  ggplot(aes(x = date, y = freq, , fill = sex))+
+  geom_bar(stat = "identity", position = "fill")+
+  scale_x_date(date_breaks="1 month", date_labels="%B-%Y")+
+  scale_color_manual(values = c("#0a7d9a", "#b44f18"))+
+  scale_fill_manual(values = c("#0a7d9a", "#b44f18"))+
+  facet_wrap(~species)+
+  theme(axis.text.x = element_text(angle = 90, hjust = 1))
+
+```
+  
+#side by side figures
+
+```{r side by side}
+#| label: tbl-table1
+#| fig-cap: "List of the Prawns Participatory Data Analysis Attendees"
+#| fig-subcap:
+#|           -"List of Pangani Mashariki Attendees"
+#|           -"List of Msaraza Attendees" 
+#| layout-ncol: 2
+
+```
+
+#side by side tables
+
+```{r side by side}
+#| label: tbl-attendee
+#| tbl-cap: "List of the Prawns Participatory Data Analysis Attendee"
+#| tbl-subcap: 
+#|   - "Msaraza"
+#|   - "Pangani Mashariki"
+#| layout-ncol: 2
+
+tibble(
+  NAME = c("Amina Bakari", "Bibi Mohamed", "Fatima Mwindadi", "Ramadhani Bindo", "Mwajuma Mbwana", "Anorld Boniface", "Sauda Ibrahim", "Fatuma Zuberi", "Halima Kasimmu", "Shukurani Lazaro") ,
+   DESIGNATION = c("Data recorder", "Chairperson", "BMU record keeper", "BMU statistics", "BMU secretary", "BMU chairperson", "BMU statistics", "BMU assistant secretary", "Data recorder", "Assistant chairperson")
+   )|> 
+    flextable::flextable() |> 
+  flextable::autofit()
+
+tibble(
+  NAME = c("Ally Ramadhani", "Musa Mchumi", "Asha Omar", "Mwajuma Iddi","Hadija Ahmed","Shufaa Bakari","Abubakar Evaristo", "Ally Sadiki", "Ramahan Kassimu", "Asia Kassimu") ,
+    DESIGNATION = c("BMU chairperson", "Fisher", "BMU assistant chaiperson", "Fisher", "Data recorder", "BMU statistics", "BMU secretary", "BMU accountant", "Data recorder", "BMU member")
+    ) |> 
+    flextable::flextable() |> 
+  flextable::autofit()
+
+```  
+  
+  
+  

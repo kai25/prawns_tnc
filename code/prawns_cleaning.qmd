@@ -1,0 +1,51 @@
+---
+title: "Prawns Cleaning Script"
+author: "Kaijage Laurian"
+format: html
+date: "2024-04-25"
+date-modified: "today"
+institute: "Mambao Coastal Community"
+toc: true
+toc-depth: 6
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+---
+
+```{r message = FALSE}
+
+require(tidyverse)
+require(readxl)
+require(writexl)
+require(skimr)
+require(ggh4x)
+require(magrittr)
+require(descriptr)
+require(report)
+require(webr)
+require(summarytools)
+
+```
+
+# DATA IMPORT
+
+```{r import}
+
+prawns.sheet.1 = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_for_2_4.25.xlsx", sheet = 1)
+
+
+prawns.sheet.2 = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_for_2_4.25.xlsx", sheet = 2)
+
+prawns.comp = read_xlsx("C:/Users/USER/Documents/prawns_tnc/dataa/prawns_for_1_4.25.xlsx", sheet = 2) |> 
+  glimpse()
+
+```
+
+## Merging 
+
+```{r merge}
+prawns.bio = merge(Prawns_data2_4.24.sheet01, prawns_data2_4.24.sheet02, by.x = c("_id", "_uuid"), by.y = c("_submission__id", "_submission__uuid"))
+```
+

@@ -1,0 +1,191 @@
+---
+title: "Data Analysis"
+author: "Mussa Ngosha"
+date: "2023-10-10"
+output: html_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+Steps to follow:
+1. Download data from Kobocollect database containing forms
+2. Rename the downloaded forms as form01 and form02
+3. Put all files into a single folder
+4. Then, follow the script bellow
+
+
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+##############################################################################################################################
+
+SCRIPTS FOR FORM NUMBER 01
+
+##############################################################################################################################
+
+
+## create the working directory
+
+```{r}
+setwd("C:/Users/HP/Desktop/KAI Scripts/sheets")
+setwd("C:/Users/MCCC User/OneDrive/Documents/prawns_tnc/dataa")
+```
+
+## Load the R packages
+
+```{r}
+require(writexl)
+library(tidyverse)
+library(readxl)
+library(writexl)
+```
+
+## Merge data from form Number 01
+
+## Load sheet01 
+
+```{r}
+Prawns_data1_4.24.sheet01 = read_xlsx("C:/Users/MCCC User/OneDrive/Documents/prawns_tnc/dataa/Prawns_data1_4.24.xlsx", sheet = 1)
+```
+
+## load sheet02
+
+```{r}
+prawns_data1_4.24.sheet02 = read_xlsx("C:/Users/MCCC User/OneDrive/Documents/prawns_tnc/dataa/Prawns_data1_4.24.xlsx", sheet = 2)
+```
+
+## Preview the data from form sheet01
+
+```{r}
+head(Prawns_data1_4.24.sheet01)
+```
+
+
+## Preview the data form sheet02
+
+```{r}
+head(prawns_data1_4.24.sheet02)
+```
+## Check the columns names for both sheets
+
+## Sheet01
+
+
+```{r}
+colnames(Prawns_data1_4.24.sheet01)
+```
+
+
+## rename the "_index" column as "_parent_index" column to merge with sheet02 which is having "_parent_index" coulmn
+
+```{r} 
+names(Prawns_data1_4.24.sheet01)[names(Prawns_data1_4.24.sheet01) == "_index"] <- "_parent_index"
+```
+
+## Preview and check the named column as "_index", if is renamed as  "_parent_index" 
+```{r}
+colnames(Prawns_data1_4.24.sheet01)
+```
+
+## Sheet02
+
+```{r}
+colnames(prawns_data1_4.24.sheet02)
+```
+ 
+
+## Now, Lets use  "_parent_index" columns from sheet01, and sheet02 to merge as a single file
+
+```{r}
+
+merged_file <-merge(Prawns_data1_4.24.sheet01,prawns_data1_4.24.sheet02, by = "_parent_index")
+```
+
+## Save the merged files as form number 01
+
+```{r}
+write_xlsx(merged_file, "C:/Users/MCCC User/OneDrive/Documents/prawns_tnc/dataa")
+```
+
+
+
+##############################################################################################################################
+
+SCRIPTS FOR FORM NUMBER 01
+
+##############################################################################################################################
+
+## Merge data from form Number 02
+
+## Load sheet01 
+
+```{r}
+form02.sheet01 = read_xlsx("form02.xlsx", sheet = 1)
+```
+
+## load sheet02
+
+```{r}
+form02.sheet02 = read_xlsx("form02.xlsx", sheet = 2)
+```
+
+## Preview the data from form sheet01
+
+```{r}
+head(form02.sheet01)
+```
+
+
+## Preview the data form sheet02
+
+```{r}
+head(form02.sheet02)
+```
+## Check the columns names for both sheets
+
+## Sheet01
+
+
+```{r}
+colnames(form02.sheet01)
+```
+
+
+## rename the "_index" column as "_parent_index" column to merge with sheet02 which is having "_parent_index" coulmn
+
+```{r} 
+names(form02.sheet01)[names(form02.sheet01) == "_index"] <- "_parent_index"
+```
+
+## Preview and check the named column as "_index", if is renamed as  "_parent_index" 
+
+```{r}
+colnames(form02.sheet01)
+```
+
+## Sheet02
+
+```{r}
+colnames(form02.sheet02)
+```
+ 
+
+## Now, Lets use  "_parent_index" columns from sheet01, and sheet02 to merge as a single file
+
+```{r}
+
+merged_file2 <-merge(form02.sheet01,form02.sheet02, by = "_parent_index")
+```
+
+## Save the merged files as form number 01
+
+```{r}
+write_xlsx(merged_file2, "C:/Users/HP/Desktop/KAI Scripts/sheets/form_02_merged_file.xlsx")
+```
+
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++

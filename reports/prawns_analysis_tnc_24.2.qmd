@@ -1,0 +1,440 @@
+---
+title: "Prawns Participatory Data Analysis - Pangani"
+format: 
+  docx: 
+    reference-doc: custom-reference-doc.docx
+author: "Kaijage Laurian"
+date: "2024-04-25"
+date-modified: "today"
+institute: "Mambao Coastal Community"
+toc: true
+toc-depth: 6
+execute: 
+  echo: false
+  warning: false
+  message: false
+  comment: ""
+bibliography: referance_prawns_tnc_24.2.bib 
+---
+
+![](images/prawns_pda_cp.png)
+
+```{r packages, message = FALSE, warning=FALSE}
+
+#install.packages("openxlsx")
+# install.packages ("Rtools")
+#install.packages("skimr")
+
+#core.packages = c("oce", "tmap","leaflet","mapview", "ggrepel", "metR", "patchwork")
+
+#install.packages(core.packages)
+
+require(tidyverse)
+require(readxl)
+require(writexl)
+require(openxlsx)
+require(skimr)
+require(flextable)
+require(quarto)
+require(ggh4x)
+
+
+```
+
+
+```{r kobo-total-catches, message = FALSE, warning=FALSE, include=FALSE}
+
+
+prawns_catch1 = read_xlsx("/Users/USER/Documents/prawns_tnc/dataa/prawns_cpue.xlsx", sheet = 2) 
+
+# select necessary columns  
+prawns_catch1 = prawns_catch1|> 
+  select(Tarehe, Numba_ya_Boti_Mfano_1_2_n_k, Aina_ya_Chombo, Jina_la_Mvvuvi, Umri, Idadi_ya_Wavuvi, Mtego_uliotumika, Eneo_la_Uvuvi, Aina_ya_chini_ya_Bahari, Bandari_ya_kushushia, kijiji, Bamvua,  Kaji, Kamba_weupe, Kitumbo, Dura, uzito_wa_jumla ) 
+
+prawns_catch1 = prawns_catch1 |> 
+  rename(date = 1,
+         boat_number = 2,
+         vessel_type = 3,
+         fisher_name = 4,
+         fisher_age = 5,
+         number_fisher = 6,
+         gear_type = 7,
+         fishing_ground = 8,
+         substrate_type = 9,
+         landing_site = 10,
+         village = kijiji,
+         bamvua = 12,
+         kaji = 13,
+         white = 14,
+         kitumbo = 15,
+         dura = 16,
+         total_weight_g = 17)
+
+prawns_catch1 = prawns_catch1 |> 
+  mutate(
+    year = lubridate::year(date),
+    month = lubridate ::month(date, label = TRUE),
+    day = lubridate :: day(date),
+    year_month = format(as.Date(date), "%Y-%m"))
+
+# cpue_pangani = prawns_catch1 |> 
+#   select(date,  fishing_ground, landing_site, village, CPUE) |> 
+#   filter(date %in% c("Jan", "Aug"))
+
+
+# Calculate CPUE for each catch
+prawns_catch1 <- prawns_catch1 %>%
+  mutate(CPUE = total_weight_g / number_fisher) #|> 
+ # filter(CPUE !=0 & month == "Aug")
+
+
+
+month_cpue = prawns_catch1 |> 
+  group_by(village, year,month) |> 
+  summarise(CPUE = mean(CPUE))
+
+unique(month_cpue$village
+       )
+
+# Visualize CPUE trends
+
+# cpue_trend_kobo = ggplot(data = month_cpue, aes(x = interaction(month, year,sep = " "), y = CPUE, group = village)) +
+#   geom_line(aes( color = village)) +
+#   labs(x = "Mwezi", y = "Wastani wa Mapato (g)") +
+#   theme_minimal()
+# 
+# cpue_trend_kobo = ggplot(month_cpue, aes(x = month, y = CPUE)) +
+#   geom_col() +
+#   facet_wrap(~ village)+
+#   labs(x = "Mwezi", y = "Wastani wa Mapato (g)") +
+#   theme_minimal()
+# 
+# cpue_trend_kobo
+
+
+# save image 
+#ggsave(filename = paste0(file_path, "/cpue_trend_mac2.pdf"), plot = cpue_trend_kobo, width = 10, height = 6, units = "in", dpi = 300)
+
+
+```
+
+
+```{r pangani mashariki, message = FALSE, warning=FALSE, include= FALSE}
+
+
+pangani.mashariki.cpue = month_cpue |> 
+  filter(village == "p_mashariki") |>
+  ungroup() |> 
+  mutate(Rank = rank(-CPUE)) 
+
+
+
+```
+
+
+```{r Msaraza, message = FALSE, warning=FALSE, include=FALSE}
+#| warning: false
+#| message: false
+#| 
+
+msaraza.cpue = month_cpue |> 
+  filter(village == "msaraza") |>
+  ungroup() |> 
+  mutate(Rank = rank(-CPUE)) 
+
+
+```
+
+
+```{r prawns-maturity , include= FALSE}
+#| warning: false
+#| message: false
+#| 
+
+prawns_maturity = read_csv("/Users/USER/Documents/prawns_tnc/dataa/prawns_landings.csv") 
+
+prawns_maturity |> 
+  glimpse()
+
+prawns_maturity = prawns_maturity |> 
+  rename(date =  1,
+         recorder_name = 2,
+         landing_site = 3,
+         species = 4,
+         tl_cm = 5,
+         cl_cm = 6,
+         bw_g = 7,
+         sex = 8,
+         maturity_level = 9,
+         carapace_hardness = 10)
+
+prawns_maturity |> 
+  glimpse()
+
+
+
+prawns_maturity
+unique(prawns_maturity$maturity_level)
+
+sex_proprtion = prawns_maturity |> 
+  group_by(sex, landing_site) |> 
+  summarise(N = n())
+
+sex_proprtion
+
+species_proportions = prawns_maturity|> 
+  group_by(species, landing_site) |>
+  filter(!species == "Dura") |> 
+  summarise(N = n()) |> 
+  arrange(desc(N))
+
+species_proportions 
+
+
+
+# Assuming 'sex_proportion' is your summarized dataframe
+
+# Create a stacked bar graph
+ggplot(sex_proprtion, aes(x = landing_site, y = N, fill = sex)) +
+  geom_bar(stat = "identity", position = "dodge") +
+  labs(x = "Bandari/Mwalo", y = "Count", fill = "Jinsia") +
+  ggtitle("Counts of Jinsia by Bandari/Mwalo") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+
+maturity_levels = prawns_maturity |> 
+  group_by(species, maturity_level,date,landing_site) |> 
+   filter(sex == "Ke" & !species == "Dura") |> 
+    summarise(Count = n())
+
+maturity_levels$date = as.Date(maturity_levels$date, format = "%m/%d/%Y")
+
+maturity_levels = maturity_levels|> 
+  mutate(
+    year = lubridate::year(date),
+    month = lubridate ::month(date, label = TRUE),
+    day = lubridate :: day(date))
+
+maturity_levels <- maturity_levels %>%
+  mutate(village = case_when(
+    landing_site %in% c("Muhembo", "Mkoma", "Magarawani", "Panduka" ) ~ "Pangani Mashariki",
+    landing_site %in% c("Matakani", "Jasini") ~ "Msaraza",
+    TRUE ~ "Other"
+  ))
+
+maturity_level_kobo = ggplot(maturity_levels, aes(x = interaction(month,year), y = Count, fill =  maturity_level)) +
+  geom_bar(stat = "identity") +
+  #scale_y_log10() +
+  labs(x = "Date", y = "Count", fill = "Maturity") +
+  scale_x_discrete(guide = "axis_nested")+
+  facet_wrap(~ species + village)+
+  theme_bw() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+  
+maturity_level_kobo  
+file_path = "/Users/USER/Documents/prawns_tnc/results/"
+
+ #save image 
+#ggsave(filename = paste0(file_path,  "/maturity_level_mac2.pdf"), plot = maturity_level_kobo, width = 15, height = 10, units = "in", dpi = 300)
+
+
+
+
+```
+# EXECUTIVE SUMMARY
+
+Pangani, a historical town and key fishing hub, has faced a significant decline in its prawn fishery due to factors such as overexploitation, mangrove loss, pollution, and climate change. In response, the Pangani Mashariki and Msaraza Beach Management Units (BMUs), in collaboration with Mwambao Coastal Community Network Tanzania (MCCN), have been collecting prawn fishery data from July 2023 to June 2024 to establish a baseline for better management. To enhance data utilization, MCCN organized a participatory data analysis session with BMU members and data collectors, aiming to improve their capacity to analyze and interpret trends. Participants successfully calculated Catch Per Unit Effort (CPUE), created bar graphs, and engaged in discussions on the importance of data collection. The analysis revealed seasonal fluctuations in prawn catches, with peak CPUE observed in January and February, and variations between Pangani Mashariki and Msaraza. Participants also linked these trends to monsoon seasons, river flow, and fishing conditions. The exercise strengthened their understanding of data-driven decision-making, highlighting the importance of sustainable practices, including temporal closures. The session concluded with a call for responsible fishing and community-driven conservation efforts.
+
+# INTRODUCTION 
+
+Pangani is both a historical town and a vital hub for the fishing industry. Among its most important fisheries is the prawn fishery, which has been experiencing a significant decline over the years (@hamerlynck2008fish). Factors contributing to this decline include unsustainable over exploitation, mangrove cover loss, pollution, reduced river flow, erratic rainfall patterns, and climate change (@silas2023river). 
+
+In response to the declining prawn stocks, the government imposed a national closure for two years starting in 2008 (@semba2016decline). However, this initial closure did not achieve the desired recovery, leading to a second closure in 2012. Over the past decade, this second closure has shown some improvement in prawn stocks.
+
+Research that influenced the government's national closure grouped Pangani and Bagamoyo into one zone due to their similar characteristics (@silas2011review). However, it was later observed that prawn stock seasonality in Pangani was different from that in Bagamoyo (@mgawe2022prawns). Recognizing this discrepancy, Mwambao intervened with the government, requesting to halt the closure in Pangani to collect a year-long baseline that would better guide the management of prawn fisheries in the area.
+
+The Pangani Mashariki and Msaraza Beach Management Units (BMU), in collaboration with Mwambao Coastal Community Network Tanzania (MCCN), have been collecting data on prawn fisheries in the Pangani River estuary from July 2023 to June 2024. This year-long data collection aims to create a baseline for better management of the declining prawn stocks in the area.
+
+After a year of data collection, MCCN organized a participatory data analysis session with data collectors, BMU members, and other primary stakeholders. The session aimed to capacitate them with simple data analysis and interpretation techniques, demonstrate the importance of the collected data, explain the significance of closures for both community benefits and prawn stock sustainability, and help stakeholders understand the data's implications.
+
+## Objective
+
+The primary objective of this analysis was to educate  MCCN Data recording team and BMU members on the importance of their collected data, enabling them to comprehend simple analyses and interpret trends. This capacity-building initiative aimed to empower them to effectively present their data to various stakeholders, including fishers and government fisheries departments.
+
+# METHODOLOGY 
+
+The participatory data analysis session comprised ten members each from Pangani Mashariki (@tbl-attendee) and Msaraza (@tbl-attendee2). The session began with a general overview of prawn biology to provide fundamental knowledge.
+
+![Life cycle of shallow water prawns/penaeids of Tanzania (@silas2011review)](images/prawns_life_cycle.png){#fig-fig1}
+
+After the biology introductory the concept of average was introduced with values being provided to show how average is calculated (@fig-illustration). The formula for average was given as: 
+
+$$ 
+Wastani(Average) = \frac{Jumla(Total)}{Idadi(Count)}
+$${#eq-average}
+
+
+
+After the introductory session, the participants were divided into two groups. Each group was assigned the task of calculating the Catch Per Unit Effort (CPUE) for one bamvua (spring tide) using data record books specific to either Pangani Mashariki (@fig-grup1) or Msaraza (@fig-grup2). This hands-on activity was designed to familiarize the participants with basic data analysis techniques.
+
+::: {#fig-grups layout-ncol="2"}
+![Group number one calculating CPUE for a single spring tide for Pangani Mashariki as assigned ](images/grup1_drawn.jpg){#fig-grup1}
+
+![Group number two calculating CPUE for a single spring tide for Msaraza as assigned ](images/grup2_drwn.jpg){#fig-grup2}
+
+Groups convening as assigned to calculate CPUE against Spring tides to familiarize them with CPUE and average calculations
+:::
+
+Following the CPUE calculation exercise, the participants were introduced to the concept of bar graphs and their importance in data visualization . Each group was then provided with pre-calculated CPUE data up to May and asked to draw bar graphs based on this data. 
+
+![Illustrations of how to draw bar graphs by providing values as examples](images/graph_draw_session.jpg){#fig-illustration}
+
+The final task required each group to present and interpret their bar graphs in front of the wider group. This exercise aimed to enhance their understanding of data trends and the implications of their findings, as well as to build their confidence in presenting and explaining their data to various stakeholders.
+
+
+
+
+```{r attendee-list }
+#| label: tbl-attendee
+#| tbl-cap: "List of the Prawns Participatory Data Analysis Attendee"
+#| 
+
+tibble(
+  NAME = c("Amina Bakari", "Bibi Mohamed", "Fatima Mwindadi", "Ramadhani Bindo", "Mwajuma Mbwana", "Anorld Boniface", "Sauda Ibrahim", "Fatuma Zuberi", "Halima Kasimmu", "Shukurani Lazaro") ,
+   DESIGNATION = c("Data recorder", "Chairperson", "BMU record keeper", "BMU statistics", "BMU secretary", "BMU chairperson", "BMU statistics", "BMU assistant secretary", "Data recorder", "Assistant chairperson")
+   )|> 
+    flextable::flextable() |> 
+  flextable::autofit()
+```
+
+
+```{r attendee-list2 }
+#| label: tbl-attendee2
+#| tbl-cap: "List of the Prawns Participatory Data Analysis Attendee"
+#| 
+tibble(
+  NAME = c("Ally Ramadhani", "Musa Mchumi", "Asha Omar", "Mwajuma Iddi","Hadija Ahmed","Shufaa Bakari","Abubakar Evaristo", "Ally Sadiki", "Ramahan Kassimu", "Asia Kassimu") ,
+    DESIGNATION = c("BMU chairperson", "Fisher", "BMU assistant chaiperson", "Fisher", "Data recorder", "BMU statistics", "BMU secretary", "BMU accountant", "Data recorder", "BMU member")
+    ) |> 
+    flextable::flextable() |> 
+  flextable::autofit()
+
+```
+
+
+# RESULTS 
+
+## Participants engagement
+
+There was an active engagement of majority of the members in the session. The participants showed an above average level of understanding and was open to share the ideas between tradition ecological knowledge of the prawns from community members with scientific knowledge from facilitators. The two knowledge seem to supplement each other. Even though there was incidences of disparities between the two. the participants were eager to learn. 
+
+In the second session participants were able to correctly calculate the CPUE for each Bamvua. There was close supervision from Mr Ali and Mr Salim (Data manger Pangani). There was a lot of discussion in one group where different group members had different opinions on how to calculate but finally with assistance from Ali Mzee they came into a consensus. 
+
+For the third session participants in their respective groups drew graphs on general CPUE in Pangani Mashariki for group one (fig-graph1) and Msaraza in group two (fig-graph2). The groups were able to draw the graphs. 
+
+::: {#fig-graphs layout-ncol="2"}
+![Bar graph showing the trend of CPUE against month drawn by group number one](images/grup1_graph.jpg){#fig-graph1}
+
+![Bar graph showing the trend of CPUE against month drawn by group number two](images/grup2_graph.jpg){#fig-graph2}
+
+Graphs drawn by group one and two showing trends of CPUE against Months
+:::
+
+The forth session the two groups had presenters from each group to interpret the graphs (@fig-interpratation). For group one the presenter explained that the trend aligns with what was shown initially with the life-cycle. the second presenter also reflected on the same.
+
+::: {#fig-interpratation layout-ncol="2"}
+![Lorna giving the participants a short interpratation of the Group one graph](images/session.jpg){#fig-inter1}
+
+![One of the Group two participants giving his interpratation of the graph to the general audience](images/participant_interprating.jpg){#fig-inter2}
+
+Graph interpretation session where participants were given insights of what the graph for CPUE trend meant
+:::
+
+Graphs on different level of maturity was shown to try and compliment the CPUE and life cycle graphs.
+
+
+
+## Data analysis and interpratation
+
+The mean CPUE for the general prawns catch shows that in the beginning of the data collection there was little catches that shot up in December heading to January. The catches were highest in the month of January and February with a gradual decrease in march. 
+
+Comparing the two landing sites CPUE one from Pangani Mashariki and one from Msaraza. in Pangani Mashariki the trend was more or less below `r round(mean(pangani.mashariki.cpue$CPUE, na.rm = TRUE),2)` grams per fisher per day except for the month of `r pangani.mashariki.cpue$month[which(pangani.mashariki.cpue$Rank == 1)]` 2023 where the catches shot up to about `r round(max(pangani.mashariki.cpue$CPUE), 2)`. The lowest CPUE of `r round(min(pangani.mashariki.cpue$CPUE),2)` was observed in `r pangani.mashariki.cpue$month[which(pangani.mashariki.cpue$Rank == 10)]` In Msaraza CPUE was fluctuating much more. CPUE were highest in `r msaraza.cpue$month[which(msaraza.cpue$Rank == 1)]` 2024 where it was `r round(max(msaraza.cpue$CPUE),2)` , followed by `r msaraza.cpue$month[which(msaraza.cpue$Rank == 2)]`. The lowest CPUE  of `r min(msaraza.cpue$CPUE)` was recorded in  `r msaraza.cpue$month[which(msaraza.cpue$Rank == 11)]` as shown in @fig-fig3
+
+For the maturity two species out of four were chosen as they were of the highest CPUE, *F.indicus* (Kamba mweupe) (@fig-mweupe) and *P. monodon* (Kaji) (@fig-kaji). In Matakani the catches were dominated with maturity level I of Kaji with August having very small proportions of level II (@fig-fig4). In Pangani Mashariki on the other hand the was a mixture of different levels of maturity year round with December having the highest proportion of level I. July 2023 and February 2024 lacked any catches of the Kaji.
+
+Kamba mweupe in Msaraza was dominated by Level I. With months of August having level II and III and October having level V. Kamba weupe catches were very little in Pangani Mashariki with catches being composed of all level of maturity (@fig-fig4). 
+
+
+
+# DISCUSSION
+
+The participants especially the fishers had a good idea of when the Prawns CPUE changes. One fisher answered that most catches are during September to December which coincide with S.E Monsoon winds and rainy season as well as slightly in February to April. Lack of catches during other periods was oughted to ocean roughness especially during N.E monsoon winds but the fisher in Msaraza said there is more catches during September to November and mid February to June. River fishers fish year round and ought the decline to absence of rain. 
+
+The concept of CPUE was well understood with group taking Msaraza data. there was a little conflict and was solved as all of them had different ideas of coming into the answer and in the end consensus was reached. this shows how passionate they were to learn how to analyse this data. Group two with Pangani Mashariki data were well organised to the end and their work was smart showing understanding. 
+
+The bar graphs were a little confusing but with the engaging audience the concept was well understood. The groups were back together and engaged interactively in drawing graphs with different group members having different sets of chores which showed unity. graphs were drawn very smartly by both groups. For this exercise the graphs were well represented showing how well the understanding was.
+
+In the first group one person could not interpret the graph but rather read the values. this shows the difficulty in interpreting graphs. even though another member assisted the answer were good but not efficient. answers for the trend included rough winds, different spawning time which was also depicted in the pictures. the second group was the same. the participants showed enthusiasm in learning and sharing knowledge and were convinced with the importance of data collection as well as temporal prawns closures either government or locally imposed for prawns sustainability. 
+
+Members urged one another to be ambassadors of the information to other especially the fishermen. Lorna insisted that now that they know the importance its important to accept the bitter truth of using destructive fishing gears 
+
+
+
+# REFERENCE
+
+::: {#refs}
+:::
+
+
+# APPENDIX
+
+```{r catch trend}
+#| label: fig-fig3
+#| fig-cap: The CPUE against Months of Msaraza and Pangani Mashariki between July 2023 to May 2024
+#| fig-pos: H
+#| 
+ ggplot(data = month_cpue, aes(x = interaction(month, year), y  = CPUE,  group = village)) +
+  geom_line(aes( color = village), linewidth = 1) +
+  labs(x = "Month", y = "CPUE (g)") +
+  scale_x_discrete(guide = "axis_nested")+
+    scale_fill_discrete(name = "Village",
+                        labels = c("Msaraza", "Pangani Mashariki"))+
+  theme_bw()+
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+
+```
+
+
+
+
+```{r maturity level graph}
+#| label: fig-fig4
+#| fig-cap: The maturity level compositions in Msaraza and Pangani Mashariki during the period between July 2023 to April 2024
+#| fig-pos: H
+#| 
+
+ggplot(maturity_levels, aes(x = interaction(month,year), y = Count, fill =  maturity_level)) +
+  geom_bar(stat = "identity") +
+  #scale_y_log10() +
+  labs(x = "Date", y = "Count", fill = "Maturity") +
+  scale_x_discrete(guide = "axis_nested")+
+  facet_wrap(~ species + village)+
+  theme_bw() +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+```
+
+
+
+
+::: {#fig-fish-density layout-ncol="2"}
+![Picture of *F.indicus* (MWeupe) ](images/kamba mweupe.jpg){#fig-mweupe}
+
+![Picture of *P.monodon* (Kaji)](images/Kaji.jpg){#fig-kaji}
+
+![Picture of *M.monoceros* (Brown)](images/Brown.jpg){#fig-brown}
+
+Pictures of most common prawns species in Pangani
+:::
+
+
+

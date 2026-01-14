@@ -1,0 +1,986 @@
+Tarehe,Numba_ya_Boti_Mfano_1_2_n_k,Aina_ya_Chombo,Jina_la_Mvvuvi,Umri,Idadi_ya_Wavuvi,Mtego_uliotumika,Muda_wa_Kuondoka,Muda_wa_Kurudi,Eneo_la_Uvuvi,Aina_ya_chini_ya_Bahari,Bandari_ya_kushushia,Bamvua,Hali_ya_Bahari,Kaji,Kamba_weupe,Dura,Kitumbo,uzito_wa_jumla
+2023-08-02,1,Butugu,Saidi  kasim,52,1,Kimia,08:08:00.000+03:00,12:09:00.000+03:00,Mwanaunguja,Mchanga,Muhembo,Maji kujaa,Tulivu,1000,200,0,0,1200
+2023-08-02,2,Mtumbwi,Kasimu mwamed,38,1,Kimia,09:17:00.000+03:00,12:17:00.000+03:00,Kipwani,Mchanga,Muhembo,Maji kujaa,Tulivu,5000,4000,0,0,9000
+2023-08-02,3,Mtumbwi,Hija  raini,56,1,Kimia,02:01:00.000+03:00,14:02:00.000+03:00,Mwanaunguja,Mchanga,Mkoma,Maji kujaa,Tulivu,5800,1600,0,0,7400
+2023-08-02,1,Mtumbwi,Salim ally,36,1,Kimia,08:06:00.000+03:00,12:04:00.000+03:00,Jasini,Mwamba,Matakani,Maji Mafu,Upepo,1000,500,0,0,1500
+2023-08-02,2,Mtumbwi,Ruano,56,1,Kimia,09:14:00.000+03:00,12:17:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Upepo,1200,600,0,0,1800
+2023-08-02,2,Mtumbwi,Bonielias,42,1,Kimia,07:30:00.000+03:00,05:21:00.000+03:00,Mwinyiheri,Mchanga,Matakani,Maji kujaa,Mvua,500,200,0,10,710
+2023-08-02,11,Mtumbwi,Ramadhani kassimu,52,1,Kokoro,12:06:00.000+03:00,13:07:00.000+03:00,Dahali,Mwamba,Panduka,Maji Mafu,Mawimbi,300,200,100,50,650
+2023-08-02,2,Butugu,Ally omar,25,1,Kimia,12:10:00.000+03:00,14:11:00.000+03:00,Kipwani,Nyasi,Panduka,Maji Mafu,Tulivu,500,300,100,100,1000
+2023-08-02,3,Mashua,Bakari abdallah,32,1,Kimia,10:12:00.000+03:00,11:16:00.000+03:00,Mwanaunguja,Dindi,Panduka,Maji Mafu,Mawimbi,600,300,0,0,900
+2023-08-02,4,Mtumbwi,Omari saidi,30,1,Kimia,14:09:00.000+03:00,15:11:00.000+03:00,Dahali,Mchanga,Muhembo,Maji Mafu,Tulivu,80,50,20,10,160
+2023-08-02,1,Mtumbwi,Khamis,32,1,Kimia,10:06:00.000+03:00,15:07:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Mawimbi,1000,0,500,0,1500
+2023-08-02,2,Mashua,Hamad,35,2,Kokoro,16:19:00.000+03:00,18:19:00.000+03:00,Machebe,Nyasi,Matakani,Maji Mafu,Upepo,700,200,0,0,900
+2023-08-02,3,Mtumbwi,Salim,32,1,Kimia,10:25:00.000+03:00,14:23:00.000+03:00,Jasini,Mwamba,Matakani,Maji kujaa,Tulivu,700,400,200,0,1300
+2023-07-03,1,Mtumbwi,Juma mnimbo,40,1,Kimia,13:00:00.000+03:00,20:00:00.000+03:00,Kwa bi esta,Mwamba,Matakani,Maji Mafu,Upepo,200,200,0,0,400
+2023-07-04,2,Mtumbwi,Saidi rutengano,35,1,Kimia,14:00:00.000+03:00,22:00:00.000+03:00,Jasini,Tope,Matakani,Maji kujaa,Tulivu,0,0,0,0,0
+2023-08-03,1,Mtumbwi,Mwamedi ramadhani,28,1,Kimia,07:30:00.000+03:00,12:20:00.000+03:00,Buyuni,Dindi,Matakani,Maji kujaa,Tulivu,0,0,0,0,0
+2023-07-11,1,Mtumbwi,Juma rajabu,42,1,Kimia,03:30:00.000+03:00,03:30:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-11,2,Mtumbwi,Ramadhani frenk,23,1,Kimia,08:50:00.000+03:00,11:00:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,100,0,0,100
+2023-07-11,3,Mtumbwi,Juma msengi,65,1,Kimia,08:50:00.000+03:00,11:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,100,0,0,100
+2023-07-11,4,Butugu,Juma riko,23,1,Kimia,07:00:00.000+03:00,11:50:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-13,1,Mtumbwi,Bonifasi maiko,62,1,Kimia,05:00:00.000+03:00,11:50:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,1100,0,0,1100
+2023-07-13,2,Mtumbwi,Ali khashim ,42,1,Kimia,08:30:00.000+03:00,02:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,11400,0,0,11400
+2023-08-03,1,Mtumbwi,Salimu  saalro,23,1,Kimia,01:27:00.000+03:00,19:28:00.000+03:00,Jasini,Dindi,Matakani,Maji kujaa,Tulivu,200,0,0,0,200
+2023-08-03,1,Mtumbwi,Saidi issa,38,1,Kimia,02:37:00.000+03:00,19:40:00.000+03:00,Jasini,Dindi,Matakani,Maji kujaa,Upepo,0,0,0,0,0
+2023-08-03,2,Mtumbwi,"Ramadhani,furenk",32,1,Kimia,03:45:00.000+03:00,19:46:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji kujaa,Upepo,0,0,0,0,0
+2023-08-02,1,Mtumbwi,Jumaa waziri,36,1,Kimia,08:50:00.000+03:00,11:51:00.000+03:00,Jasini,Dindi,Matakani,Maji kujaa,Upepo,0,100,0,0,100
+2023-08-03,2,Mtumbwi,Salimu mbwana,33,1,Kimia,07:56:00.000+03:00,12:56:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,500,0,0,500
+2023-08-03,3,Mtumbwi,Emedi freki,35,1,Kimia,07:01:00.000+03:00,12:01:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-16,1,Mguu,Bakari,52,1,Kokoro,10:30:00.000+03:00,15:31:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-08-26,1,Mguu,Aly mshauri,35,1,Kokoro,06:03:00.000+03:00,09:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1004,0,0,0,1004
+2023-08-26,2,Mguu,Yahaya mwamedi,40,1,Kokoro,06:48:00.000+03:00,09:48:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,646,0,0,0,646
+2023-08-26,3,Mguu,Hija  mwamedi,57,1,Kokoro,06:52:00.000+03:00,09:52:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,180,0,0,0,180
+2023-07-03,1,Mtumbwi,Mwemedi Ramadhani,28,1,Kimia,07:30:00.000+03:00,12:20:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji kujaa,Tulivu,0,0,0,0,0
+2023-07-03,2,Mtumbwi,Ruwano yohana,57,1,Kimia,15:00:00.000+03:00,15:00:00.000+03:00,Machebe,Dindi,Matakani,Maji kujaa,Tulivu,0,0,0,0,0
+2023-07-04,1,Mtumbwi,Said  isa,38,1,Kimia,08:01:00.000+03:00,13:15:00.000+03:00,Jasini,Dindi,Matakani,Maji kujaa,Upepo,0,0,0,0,0
+2023-07-04,2,Mtumbwi,Ramadhani frenki,32,1,Kimia,07:17:00.000+03:00,13:20:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji kujaa,Upepo,0,0,0,0,0
+2023-07-11,1,Mtumbwi,Juma Rajabu,42,1,Kimia,08:00:00.000+03:00,15:30:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-11,2,Mtumbwi,Ramadhani frenki,32,1,Kimia,08:30:00.000+03:00,17:00:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,100,0,0,100
+2023-07-11,3,Mtumbwi,Juma msengi,65,1,Kimia,08:00:00.000+03:00,17:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,100,0,0,100
+2023-07-11,4,Mtumbwi,Jumaa Riko,23,1,Kimia,08:00:00.000+03:00,17:50:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-11,5,Mtumbwi,Elizabeth petro,50,1,Kimia,08:00:00.000+03:00,18:07:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-12,1,Mtumbwi,Juma waziri,36,1,Kimia,08:00:00.000+03:00,10:56:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,800,0,0,800
+2023-07-12,2,Mtumbwi,Salimu mbwana,33,1,Kimia,07:30:00.000+03:00,12:20:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,500,0,0,500
+2023-07-12,3,Mtumbwi,Emedi frenki,35,1,Kimia,07:30:00.000+03:00,12:25:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,1000,0,0,1000
+2023-07-12,4,Mtumbwi,Mtumweni msengi,36,1,Kimia,07:30:00.000+03:00,12:55:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-07-12,5,Mtumbwi,Ramadhani juma,25,1,Kimia,07:30:00.000+03:00,13:00:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-07-13,1,Mtumbwi,Bonfasi maiko,62,1,Kimia,05:00:00.000+03:00,11:50:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,1100,0,0,1100
+2023-07-13,2,Mtumbwi,Ali Ashimu,42,1,Kimia,08:30:00.000+03:00,14:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1400,0,0,1400
+2023-07-13,3,Mtumbwi,Upina musa,35,1,Kimia,08:30:00.000+03:00,14:30:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2023-07-13,4,Mtumbwi,Kijoka juma,22,1,Kimia,11:00:00.000+03:00,15:00:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,300,0,0,300
+2023-07-13,5,Mtumbwi,Abdallah kumurwa,37,1,Kimia,11:00:00.000+03:00,15:20:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,1300,0,0,1300
+2023-07-12,1,Mtumbwi,Ally.hashimu,43,1,Kimia,08:00:00.000+03:00,12:01:00.000+03:00,Matakani,Dindi,Matakani,Maji kujaa,Tulivu,0,200,0,0,200
+2023-07-03,2,Mtumbwi,Mtumweni.msengi,36,1,Kimia,12:36:00.000+03:00,12:48:00.000+03:00,Matakani,Dindi,Matakani,Maji kujaa,Tulivu,0,0,0,0,0
+2023-07-04,1,Mtumbwi,Said.rutegano,36,1,Kimia,08:00:00.000+03:00,13:00:00.000+03:00,Jasini,Dindi,Matakani,Maji kujaa,Tulivu,0,0,0,0,0
+2023-07-04,2,Mtumbwi,Upina.oseni,40,1,Kimia,06:00:00.000+03:00,10:59:00.000+03:00,Matakani,Dindi,Matakani,Maji kujaa,Upepo,0,0,0,0,0
+2023-07-11,1,Mtumbwi,Dura.hasani,55,1,Kimia,19:01:00.000+03:00,09:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-11,2,Mtumbwi,Waziristan.adeusi,42,1,Kimia,06:00:00.000+03:00,23:03:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-11,3,Mtumbwi,Oscar.emedi,60,1,Kimia,06:14:00.000+03:00,14:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-07-11,4,Mtumbwi,Said.bakari,55,1,Kimia,08:00:00.000+03:00,12:17:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-11,5,Mtumbwi,Mtumwen.msengi,36,1,Kimia,07:00:00.000+03:00,12:17:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-12,1,Mtumbwi,Ally.hashimu,43,1,Kimia,08:00:00.000+03:00,12:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,600,0,0,600
+2023-07-12,2,Mtumbwi,Juma.samweri,42,1,Kimia,07:05:00.000+03:00,13:09:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1,0,0,1
+2023-07-12,3,Mtumbwi,Deriki.deo,26,1,Kimia,07:00:00.000+03:00,13:09:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,2,0,0,202
+2023-07-12,4,Mtumbwi,Ruhano.yohana,55,1,Kimia,07:50:00.000+03:00,13:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,700,0,0,700
+2023-07-13,1,Mtumbwi,Athumani Ibrahim,29,1,Kimia,07:30:00.000+03:00,13:43:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2023-07-14,2,Mtumbwi,Mausi.halfa,30,1,Kimia,11:25:00.000+03:00,14:50:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1,0,0,1
+2023-07-13,3,Mtumbwi,Said.rutengano,35,1,Kimia,07:00:00.000+03:00,14:52:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,300,0,0,300
+2023-07-13,4,Mtumbwi,Adamu.makerula,42,1,Kimia,08:42:00.000+03:00,14:56:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,300,0,0,300
+2023-07-13,5,Mtumbwi,Juma.mnimbo,42,1,Kimia,06:00:00.000+03:00,15:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-10,1,Mtumbwi,Ally Hashimu,43,1,Kimia,08:00:00.000+03:00,12:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,200,0,0,400
+2023-08-10,2,Mtumbwi,Mtumweni Msengi,36,1,Kimia,05:35:00.000+03:00,12:48:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,400,0,0,400
+2023-08-10,3,Mtumbwi,Kijoka Juma,26,1,Kimia,08:00:00.000+03:00,13:01:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-08-10,4,Mtumbwi,Hassan Mkongoji,29,1,Kimia,05:00:00.000+03:00,13:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,200,0,0,200
+2023-08-10,5,Mtumbwi,Mudi Bindo,30,1,Kimia,07:00:00.000+03:00,20:02:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-24,1,Mtumbwi,Ramadhani Kinyonga,54,1,Kimia,07:15:00.000+03:00,14:01:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-24,2,Mtumbwi,Shukurani Razalo,35,1,Kimia,06:00:00.000+03:00,14:10:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-24,3,Mtumbwi,Maneno Juma,28,1,Kimia,09:00:00.000+03:00,15:05:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-26,1,Mtumbwi,Mfaume Bindo,29,1,Kimia,07:00:00.000+03:00,11:10:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-26,2,Mtumbwi,Ramadhani Fenki,42,1,Kimia,07:00:00.000+03:00,23:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-28,1,Mtumbwi,Said Lutengano,35,1,Kimia,07:00:00.000+03:00,13:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-11,1,Mtumbwi,Mtumweni Msengi,36,1,Kimia,08:00:00.000+03:00,13:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-11,2,Mtumbwi,Rama Mwanyiro,27,1,Kimia,09:08:00.000+03:00,14:28:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,400,200,0,0,600
+2023-08-11,3,Mtumbwi,Kijoka Juma,26,1,Kimia,08:00:00.000+03:00,14:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-11,4,Mtumbwi,John Msalaba,60,1,Kimia,08:05:00.000+03:00,14:31:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-11,5,Mtumbwi,Timotheo Mahala,57,1,Kimia,08:11:00.000+03:00,14:33:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-08-25,1,Mtumbwi,Mtumweni Msengi,36,1,Kimia,08:00:00.000+03:00,14:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-25,2,Mtumbwi,Bakari Zuberi,50,1,Kimia,08:15:00.000+03:00,14:19:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-25,3,Mtumbwi,Akida Mwanjovu,55,1,Kimia,09:30:00.000+03:00,15:25:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-12,1,Mtumbwi,Ramadhani Kinyonga,40,1,Kimia,11:15:00.000+03:00,16:46:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-12,2,Mtumbwi,Shabani Iddi,30,1,Kimia,08:00:00.000+03:00,16:49:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-12,3,Mtumbwi,Kidume Hemedi,53,1,Kimia,07:00:00.000+03:00,16:51:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-12,4,Mtumbwi,Maneno Juma,28,1,Kimia,09:10:00.000+03:00,16:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-27,1,Mtumbwi,Muhammed Ramadhani,35,1,Kimia,07:00:00.000+03:00,15:54:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,500,4400,0,0,4900
+2023-08-27,2,Mtumbwi,Ally Hashimu,43,1,Kimia,06:00:00.000+03:00,16:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,600,3000,0,0,3600
+2023-08-10,1,Mtumbwi,Diamond Raison,30,1,Kimia,07:30:00.000+03:00,12:04:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,300,0,0,300
+2023-08-10,2,Mtumbwi,Ramadhani shabani,40,1,Kimia,07:30:00.000+03:00,14:05:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,200,500,0,0,700
+2023-08-10,3,Mtumbwi,Juma mnimbo,40,1,Kimia,07:30:00.000+03:00,13:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,400,1500,0,0,1900
+2023-08-10,4,Mtumbwi,Mzee msengi,45,1,Kimia,07:30:00.000+03:00,13:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-11,1,Mtumbwi,Shukurani lazaro,37,1,Kimia,08:20:00.000+03:00,13:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,200,0,0,200
+2023-08-11,2,Mtumbwi,Salimu sadro,23,1,Kimia,07:30:00.000+03:00,14:25:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,200,600,0,0,800
+2023-08-11,3,Mtumbwi,Patriki sliva,47,1,Kimia,08:30:00.000+03:00,14:53:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-11,4,Mtumbwi,Ramadhani juma,26,1,Kimia,07:30:00.000+03:00,15:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,300,0,0,300
+2023-08-11,5,Mtumbwi,Adamu makerure,35,1,Kimia,07:30:00.000+03:00,15:05:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,200,0,0,200
+2023-08-12,1,Mtumbwi,Waziri Adeusi,35,1,Kimia,09:00:00.000+03:00,16:05:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-12,2,Mtumbwi,Ramadhani juma,26,1,Kimia,09:30:00.000+03:00,16:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-12,3,Mtumbwi,Mtumweni msengi,36,1,Kimia,10:00:00.000+03:00,16:20:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-14,1,Mtumbwi,Said Bakari,50,1,Kimia,05:30:00.000+03:00,09:00:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-14,2,Mtumbwi,Ali Ashimu,44,1,Kimia,06:02:00.000+03:00,09:30:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-14,3,Mtumbwi,Adamu makerure,35,1,Kimia,08:30:00.000+03:00,15:03:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-14,4,Mtumbwi,Ramadhani Shabani,40,1,Kimia,09:00:00.000+03:00,15:15:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-24,1,Mtumbwi,Ramadhani juma,26,1,Kimia,10:00:00.000+03:00,11:09:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-24,2,Mtumbwi,Mtumweni Msengi,36,1,Kimia,08:00:00.000+03:00,11:28:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-25,1,Mtumbwi,Mzee msengi,45,1,Kimia,08:30:00.000+03:00,13:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-25,2,Mtumbwi,Salimu Mbwana,34,1,Kimia,08:15:00.000+03:00,13:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-08-26,1,Mtumbwi,Juma Msengi,52,1,Kimia,18:00:00.000+03:00,06:35:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-26,2,Mtumbwi,Mausi Alifa,29,1,Kimia,13:00:00.000+03:00,06:39:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-26,3,Mtumbwi,Ramadhani juma,26,1,Kimia,19:00:00.000+03:00,06:48:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-26,4,Mtumbwi,Said Bakari,50,1,Kimia,23:00:00.000+03:00,06:50:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-08-27,1,Mtumbwi,Jumaa jabiri,35,1,Kimia,08:30:00.000+03:00,16:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,100,500,300,300,1200
+2023-08-27,2,Mtumbwi,Waziri Adeusi,28,1,Kimia,08:00:00.000+03:00,16:33:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,200,0,0,200
+2023-08-14,1,Mtumbwi,Ramadhani Kinyonga,52,1,Kimia,10:30:00.000+03:00,14:30:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-07-14,2,Mtumbwi,Said Bakari,55,1,Kimia,11:30:00.000+03:00,15:30:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-07-14,3,Mtumbwi,Ramadhani juma,22,1,Kimia,07:00:00.000+03:00,15:57:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-14,4,Mtumbwi,Gasifali Enoki,40,1,Kimia,09:30:00.000+03:00,16:45:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,1000,0,0,1000
+2023-07-15,1,Mtumbwi,Juma 0mari,35,1,Kimia,08:00:00.000+03:00,15:45:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-15,2,Mtumbwi,Ali juliasi,40,1,Kimia,07:00:00.000+03:00,15:50:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-15,3,Mtumbwi,Mtumweni msengi,36,1,Kimia,01:00:00.000+03:00,16:20:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-26,1,Mtumbwi,Juma msengi,50,1,Kimia,08:00:00.000+03:00,11:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,300,0,0,300
+2023-07-26,2,Mtumbwi,Salimu sadro,23,1,Kimia,08:00:00.000+03:00,11:40:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,800,0,0,800
+2023-07-26,3,Mtumbwi,Mtumweni msengi,36,1,Kimia,08:30:00.000+03:00,11:45:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,300,0,0,300
+2023-07-26,4,Mtumbwi,Adamu makerure,35,1,Kimia,08:00:00.000+03:00,11:50:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,800,0,0,800
+2023-07-27,1,Mtumbwi,Kijoka juma,22,1,Kimia,08:30:00.000+03:00,12:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,500,0,0,500
+2023-07-27,2,Mtumbwi,Gasipari Enoki,40,1,Kimia,07:00:00.000+03:00,12:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,700,0,0,700
+2023-07-27,3,Mtumbwi,Said bakari,50,1,Kimia,08:30:00.000+03:00,12:40:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-28,1,Mtumbwi,Juma mnimbo,40,1,Kimia,08:30:00.000+03:00,11:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-07-28,2,Mtumbwi,Isa joni,31,1,Kimia,08:30:00.000+03:00,12:05:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,200,0,0,200
+2023-09-10,1,Mguu,Mkombozi mwamedi,65,1,Kokoro,06:02:00.000+03:00,09:03:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,806,0,0,0,806
+2023-09-11,1,Mguu,Hamisi maneno,42,1,Kokoro,06:07:00.000+03:00,09:08:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,366,50,0,0,416
+2023-09-11,2,Mguu,Odero,50,1,Kokoro,06:11:00.000+03:00,09:11:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,198,72,0,0,270
+2023-09-11,3,Mguu,Waziri  mridu,60,1,Kokoro,06:14:00.000+03:00,09:14:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,153,0,0,0,153
+2023-09-12,1,Mguu,Ally mwamedi,35,1,Kokoro,06:00:00.000+03:00,08:01:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,81,0,0,81
+2023-09-12,2,Mguu,Saidi hassani,36,1,Kokoro,06:00:00.000+03:00,08:05:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,35,0,0,35
+2023-09-12,2,Mguu,All mshauri,32,1,Kokoro,06:00:00.000+03:00,08:10:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,35,0,0,35
+2023-09-14,1,Mguu,Banda,32,1,Kokoro,06:05:00.000+03:00,08:10:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,35,0,0,35
+2023-09-14,2,Mguu,Aweso salimu ,48,1,Kokoro,08:00:00.000+03:00,09:00:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,18,41,0,0,59
+2023-09-14,2,Mguu,Aweso salimu,48,1,Kokoro,08:05:00.000+03:00,09:05:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,18,41,0,0,59
+2023-09-25,1,Mguu,Abdala. Mshauli,72,1,Kokoro,06:21:00.000+03:00,09:22:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,102,20,0,0,122
+2023-09-09,1,Mtumbwi,Salumu sadro,23,1,Kimia,05:05:00.000+03:00,01:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-09,2,Mtumbwi,Ramadhani kinyonga,52,1,Kimia,05:30:00.000+03:00,01:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-10,3,Mtumbwi,Said  bakari,50,1,Kimia,06:10:00.000+03:00,02:43:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-10,4,Mtumbwi,Ramadhani juma,26,1,Kimia,06:30:00.000+03:00,01:10:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-10,5,Mtumbwi,Mtumweni msengi,36,1,Kimia,07:15:00.000+03:00,01:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-08,1,Mtumbwi,Ruano yohana,55,1,Kimia,10:43:00.000+03:00,14:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2023-09-08,2,Mtumbwi,Mzee msengi,45,1,Kimia,07:00:00.000+03:00,02:45:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-11,1,Mtumbwi,Salimu mbwana,34,1,Kimia,07:30:00.000+03:00,01:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-11,2,Mtumbwi,Jumaa samweli,40,1,Kimia,07:00:00.000+03:00,01:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-11,3,Mtumbwi,Ramadhani juma,26,1,Kimia,08:30:00.000+03:00,01:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-23,1,Mtumbwi,Said bakari,50,1,Kimia,07:30:00.000+03:00,11:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-23,2,Mtumbwi,Salum sadro,23,1,Kimia,07:30:00.000+03:00,11:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-23,3,Mtumbwi,Ruano yohana,55,1,Kimia,05:30:00.000+03:00,11:20:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-24,1,Mtumbwi,Waziri Adeusi,27,1,Kimia,09:00:00.000+03:00,05:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,1000,0,0,1500
+2023-09-24,2,Mtumbwi,Ruano Yohana,55,1,Kimia,09:30:00.000+03:00,05:40:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-09-24,3,Mtumbwi,Ramadhani Shabani,40,1,Kimia,09:30:00.000+03:00,06:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2023-09-24,4,Mtumbwi,SamsonHombwe,39,1,Kimia,10:00:00.000+03:00,06:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-09-25,1,Mtumbwi,Mbwana Jeke,72,1,Kimia,22:08:00.000+03:00,01:55:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-25,2,Mtumbwi,Salumu Sadro,23,1,Kimia,10:01:00.000+03:00,02:04:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1700,0,0,1700
+2023-09-25,3,Mtumbwi,Sefuchapa Amdi,43,1,Kimia,10:01:00.000+03:00,02:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-12,1,Mtumbwi,Ramadhani shabani,40,1,Kimia,01:06:00.000+03:00,06:10:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-12,2,Mtumbwi,Ali Ashimu,42,1,Kimia,08:00:00.000+03:00,13:01:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-12,3,Mtumbwi,Ramadhani juma,26,1,Kimia,09:03:00.000+03:00,02:03:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-12,4,Mtumbwi,Adamu Makerure,35,1,Kimia,08:03:00.000+03:00,02:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-08,12,Mtumbwi,Ramadhani.mgamba,40,1,Kimia,06:00:00.000+03:00,12:55:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,400,12,0,0,412
+2023-09-24,1,Mtumbwi,Ruhano.yohana,55,1,Kimia,07:00:00.000+03:00,12:38:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,200,8000,0,0,8200
+2023-09-24,2,Mtumbwi,Kidume.emedi,53,1,Kimia,07:15:00.000+03:00,12:38:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,200,9000,0,0,9200
+2023-09-09,1,Mtumbwi,Bakari.zuberi,50,1,Kimia,05:00:00.000+03:00,13:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-09,2,Mtumbwi,Kijoka.juma,26,1,Kimia,07:10:00.000+03:00,13:28:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-10,1,Mtumbwi,Ally.hashimu,43,1,Kimia,07:35:00.000+03:00,11:14:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-10,2,Mtumbwi,Haridi.ramadhani,32,1,Kimia,07:00:00.000+03:00,14:14:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-12,1,Mtumbwi,Kidume.emedi,53,1,Kimia,05:00:00.000+03:00,11:41:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,600,1300,0,0,1900
+2023-09-11,2,Mtumbwi,Juma.samweri,45,1,Kimia,06:00:00.000+03:00,14:07:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,100,400,0,0,500
+2023-09-11,3,Mtumbwi,Dai.raisoni,41,1,Kimia,07:00:00.000+03:00,14:41:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,400,900,0,0,1300
+2023-09-11,4,Mtumbwi,Maneno.juma,26,1,Kimia,05:00:00.000+03:00,15:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-25,1,Mtumbwi,Asumani sefu,52,1,Kimia,07:00:00.000+03:00,14:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-09-25,2,Mtumbwi,Emed.freki,39,1,Kimia,08:00:00.000+03:00,14:16:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,800,0,0,800
+2023-09-25,3,Mtumbwi,"Muhamed,saidi",45,1,Kimia,08:00:00.000+03:00,14:18:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1600,0,0,1600
+2023-09-12,1,Mtumbwi,Ally.hashimu,43,1,Kimia,05:01:00.000+03:00,11:01:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-12,2,Mtumbwi,Rama.twaha,33,1,Kimia,07:00:00.000+03:00,12:03:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-12,3,Mtumbwi,Sarimu.juma,26,1,Kimia,06:15:00.000+03:00,12:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-12,4,Mtumbwi,Maneno.juma,26,1,Kimia,07:00:00.000+03:00,19:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-11,1,Mtumbwi,Kidume Hemedi,33,1,Kimia,05:00:00.000+03:00,11:41:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,600,1300,0,0,1900
+2023-09-11,2,Mtumbwi,Juma Samwel,45,1,Kimia,06:00:00.000+03:00,14:07:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,100,400,0,0,500
+2023-09-11,3,Mtumbwi,Dai Raisoni,41,1,Kimia,07:00:00.000+03:00,14:41:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,400,900,0,0,1300
+2023-09-11,4,Mtumbwi,Maneno Juma,26,1,Kimia,05:00:00.000+03:00,15:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-23,0,Mtumbwi,Hakuna,0,1,Kimia,18:22:00.000+03:00,20:07:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-23,2,Mtumbwi,Hakuna,0,1,Kimia,11:10:00.000+03:00,23:11:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-09-24,1,Mtumbwi,Ruwano Yohana,55,1,Kimia,07:00:00.000+03:00,12:25:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,200,8000,0,0,8200
+2023-09-24,2,Mtumbwi,Kidume Hemedi,53,1,Kokoro,07:15:00.000+03:00,12:38:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,200,9000,0,0,9200
+2023-09-11,1,Mguu,Yahaya mwamed,45,1,Kokoro,06:16:00.000+03:00,09:17:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,636,83,0,0,719
+2023-09-15,1,Mguu,Ali mshauri,32,1,Kokoro,10:00:00.000+03:00,10:10:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,67,0,0,67
+2023-09-25,1,Mguu,Ali mshaur,32,1,Kokoro,06:00:00.000+03:00,08:20:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,60,16,0,0,76
+2023-09-25,2,Mguu,Mgaza,45,1,Kokoro,06:00:00.000+03:00,08:31:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,58,0,0,0,58
+2023-09-25,3,Mguu,Musa mngumi,55,1,Kokoro,08:00:00.000+03:00,09:10:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,264,0,0,0,264
+2023-09-25,1,Mtumbwi,Abc,42,1,Kokoro,09:24:00.000+03:00,09:25:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-09-27,1,Mguu,Yahaya mwamed,45,1,Kokoro,06:19:00.000+03:00,10:19:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Upepo,303,0,0,0,303
+2023-09-27,2,Mguu,Jumanne ramadhani,30,1,Kokoro,06:23:00.000+03:00,10:23:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Upepo,137,0,0,0,137
+2023-09-27,3,Mguu,Abasi.  Mwamed,35,1,Kokoro,06:28:00.000+03:00,10:28:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Upepo,800,0,0,0,800
+2023-09-27,4,Mguu,Ali mshauri,,1,Kokoro,06:32:00.000+03:00,10:33:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Upepo,1000,0,0,0,1000
+2023-09-27,5,Mguu,Haji kassim,33,1,Kokoro,06:37:00.000+03:00,10:37:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Upepo,200,0,0,0,200
+2023-09-27,1,Mguu,Mohamedi laini,57,1,Kokoro,06:00:00.000+03:00,04:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,1500,0,0,0,1500
+2023-09-27,2,Mguu,Abdallah Omary,52,1,Kokoro,06:00:00.000+03:00,04:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,100,0,0,0,100
+2023-09-27,3,Mguu,Mgaya Eklendi,70,1,Kokoro,06:00:00.000+03:00,10:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,600,0,0,0,600
+2023-09-27,4,Mguu,Abdallah mshauri,70,1,Kokoro,06:00:00.000+03:00,10:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,100,0,0,0,100
+2023-09-27,5,Mguu,Mkombozi,70,1,Kokoro,06:00:00.000+03:00,10:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,1,0,0,0,1
+2023-09-27,1,Mguu,Mohamedi laini ,57,1,Kokoro,06:00:00.000+03:00,04:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,1500,0,0,0,1500
+2023-09-27,2,Mguu,Abdallah Omary,52,1,Kokoro,06:00:00.000+03:00,06:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,100,0,0,0,100
+2023-09-27,3,Mguu,Mgaya eklendi,45,1,Kokoro,06:00:00.000+03:00,06:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,600,0,0,0,600
+2023-09-27,4,Mguu,Abdallah mshauri ,70,1,Kokoro,06:00:00.000+03:00,04:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,100,0,0,0,100
+2023-09-27,5,Mguu,Mkombozi,70,1,Kokoro,06:00:00.000+03:00,04:00:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,1,0,0,0,1
+2023-10-07,1,Mtumbwi,Anodi Bonfasi,30,1,Kimia,07:00:00.000+03:00,10:10:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2400,0,0,2400
+2023-10-07,2,Mtumbwi,Jumaa Samweli,40,1,Kimia,07:00:00.000+03:00,10:19:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,2700,0,0,2900
+2023-10-07,3,Mtumbwi,Mwemedi Ramadhani,28,1,Kimia,07:00:00.000+03:00,10:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-10-07,4,Mtumbwi,Ruano Yohana,55,1,Kimia,07:00:00.000+03:00,10:40:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,200,0,0,200
+2023-10-07,1,Mtumbwi,Sarimu juma,29,1,Kimia,07:00:00.000+03:00,10:25:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2023-10-07,2,Mtumbwi,Juma msengi,45,1,Kimia,06:00:00.000+03:00,10:29:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,4000,0,0,4000
+2023-10-07,3,Mtumbwi,Said rutengano,36,1,Kimia,07:15:00.000+03:00,10:37:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2500,0,0,2500
+2023-10-07,4,Mtumbwi,Sarimu mbwana,36,1,Kimia,07:33:00.000+03:00,10:46:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2023-10-07,5,Mtumbwi,Kidume emedi,53,1,Kimia,19:30:00.000+03:00,10:48:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,4700,0,0,4700
+2023-10-08,1,Mtumbwi,Hoseni Musa,45,1,Kimia,07:00:00.000+03:00,11:40:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,200,4500,0,0,4700
+2023-10-08,2,Mtumbwi,Waziri Adeusi,35,1,Kimia,07:00:00.000+03:00,11:45:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,600,11400,0,0,12000
+2023-10-08,3,Mtumbwi,Juma Mnimbo,40,1,Kimia,08:30:00.000+03:00,00:39:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,3600,0,0,3600
+2023-10-08,4,Mtumbwi,Shukurani Lazaro,35,1,Kimia,07:00:00.000+03:00,00:47:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2023-10-08,5,Mtumbwi,Ramadhani  Bindo,23,1,Kimia,07:00:00.000+03:00,01:02:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,7000,0,0,7000
+2023-10-08,1,Mguu,Mussa kurunguyea,37,1,Kokoro,06:00:00.000+03:00,10:02:00.000+03:00,Muhembo,Dindi,Muhembo,Maji kujaa,Upepo,1800,0,0,0,1800
+2023-10-08,2,Mguu,Ally mshauri,32,1,Kokoro,06:00:00.000+03:00,04:05:00.000+03:00,Muhembo,Dindi,Muhembo,Maji kujaa,Mawimbi,646,0,0,0,646
+2023-10-08,3,Mguu,Alawi ally,57,1,Kokoro,06:00:00.000+03:00,09:17:00.000+03:00,Muhembo,Dindi,Muhembo,Maji kujaa,Mawimbi,1500,0,0,0,1500
+2023-10-08,4,Mguu,Maneno thimotheo,43,1,Kokoro,08:30:00.000+03:00,10:15:00.000+03:00,Muhembo,Dindi,Muhembo,Maji kujaa,Mawimbi,400,0,0,0,400
+2023-10-08,5,Mguu,Kassim mohamedi,67,1,Kokoro,08:15:00.000+03:00,11:15:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Upepo,700,0,0,0,700
+2023-10-08,1,Mtumbwi,Mtumweni msengi,36,1,Kimia,08:00:00.000+03:00,12:32:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2023-10-08,2,Mtumbwi,Rama haridi,22,1,Kimia,07:00:00.000+03:00,12:34:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2023-10-08,3,Mtumbwi,Alliy juliasi,40,1,Kimia,07:00:00.000+03:00,12:41:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,6000,0,0,6000
+2023-10-08,4,Mtumbwi,Juma samweri,45,1,Kimia,07:16:00.000+03:00,12:43:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2023-10-08,5,Mtumbwi,Maneno juma,33,1,Kimia,07:00:00.000+03:00,13:00:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,300,13000,0,0,13300
+2023-10-09,1,Mtumbwi,Adamu Makerure,37,1,Kimia,07:30:00.000+03:00,00:30:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,500,1000,0,0,1500
+2023-10-09,2,Mtumbwi,Isa Joni,33,1,Kimia,07:30:00.000+03:00,00:35:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,500,1500,0,0,2000
+2023-10-09,3,Mtumbwi,Ali Juliasi,40,1,Kimia,19:30:00.000+03:00,00:40:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,200,1000,0,0,1200
+2023-10-09,4,Mtumbwi,Ruano Yohana,55,1,Kimia,06:30:00.000+03:00,00:50:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-10-09,5,Mtumbwi,Said Bakari,50,1,Kimia,07:30:00.000+03:00,00:50:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-10-09,1,Mtumbwi,Mausi.halfa,30,1,Kimia,07:30:00.000+03:00,12:15:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,0,2000,0,0,2000
+2023-10-09,2,Mtumbwi,Juma.mnimbo,40,1,Kimia,07:15:00.000+03:00,12:17:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-10-09,3,Mtumbwi,Juma.samweri,40,1,Kimia,07:00:00.000+03:00,12:25:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Upepo,0,500,0,0,500
+2023-10-09,4,Mtumbwi,Adidas.muhamedi,31,1,Kimia,07:31:00.000+03:00,12:31:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-10-08,1,Mtumbwi,Kombo,,1,Kokoro,06:29:00.000+03:00,10:29:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,655,0,0,0,655
+2023-10-08,2,Mguu,Mshauri,70,1,Kokoro,06:36:00.000+03:00,10:36:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,996,0,0,0,996
+2023-10-08,3,Mguu,Hamisi maneno,,1,Kokoro,06:40:00.000+03:00,10:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1300,0,0,0,1300
+2023-10-08,4,Mguu,Muhamedi,,1,Kokoro,06:42:00.000+03:00,10:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,500,0,0,0,500
+2023-10-08,5,Mguu,Musa,,1,Kokoro,06:45:00.000+03:00,10:45:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,177,0,0,0,177
+2023-10-10,1,Mguu,Hudero,37,1,Kokoro,10:12:00.000+03:00,10:30:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Mawimbi,1,0,0,0,1
+2023-10-10,2,Mguu,Mwedo,57,1,Kokoro,09:57:00.000+03:00,10:02:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Mawimbi,1,0,0,0,1
+2023-10-10,3,Mguu,Waziri,32,1,Kokoro,06:03:00.000+03:00,10:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Mawimbi,200,0,0,0,200
+2023-10-10,4,Mguu,Ally mtanga,57,1,Kokoro,08:05:00.000+03:00,10:05:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Mawimbi,500,0,0,0,500
+2023-10-10,5,Mguu,Nundu haji,25,1,Kokoro,08:06:00.000+03:00,10:07:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Mawimbi,500,0,0,0,500
+2023-10-10,1,Mtumbwi,Juma.riko,25,1,Kimia,05:00:00.000+03:00,08:25:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Upepo,0,500,0,0,500
+2023-10-10,2,Mtumbwi,Juma.msengi,52,1,Kimia,07:15:00.000+03:00,08:33:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Upepo,0,0,0,0,0
+2023-10-10,3,Mtumbwi,Muhammed.ramadhani,37,1,Kimia,05:11:00.000+03:00,08:33:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Upepo,0,0,0,0,0
+2023-10-10,4,Mtumbwi,Chuba.bindo,23,1,Kimia,05:00:00.000+03:00,10:42:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Tulivu,0,5000,0,0,5000
+2023-10-11,1,Mtumbwi,Mfaume Bindo,27,1,Kimia,05:30:00.000+03:00,08:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,300,0,0,300
+2023-10-10,2,Mtumbwi,Jumaa Omari,32,1,Kimia,05:30:00.000+03:00,08:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-10-10,3,Mtumbwi,Ramadhani Juma,26,1,Kimia,04:30:00.000+03:00,09:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,100,0,0,100
+2023-10-10,4,Mtumbwi,Hosea Maiko,48,1,Kimia,04:30:00.000+03:00,10:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,700,900,500,0,2100
+2023-10-11,1,Mguu,Abdala  mshauli,72,1,Kokoro,06:36:00.000+03:00,09:36:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,479,0,0,0,479
+2023-10-11,2,Mguu,Ali mshauli,32,1,Kokoro,06:38:00.000+03:00,09:38:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,300,0,0,0,300
+2023-10-11,3,Mguu,Aweso,,1,Kokoro,06:40:00.000+03:00,09:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-11,4,Mguu,Mwalogo,,1,Kokoro,06:44:00.000+03:00,09:45:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-11,5,Mguu,Mwamadi pwagu,,1,Kokoro,06:47:00.000+03:00,09:47:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-18,1,Mguu,Ally mshauri,32,1,Kokoro,07:42:00.000+03:00,09:50:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Mawimbi,550,0,0,0,550
+2023-10-11,2,Mguu,Bakari,48,1,Kokoro,06:45:00.000+03:00,09:45:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Mawimbi,600,0,0,0,600
+2023-10-11,3,Mguu,Mkombozi,37,1,Kokoro,08:47:00.000+03:00,09:50:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Mawimbi,500,0,0,0,500
+2023-10-11,4,Mguu,Mussa,38,1,Kokoro,06:48:00.000+03:00,09:48:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Mawimbi,1,0,0,0,1
+2023-10-11,5,Mguu,Ally maliki,37,1,Kokoro,07:49:00.000+03:00,09:49:00.000+03:00,Muhembo,Dindi,Muhembo,Maji Mafu,Mawimbi,670,0,0,0,670
+2023-10-11,1,Mtumbwi,Said Bakari,50,1,Kimia,04:00:00.000+03:00,09:30:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-10-11,2,Mtumbwi,Isa Joni,33,1,Kimia,05:00:00.000+03:00,10:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2023-10-11,3,Mtumbwi,Adamu Makerure,37,1,Kimia,08:00:00.000+03:00,03:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,500,500,0,0,1000
+2023-10-12,1,Mtumbwi,Ramadhani kinyonga,40,1,Kimia,08:00:00.000+03:00,13:10:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Upepo,0,0,0,0,0
+2023-10-11,2,Mtumbwi,Alliy hashimu,43,1,Kimia,06:00:00.000+03:00,19:35:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-10-11,3,Mtumbwi,Juma riko,25,1,Kimia,06:15:00.000+03:00,14:11:00.000+03:00,Jasini,Dindi,Jasini,Maji Mafu,Mawimbi,0,200,0,0,200
+2023-10-12,1,Mguu,Kibanda,57,1,Kokoro,06:31:00.000+03:00,08:34:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,524,0,0,0,524
+2023-10-12,2,Mguu,Mkali hamisi,48,1,Kokoro,07:33:00.000+03:00,09:34:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,1,0,0,0,1
+2023-10-12,3,Mguu,Kassimu,47,1,Kokoro,07:35:00.000+03:00,09:35:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,400,0,0,0,400
+2023-10-12,4,Mguu,Athumani ally,38,1,Kokoro,07:36:00.000+03:00,09:12:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,200,0,0,0,200
+2023-10-12,5,Mguu,Hamisi maneno,37,1,Kokoro,08:38:00.000+03:00,09:16:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,1,0,0,0,1
+2023-10-12,1,Mguu,Yahaya,37,1,Kokoro,06:54:00.000+03:00,08:42:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,0,51,0,0,51
+2023-10-12,2,Mguu,Said,48,1,Kokoro,05:55:00.000+03:00,07:48:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,446,0,0,0,446
+2023-10-12,3,Mguu,Said hassan,57,1,Kokoro,02:56:00.000+03:00,09:30:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,600,0,0,0,600
+2023-10-12,4,Mguu,Waziri,57,1,Kokoro,08:57:00.000+03:00,09:11:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,1,0,0,0,1
+2023-10-12,5,Mguu,Mussa mngumi,67,1,Kokoro,06:59:00.000+03:00,08:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Tulivu,400,0,0,0,400
+2023-10-22,1,Mtumbwi,Saidi Bakari,50,1,Kimia,06:00:00.000+03:00,09:45:00.000+03:00,Buyuni,Mwamba,Matakani,Maji Mafu,Tulivu,0,1700,0,0,1700
+2023-10-22,2,Mtumbwi,Muhammedi Saidi,53,1,Kimia,06:00:00.000+03:00,09:50:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,200,500,0,0,700
+2023-10-22,3,Mtumbwi,Mzee Msengi,45,1,Kimia,06:00:00.000+03:00,10:27:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,100,3000,0,0,3100
+2023-10-22,4,Mtumbwi,Salimu mbwna,33,1,Kimia,06:00:00.000+03:00,10:30:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2023-10-22,5,Mtumbwi,Ruano yohana,55,1,Kimia,06:30:00.000+03:00,10:50:00.000+03:00,Buyuni,Mwamba,Matakani,Maji Mafu,Tulivu,0,4300,0,0,4300
+2023-10-22,1,Mtumbwi,Mtumweni.msengi,36,1,Kimia,06:00:00.000+03:00,09:55:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-10-22,2,Mtumbwi,Maneno.juma,26,1,Kimia,06:00:00.000+03:00,09:56:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,100,0,0,100
+2023-10-22,3,Mtumbwi,Chuba.bindo,22,1,Kimia,06:00:00.000+03:00,10:34:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,5,0,0,5
+2023-10-22,4,Mtumbwi,Juma.mnimbo,40,1,Kimia,06:00:00.000+03:00,10:48:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,6000,0,0,6000
+2023-10-22,5,Mtumbwi,Salimu.juma,26,1,Kimia,06:00:00.000+03:00,10:56:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2023-10-23,1,Mtumbwi,Haji Rajabu,50,1,Kimia,07:00:00.000+03:00,11:10:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,100,1300,0,0,1400
+2023-10-23,2,Mtumbwi,Ambala Kumurwa,37,1,Kimia,07:00:00.000+03:00,11:32:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,600,6800,0,0,7400
+2023-10-23,3,Mtumbwi,Jumaa Jabiru,37,1,Kimia,06:00:00.000+03:00,11:45:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,900,2600,0,0,3500
+2023-10-23,4,Mtumbwi,Saidi Issa,40,1,Kimia,07:00:00.000+03:00,00:10:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,2000,0,0,2300
+2023-10-23,5,Mtumbwi,Juma Msengi,52,1,Kimia,07:30:00.000+03:00,00:20:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1200,6900,0,0,8100
+2023-10-23,1,Mtumbwi,"Aliy,juliasi",42,1,Kimia,06:00:00.000+03:00,11:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,100,2000,0,0,2100
+2023-10-23,2,Mtumbwi,"Shabani,lddi",33,1,Kimia,06:00:00.000+03:00,18:33:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,4000,0,0,4300
+2023-10-23,3,Mtumbwi,"Juma,samweri",40,1,Kimia,06:00:00.000+03:00,12:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2023-10-23,4,Mtumbwi,"Rama,bindo",20,1,Kimia,05:00:00.000+03:00,12:24:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,7000,0,0,7500
+2023-10-23,5,Mtumbwi,"Mausi,halfa",30,1,Kimia,06:00:00.000+03:00,12:29:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,8,0,0,308
+2023-10-24,1,Mguu,Jumbe,37,1,Kokoro,00:30:00.000+03:00,07:38:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1080,0,0,0,1080
+2023-10-24,2,Mguu,Mohamedi abasi,80,1,Kokoro,11:48:00.000+03:00,06:23:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,192,47,0,0,239
+2023-10-24,3,Mguu,Mohamedi pwagu,,1,Kokoro,09:51:00.000+03:00,06:51:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1100,0,0,0,1100
+2023-10-24,4,Mguu,Ally mshauri ,,1,Kokoro,10:52:00.000+03:00,00:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,10,0,0,0,10
+2023-10-24,5,Mguu,Mwindadi,,1,Kokoro,11:46:00.000+03:00,06:46:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,800,0,0,0,800
+2023-10-24,1,Mguu,Mjuti,,1,Kokoro,06:43:00.000+03:00,08:44:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,750,149,0,0,899
+2023-10-24,2,Mguu,Asumani,,1,Kokoro,06:47:00.000+03:00,08:47:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,37,0,0,37
+2023-10-24,3,Mguu,Odelo,,1,Kokoro,06:50:00.000+03:00,08:50:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,800,0,0,0,800
+2023-10-24,4,Mguu,Doto,,1,Kokoro,06:52:00.000+03:00,08:52:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-24,5,Mguu,Kiguzo,,1,Kokoro,06:54:00.000+03:00,08:54:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,2,0,0,0,2
+2023-10-24,1,Mtumbwi,Hosea Maiko,48,1,Kimia,06:30:00.000+03:00,00:40:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,700,2800,0,0,3500
+2023-10-24,2,Mtumbwi,Asumani Asani,28,1,Kimia,07:30:00.000+03:00,01:16:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,3000,0,0,3300
+2023-10-24,3,Mtumbwi,Salimu Mbwana,32,1,Kimia,07:30:00.000+03:00,01:20:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1100,5000,0,0,6100
+2023-10-24,4,Mtumbwi,Jumaa Riko,20,1,Kimia,07:30:00.000+03:00,01:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2023-10-24,5,Mtumbwi,Salumu Sadro,23,1,Kimia,08:00:00.000+03:00,01:42:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2023-10-24,1,Mtumbwi,"Mfaume,bindo",25,1,Kimia,07:00:00.000+03:00,13:16:00.000+03:00,Matakani,Dindi,Matakani,Maji kujaa,Tulivu,500,5000,0,0,5500
+2023-10-24,2,Mtumbwi,"Rama,mwanyilo",30,1,Kimia,06:00:00.000+03:00,13:16:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-10-24,3,Mtumbwi,"Rama,rashidi",35,1,Kimia,07:00:00.000+03:00,19:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2023-10-24,4,Mtumbwi,"Akida,muhamedi",32,1,Kimia,07:15:00.000+03:00,13:37:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,3000,0,0,3200
+2023-10-24,5,Mtumbwi,"Muhammed,ramadhani",38,1,Kimia,07:00:00.000+03:00,19:39:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,5000,0,0,5000
+2023-10-25,1,Mguu,Ally mtanga,57,1,Kokoro,00:41:00.000+03:00,07:28:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1074,0,0,0,1074
+2023-10-25,2,Mguu,Diwani magendo,37,1,Kokoro,00:30:00.000+03:00,01:29:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,2,0,0,0,2
+2023-10-25,3,Mguu,Mtwana,57,1,Kokoro,00:33:00.000+03:00,01:37:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,2200,0,0,0,2200
+2023-10-25,4,Mguu,Ally mshauri,,1,Kokoro,10:38:00.000+03:00,11:50:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1600,0,0,0,1600
+2023-10-25,5,Mguu,Mohamedi ,,1,Kokoro,00:47:00.000+03:00,01:33:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,2,0,0,0,2
+2023-10-25,1,Mguu,Mwarogo,,1,Kokoro,11:56:00.000+03:00,01:50:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,600,0,0,0,600
+2023-10-25,2,Mguu,Rafii,,1,Kokoro,10:00:00.000+03:00,11:01:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-25,3,Mguu,Bori,,1,Kokoro,11:05:00.000+03:00,00:02:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,2,0,0,0,2
+2023-10-25,4,Mguu,Jumaa bamu,,1,Kokoro,00:03:00.000+03:00,11:03:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-25,5,Mguu,Doto,,1,Kokoro,00:05:00.000+03:00,00:07:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-26,1,Mguu,Alawi,,1,Kokoro,00:28:00.000+03:00,01:50:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,600,0,0,0,600
+2023-10-26,2,Mguu,Hamisi,,1,Kokoro,01:44:00.000+03:00,08:57:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,232,0,0,0,232
+2023-10-26,3,Mguu,Athumani,,1,Kokoro,11:58:00.000+03:00,00:42:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-26,4,Mguu,Rafii,,1,Kokoro,06:01:00.000+03:00,00:54:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,100,0,0,0,100
+2023-10-26,5,Mguu,Waziri,,1,Kokoro,11:03:00.000+03:00,00:03:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-26,1,Mguu,Kimweri. Alli,46,1,Kokoro,06:24:00.000+03:00,10:24:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,500,0,0,0,500
+2023-10-26,2,Mguu,Halifa,,1,Kokoro,06:26:00.000+03:00,10:26:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,200,0,0,0,200
+2023-10-26,3,Mguu,Odero,,1,Kokoro,06:28:00.000+03:00,10:28:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,500,0,0,0,500
+2023-10-26,4,Mguu,Jumaa,,1,Kokoro,06:29:00.000+03:00,10:29:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,500,0,0,0,500
+2023-10-26,5,Mguu,Hamisi. Ndolo,,1,Kokoro,06:32:00.000+03:00,10:32:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,2,0,0,0,2
+2023-10-25,1,Mtumbwi,Ruano Yohana,55,1,Kimia,07:00:00.000+03:00,11:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,600,1400,0,0,2000
+2023-10-25,2,Mtumbwi,Mtumweni Msengi,36,1,Kimia,07:00:00.000+03:00,11:40:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-10-25,3,Mtumbwi,Saidi Bakari,50,1,Kimia,06:30:00.000+03:00,11:50:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,500,1000,0,0,1500
+2023-10-27,1,Mguu,Jumaa,,1,Kokoro,07:43:00.000+03:00,08:44:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-27,2,Mguu,Nyola,,1,Kokoro,06:45:00.000+03:00,07:33:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,400,0,0,0,400
+2023-10-27,3,Mguu,Kimweli,,1,Kokoro,07:32:00.000+03:00,08:33:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-27,4,Mguu,Saidi,,1,Kokoro,00:39:00.000+03:00,07:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,300,0,0,0,300
+2023-10-27,5,Mguu,Udero,,1,Kokoro,07:00:00.000+03:00,08:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,417,102,0,0,519
+2023-10-27,1,Mguu,Haji kassim,,1,Kokoro,06:03:00.000+03:00,10:03:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,604,0,0,0,604
+2023-10-27,2,Mguu,Msingwa,,1,Kokoro,06:06:00.000+03:00,10:06:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,1,0,0,0,1
+2023-10-27,3,Mguu,Athumani,,1,Kokoro,06:07:00.000+03:00,10:07:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,433,0,0,0,433
+2023-10-27,4,Mguu,Zuberi  kassim,,1,Kokoro,06:10:00.000+03:00,10:10:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,430,0,0,0,430
+2023-10-27,5,Mguu,Ally mtanga,,1,Kokoro,06:12:00.000+03:00,10:13:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,2,0,0,0,2
+2023-10-25,1,Mtumbwi,Simon sandro,30,1,Kimia,07:12:00.000+03:00,11:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2023-10-25,2,Mtumbwi,"Batoni,kipogoro",53,1,Kimia,07:15:00.000+03:00,12:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2023-10-25,3,Mtumbwi,Mbwana sarimu,35,1,Kimia,06:00:00.000+03:00,12:15:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-10-26,1,Mtumbwi,"Maneno,juma",26,1,Kimia,07:42:00.000+03:00,11:44:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2023-10-26,2,Mtumbwi,"Mausi,halfa",30,1,Kimia,07:10:00.000+03:00,12:03:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-06,1,Mtumbwi,Bakari. Jumane,38,1,Kokoro,18:59:00.000+03:00,12:51:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Mvua,765,0,0,0,765
+2023-11-07,1,Mtumbwi,Bakari. Ramadhan,,2,Kokoro,06:59:00.000+03:00,10:12:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,341,0,0,0,341
+2023-11-07,2,Mtumbwi,Mfaki. Makata,,3,Kokoro,06:17:00.000+03:00,10:17:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,1102,0,0,0,1102
+2023-11-07,3,Mtumbwi,Pande,,2,Kokoro,06:19:00.000+03:00,10:19:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,100,0,0,0,100
+2023-11-07,4,Mtumbwi,Ngosha,,2,Kokoro,06:22:00.000+03:00,10:22:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,381,0,0,0,381
+2023-11-07,5,Mtumbwi,Msada  shebani,,1,Kokoro,06:27:00.000+03:00,10:27:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,500,0,0,0,500
+2023-11-07,"1
+",Mguu,Mkali,,1,Kokoro,06:28:00.000+03:00,07:46:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-07,2,Mguu,Abdallah omary,,1,Kokoro,06:29:00.000+03:00,07:58:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-07,3,Mguu,Maliki,,1,Kokoro,06:02:00.000+03:00,08:02:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-07,4,Mguu,Abdallah  mshauri,,1,Kokoro,06:04:00.000+03:00,08:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-08,1,Mguu,Musa mngumi,,1,Kokoro,06:11:00.000+03:00,07:05:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,200,0,0,0,200
+2023-11-08,2,Mguu,Saidi hasani,,1,Kokoro,07:16:00.000+03:00,08:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,100,0,0,0,100
+2023-11-08,3,Mtumbwi,Bakari ramadhani,,4,Kokoro,05:18:00.000+03:00,09:18:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,685,100,0,0,785
+2023-11-08,4,Mguu,Bori,26,1,Kokoro,08:19:00.000+03:00,09:42:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-11-08,5,Mtumbwi,Mfaki,,1,Kokoro,05:20:00.000+03:00,10:11:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,222,0,0,0,222
+2023-11-06,1,Mtumbwi,"Said,rutengano",36,1,Kimia,06:00:00.000+03:00,10:22:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-11-06,2,Mtumbwi,"Chuba,bindo",22,1,Kimia,06:00:00.000+03:00,11:05:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-11-07,1,Mtumbwi,"Ruhano,yohana",52,1,Kimia,07:00:00.000+03:00,13:05:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Mawimbi,0,0,0,0,0
+2023-11-07,2,Mtumbwi,"Juma,muhamed",40,1,Kimia,07:00:00.000+03:00,13:12:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mawimbi,0,0,0,0,0
+2023-11-07,3,Mtumbwi,"Ramadhani,freki",42,1,Kimia,11:03:00.000+03:00,15:33:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-11-08,1,Mtumbwi,"Maneno,juma",26,1,Kimia,07:42:00.000+03:00,14:18:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-11-08,2,Mtumbwi,"Muhamed,ramadhani",38,1,Kimia,06:00:00.000+03:00,14:48:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,1000,500,0,0,1500
+2023-11-06,1,Mtumbwi,Hemedi frenki,30,1,Kimia,06:30:00.000+03:00,10:00:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-06,2,Mtumbwi,Waziri Ngozi,35,1,Kimia,06:30:00.000+03:00,10:24:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-07,1,Mtumbwi,Mzee Msengi,42,1,Kimia,06:00:00.000+03:00,00:09:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,100,0,0,0,100
+2023-11-07,2,Mtumbwi,Adamu Makerure,37,1,Kimia,06:30:00.000+03:00,00:11:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-07,3,Mtumbwi,Ramadhani Juma,26,1,Kimia,10:00:00.000+03:00,00:15:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-08,1,Mtumbwi,Emedi Frenki,30,1,Kimia,07:30:00.000+03:00,11:23:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-08,2,Mtumbwi,Mzee Msengi,42,1,Kimia,07:00:00.000+03:00,03:00:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,300,400,0,0,700
+2023-11-08,3,Mtumbwi,Ruano Yohana,55,1,Kimia,07:00:00.000+03:00,03:48:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,500,0,0,0,500
+2023-11-08,1,Mguu,Maliki,,1,Kokoro,06:41:00.000+03:00,08:41:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,222,0,0,0,222
+2023-11-08,2,Mguu,Amisi. Maneno,,1,Kokoro,06:43:00.000+03:00,08:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2023-11-08,3,Mguu,Musa. Mngumi,,1,Kokoro,06:14:00.000+03:00,08:45:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2023-11-08,4,Mguu,Yahaya. Mwamedi,,1,Kokoro,05:48:00.000+03:00,08:47:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1,0,0,0,1
+2023-11-08,5,Mguu,Kibanda,,1,Kokoro,06:49:00.000+03:00,08:49:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,146,0,0,0,146
+2023-11-09,1,Mtumbwi,Bakari maneno,29,1,Kokoro,11:03:00.000+03:00,04:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,460,0,0,0,460
+2023-11-09,2,Mtumbwi,Msaada bakari,30,1,Kokoro,11:01:00.000+03:00,04:54:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,228,192,0,0,420
+2023-11-09,1,Mtumbwi,Joni Ngolingoli,40,1,Kimia,06:30:00.000+03:00,02:17:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,300,400,0,0,700
+2023-11-09,2,Mtumbwi,Hoseni Musa,45,1,Kimia,07:00:00.000+03:00,02:20:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-09,3,Mtumbwi,Juma Msengi,52,1,Kimia,07:00:00.000+03:00,02:45:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-09,1,Mtumbwi,"Juma,mnimbo",40,1,Kimia,07:40:00.000+03:00,15:23:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,300,0,0,0,300
+2023-11-09,2,Mtumbwi,"Juma,samweri",42,1,Kimia,07:00:00.000+03:00,15:25:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Mawimbi,0,0,0,0,0
+2023-11-09,3,Mtumbwi,Mausi,32,1,Kimia,07:00:00.000+03:00,15:40:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-11-10,1,Mtumbwi,Bakari ramadhani,30,1,Kokoro,00:13:00.000+03:00,10:06:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mvua,400,0,0,0,400
+2023-11-10,2,Mtumbwi,Ramadhani,25,1,Kokoro,11:53:00.000+03:00,11:48:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mvua,0,0,0,0,0
+2023-11-10,1,Mtumbwi,"Simon,sandro",30,1,Kimia,11:00:00.000+03:00,13:50:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Mawimbi,0,100,0,0,100
+2023-11-10,2,Mtumbwi,"Sarimu,mbwana",36,1,Kimia,07:00:00.000+03:00,13:55:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Mawimbi,0,0,0,0,0
+2023-11-09,1,Mtumbwi,Kombo.  Ramadhani,26,2,Kokoro,06:09:00.000+03:00,11:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1287,0,0,0,1287
+2023-11-09,2,Mtumbwi,Pande,,1,Kokoro,06:11:00.000+03:00,11:11:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,396,0,0,0,396
+2023-11-09,3,Mtumbwi,Twaha  abedi,,1,Kokoro,06:18:00.000+03:00,11:19:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,103,0,0,0,103
+2023-11-10,1,Mtumbwi,Oseni,25,2,Kokoro,06:49:00.000+03:00,11:49:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mvua,731,0,0,0,731
+2023-11-10,1,Mtumbwi,Muhammedi Ramadhani,28,1,Kimia,10:30:00.000+03:00,01:45:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,200,0,0,0,200
+2023-11-10,2,Mtumbwi,Mtumweni Msengi,36,1,Kimia,10:30:00.000+03:00,02:10:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,0,150,0,150
+2023-11-21,1,Mtumbwi,Juma Mnimbo,40,1,Kimia,07:00:00.000+03:00,10:11:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-21,2,Mtumbwi,Ruano Yohana,55,1,Kimia,06:30:00.000+03:00,10:13:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-22,1,Mtumbwi,Muhammedi Ramadhani,30,1,Kimia,06:30:00.000+03:00,10:40:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2023-11-23,1,Mtumbwi,Shabani Selemani,30,1,Kimia,06:00:00.000+03:00,10:32:00.000+03:00,Mwinyiheri,Tope,Matakani,Maji Mafu,Mvua,0,0,2800,0,2800
+2023-11-23,2,Mtumbwi,Kijoka Juma,30,1,Kimia,06:00:00.000+03:00,10:41:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2023-11-23,1,Mtumbwi,Kombo Ramadhani,,2,Kokoro,06:06:00.000+03:00,11:06:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mvua,193,35,0,0,228
+2023-11-23,1,Mtumbwi,Aly,,1,Kokoro,06:04:00.000+03:00,11:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mvua,42,0,0,0,42
+2023-11-24,1,Mtumbwi,Rashidi,,2,Kokoro,06:27:00.000+03:00,10:27:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,103,0,0,0,103
+2023-11-22,1,Mtumbwi,Juma mnimbo,40,1,Kimia,06:00:00.000+03:00,11:16:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,2000,0,2000
+2023-11-23,1,Mtumbwi,"Juma,nmkangandure",41,1,Kimia,06:00:00.000+03:00,11:12:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2023-11-23,2,Mtumbwi,"Waziristan,ngozi",38,1,Kimia,07:00:00.000+03:00,14:00:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Mvua,0,0,1000,0,1000
+2023-11-24,1,Mtumbwi,Dullah Ramadhani,22,1,Kokoro,00:01:00.000+03:00,10:01:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-24,2,Mtumbwi,Abdallah,,1,Kokoro,10:09:00.000+03:00,10:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-24,1,Mtumbwi,Mwemedi Saidi,50,1,Kimia,07:00:00.000+03:00,10:55:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-24,2,Mtumbwi,Emedi Frenki,30,1,Kimia,07:00:00.000+03:00,11:10:00.000+03:00,Kwa bi esta,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-11-24,3,Mtumbwi,Waziri Ngozi,35,1,Kimia,07:00:00.000+03:00,11:32:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,500,0,500
+2023-11-25,1,Mtumbwi,Joni  Ngolingoli,40,1,Kimia,05:30:00.000+03:00,00:16:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1500,0,1500
+2023-11-25,2,Mtumbwi,Juma Msengi,52,1,Kimia,07:00:00.000+03:00,00:20:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,100,1000,0,1100
+2023-11-25,3,Mtumbwi,Saidi Issa,40,1,Kimia,07:30:00.000+03:00,00:43:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1400,0,1400
+2023-11-25,4,Mtumbwi,Ramadhani Frenki,40,1,Kimia,08:30:00.000+03:00,00:55:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,200,0,200
+2023-11-25,1,Mtumbwi,Mfaki,,1,Kokoro,00:32:00.000+03:00,11:32:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,107,16,0,0,123
+2023-11-25,1,Mtumbwi,Kombo,,2,Kokoro,06:28:00.000+03:00,11:29:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,195,0,0,0,195
+2023-11-26,1,Mguu,Odelo,,1,Kokoro,06:01:00.000+03:00,09:01:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,114,0,0,0,114
+2023-11-26,2,Mguu,Mwamadi,,1,Kokoro,06:22:00.000+03:00,09:22:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-11-26,3,Mguu,Aly  mtanga,,1,Kokoro,06:24:00.000+03:00,09:24:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-11-24,"1
+",Mtumbwi,Muhamed ramadhani,35,1,Kimia,07:00:00.000+03:00,11:59:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Mawimbi,0,0,0,0,0
+2023-11-25,1,Mtumbwi,"Simon,sandro",30,1,Kimia,07:15:00.000+03:00,15:01:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Mvua,0,0,2000,0,2000
+2023-11-25,2,Mtumbwi,Shabani,33,1,Kimia,06:00:00.000+03:00,15:14:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Mawimbi,0,0,500,0,500
+2023-11-25,3,Mtumbwi,"Mausi,halfa",30,1,Kimia,06:00:00.000+03:00,15:35:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Mawimbi,0,0,0,0,0
+2023-11-26,1,Mtumbwi,Msaada ramadhani ,30,1,Kokoro,00:30:00.000+03:00,03:13:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-26,2,Mtumbwi,Ngosha,,2,Kokoro,00:00:00.000+03:00,00:28:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-27,1,Mtumbwi,Kombo Ramadhani,,1,Kokoro,00:00:00.000+03:00,06:28:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-11-27,2,Mtumbwi,Abdallah Ramadhani,,1,Kokoro,00:30:00.000+03:00,05:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-11-27,3,Mtumbwi,Issa masondo,,2,Kokoro,12:50:00.000+03:00,05:52:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-11-27,4,Mtumbwi,Ngosha,,2,Kokoro,00:30:00.000+03:00,06:24:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-11-27,1,Mguu,Kasimu mwamed,,1,Kokoro,06:03:00.000+03:00,09:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-11-27,2,Mguu,Jumaa,,1,Kokoro,06:06:00.000+03:00,09:06:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2023-12-07,1,Mguu,Ally mshaur,,1,Kokoro,06:43:00.000+03:00,09:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1400,0,0,0,1400
+2023-12-07,2,Mguu,Mwamadi,,1,Kokoro,06:46:00.000+03:00,09:46:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,15,0,0,0,15
+2023-12-07,3,Mguu,Kibanda,,1,Kokoro,06:50:00.000+03:00,09:50:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,2300,0,0,0,2300
+2023-12-07,4,Mguu,Mkombozi,,1,Kokoro,06:53:00.000+03:00,09:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1500,0,0,0,1500
+2023-12-07,5,Mguu,Adala omari,,1,Kokoro,06:17:00.000+03:00,10:16:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,542,0,0,0,542
+2023-12-08,1,Mguu,Kadoda,,1,Kokoro,05:22:00.000+03:00,08:22:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,177,0,0,0,177
+2023-12-08,2,Mguu,Amisi maneno,,1,Kokoro,05:23:00.000+03:00,08:24:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,525,0,0,0,525
+2023-12-08,3,Mguu,Yahaya mwamed,,1,Kokoro,05:25:00.000+03:00,08:25:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1553,0,0,0,1553
+2023-12-08,4,Mguu,Diwani,,1,Kokoro,05:27:00.000+03:00,08:27:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2023-12-08,5,Mguu,Said  asani,,1,Kokoro,05:29:00.000+03:00,08:29:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2023-12-07,1,Mguu,Maliki,,1,Kokoro,06:16:00.000+03:00,07:03:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,400,0,0,0,400
+2023-12-07,2,Mguu,Mussa mngumi,,1,Kokoro,07:10:00.000+03:00,09:12:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,880,233,0,0,1113
+2023-12-07,3,Mguu,Abdallah Rareni,,1,Kokoro,08:14:00.000+03:00,09:14:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,600,0,0,0,600
+2023-12-07,4,Mguu,Mussa karunguyee,,1,Kokoro,08:21:00.000+03:00,09:06:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,3,5,0,0,8
+2023-12-07,5,Mguu,Mwalogo,,1,Kokoro,09:18:00.000+03:00,10:18:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2023-12-08,1,Mguu,Nundu,,1,Kokoro,06:48:00.000+03:00,06:48:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1200,0,0,0,1200
+2023-12-08,2,Mguu,Waziri,,1,Kokoro,06:40:00.000+03:00,06:44:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,700,0,0,0,700
+2023-12-08,3,Mtumbwi,Udero,,1,Kokoro,06:03:00.000+03:00,06:21:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1651,12,0,0,1663
+2023-12-08,4,Mguu,Mwereka,,1,Kokoro,06:34:00.000+03:00,07:44:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1,0,0,0,1
+2023-12-08,5,Mguu,Rashidi,,1,Kokoro,06:34:00.000+03:00,07:49:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,700,0,0,0,700
+2023-12-06,1,Mtumbwi,Ramadhani Shabani,40,1,Kimia,05:30:00.000+03:00,08:50:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,200,0,200
+2023-12-06,2,Mtumbwi,Juma Mnimbo,40,1,Kimia,07:00:00.000+03:00,09:13:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-07,1,Mtumbwi,Shukurani Lazaro,37,1,Kimia,07:30:00.000+03:00,09:08:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,200,0,200
+2023-12-07,2,Mtumbwi,Emedi Frenki,30,1,Kimia,07:00:00.000+03:00,09:16:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1500,0,1500
+2023-12-07,3,Mtumbwi,Ruano Yohana,55,1,Kimia,07:30:00.000+03:00,10:05:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-08,1,Mtumbwi,Amdala Kumurwa,37,1,Kimia,07:00:00.000+03:00,10:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1000,0,1000
+2023-12-08,2,Mtumbwi,Juma Msengi,52,1,Kimia,07:30:00.000+03:00,10:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-08,3,Mtumbwi,Kijoka Juma,22,1,Kimia,07:00:00.000+03:00,10:25:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,3000,3000
+2023-12-08,4,Mtumbwi,Aly Ashimu,42,1,Kimia,06:30:00.000+03:00,10:40:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-06,1,Mtumbwi,Salimu mbwana,36,1,Kimia,11:00:00.000+03:00,10:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-06,2,Mtumbwi,"Akida,muhamedi",31,1,Kimia,06:00:00.000+03:00,10:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Mawimbi,0,0,100,0,100
+2023-12-06,3,Mtumbwi,"Mzee,salimu",30,1,Kimia,06:17:00.000+03:00,11:36:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2023-12-09,1,Mguu,Chui,,1,Kokoro,06:07:00.000+03:00,08:16:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,219,0,0,0,219
+2023-12-09,2,Mguu,Mrapata,,1,Kokoro,06:27:00.000+03:00,07:39:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,600,0,0,0,600
+2023-12-09,3,Mguu,Nyoro,,1,Kokoro,06:33:00.000+03:00,07:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,0,0,0,500
+2023-12-09,4,Mguu,Mkombozi,,1,Kokoro,06:52:00.000+03:00,07:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1000,0,0,0,1000
+2023-12-09,5,Mguu,Maliyawene,,1,Kokoro,06:29:00.000+03:00,07:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,720,0,0,0,720
+2023-12-09,1,Mguu,Musa,,1,Kokoro,06:07:00.000+03:00,09:07:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1029,0,0,0,1029
+2023-12-09,2,Mguu,Jumaa rajabu,,1,Kokoro,06:09:00.000+03:00,09:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2023-12-09,3,Mguu,Churi kasim,,1,Kokoro,06:11:00.000+03:00,09:11:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2023-12-09,4,Mguu,Juma,,1,Kokoro,06:12:00.000+03:00,09:12:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,900,0,0,0,900
+2023-12-09,5,Mguu,Mkumbukwa,,1,Kokoro,06:14:00.000+03:00,09:14:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,241,0,0,0,241
+2023-12-10,1,Mguu,Mohamedi Rajab,,1,Kokoro,06:56:00.000+03:00,07:06:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2023-12-10,2,Mguu,Mbwana jumbe,,1,Kokoro,06:08:00.000+03:00,07:21:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2023-12-10,3,Mguu,Waziri kobogo,,1,Kokoro,07:22:00.000+03:00,08:21:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1443,0,0,0,1443
+2023-12-10,4,Mtumbwi,Nasibu mussa,,1,Kokoro,06:18:00.000+03:00,07:23:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1100,0,0,0,1100
+2023-12-10,5,Mguu,Bernard gerad,,1,Kokoro,06:09:00.000+03:00,08:23:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1200,0,0,0,1200
+2023-12-09,1,Mtumbwi,Saidi Bakari,50,1,Kimia,08:00:00.000+03:00,11:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-09,2,Mtumbwi,Salimu M bwana,34,1,Kimia,07:00:00.000+03:00,11:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,200,0,200
+2023-12-09,3,Mtumbwi,HopinaMusa,35,1,Kimia,08:00:00.000+03:00,00:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-10,1,Mtumbwi,Ruano Yohana,55,1,Kimia,07:00:00.000+03:00,10:00:00.000+03:00,Jasini,Tope,Matakani,Maji Mafu,Tulivu,0,0,0,6000,6000
+2023-12-10,2,Mtumbwi,Juma Omari,39,1,Kimia,08:00:00.000+03:00,10:37:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,0,600,0,600
+2023-12-10,3,Mtumbwi,Ramadhani Alidi,21,2,Kokoro,07:00:00.000+03:00,10:58:00.000+03:00,Mwinyiheri,Tope,Matakani,Maji Mafu,Tulivu,0,0,1100,3000,4100
+2023-12-10,4,Mtumbwi,Alidi Ramadhani,40,1,Kimia,07:00:00.000+03:00,11:14:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-10,1,Mguu,Selemani,,1,Kokoro,06:51:00.000+03:00,09:52:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,204,0,0,0,204
+2023-12-10,2,Mguu,Jumaa makumbo,,1,Kokoro,06:54:00.000+03:00,09:54:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,0,0,0,500
+2023-12-10,3,Mguu,Odero,,1,Kokoro,06:56:00.000+03:00,09:56:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1,0,0,0,1
+2023-12-10,4,Mguu,Ramadhani rajabu,,1,Kokoro,06:58:00.000+03:00,09:58:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,120,0,0,0,120
+2023-12-10,5,Mguu,Mjuti,,1,Kokoro,06:02:00.000+03:00,10:02:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,684,0,0,0,684
+2023-12-11,1,Mguu,Benadu,,1,Kokoro,06:25:00.000+03:00,10:25:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1500,0,0,0,1500
+2023-12-11,2,Mguu,Waziri mridu,,1,Kokoro,06:29:00.000+03:00,10:29:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1100,0,0,0,1100
+2023-12-11,3,Mguu,Nasibu mussa,,1,Kokoro,06:31:00.000+03:00,10:31:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,800,0,0,0,800
+2023-12-11,4,Mguu,SAidi hasani,,1,Kokoro,06:33:00.000+03:00,10:33:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,2252,0,0,0,2252
+2023-12-11,5,Mguu,Msingwa,,1,Kokoro,06:35:00.000+03:00,10:35:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1000,0,0,0,1000
+2023-12-11,1,Mguu,Mgaya,,1,Kokoro,06:10:00.000+03:00,07:24:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1300,0,0,0,1300
+2023-12-11,2,Mtumbwi,Jumbe msenda,,1,Kokoro,06:31:00.000+03:00,08:23:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,2,0,0,0,2
+2023-12-11,3,Mguu,Hamisi maneno,,1,Kokoro,07:47:00.000+03:00,08:22:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,2700,0,0,0,2700
+2023-12-11,4,Mguu,Mjuti,,1,Kokoro,07:39:00.000+03:00,08:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1139,0,0,0,1139
+2023-12-11,5,Mguu,Mwereka,,1,Kokoro,06:34:00.000+03:00,09:50:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,725,0,0,0,725
+2023-12-09,1,Mtumbwi,Shabani,37,1,Kimia,05:12:00.000+03:00,10:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,3000,0,3000
+2023-12-09,2,Mtumbwi,"Bakari,zuberi",52,1,Kimia,05:00:00.000+03:00,10:32:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,200,0,200
+2023-12-09,3,Mtumbwi,"Mtumweni,msengi",36,1,Kimia,05:31:00.000+03:00,11:31:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,500,0,500
+2023-12-10,1,Mtumbwi,"Juma,liko",25,1,Kimia,05:00:00.000+03:00,09:00:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1000,0,1000
+2023-12-10,2,Mtumbwi,"Shabani,joni",42,1,Kimia,05:11:00.000+03:00,10:11:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,2000,0,2000
+2023-12-10,3,Mtumbwi,"Issa,joni",37,1,Kimia,05:00:00.000+03:00,10:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,500,0,500
+2023-12-20,1,Mtumbwi,Ramadhani Kinyonga,55,1,Kimia,09:00:00.000+03:00,00:15:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-20,2,Mtumbwi,Emedi Frenki,30,1,Kimia,10:30:00.000+03:00,03:30:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,3000,3000
+2023-12-20,3,Mtumbwi,Ali Ashimu,45,1,Kimia,08:30:00.000+03:00,04:30:00.000+03:00,Jasini,Tope,Matakani,Maji Mafu,Tulivu,0,0,0,9000,9000
+2023-12-21,1,Mtumbwi,Ali Juliasi,40,1,Kimia,08:00:00.000+03:00,11:23:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,9000,9000
+2023-12-21,2,Mtumbwi,Emedi Frenki,30,1,Kimia,08:00:00.000+03:00,00:17:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,100,0,100,0,200
+2023-12-21,3,Mtumbwi,Juma Msengi,52,1,Kimia,08:30:00.000+03:00,00:30:00.000+03:00,Mwembe bwabwa,Mwamba,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-20,1,Mtumbwi,"Dura,kumurwa",38,1,Kimia,06:00:00.000+03:00,15:33:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-20,2,Mtumbwi,"Bakari,zuberi",52,1,Kimia,06:00:00.000+03:00,15:36:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Upepo,0,0,0,0,0
+2023-12-20,2,Mtumbwi,"Dula,kumurwa",38,1,Kimia,06:00:00.000+03:00,03:38:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-20,3,Mtumbwi,Simon sandro,30,1,Kimia,11:00:00.000+03:00,18:00:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,500,0,500
+2023-12-21,1,Mtumbwi,"Timodheo,onesimo",57,1,Kimia,05:00:00.000+03:00,09:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,2000,0,2000
+2023-12-21,2,Mtumbwi,"Maneno,juma",26,1,Kimia,06:00:00.000+03:00,22:01:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,0,0,400,0,400
+2023-12-21,3,Mtumbwi,"Shabani,lddi",31,1,Kimia,05:00:00.000+03:00,10:15:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1000,0,1000
+2023-12-22,1,Mtumbwi,"Said,rutengano",35,1,Kimia,05:00:00.000+03:00,08:14:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-22,2,Mtumbwi,"Kihiyo,stuati",40,1,Kimia,09:00:00.000+03:00,12:22:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-22,3,Mtumbwi,Simon sandro,30,1,Kimia,08:30:00.000+03:00,13:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,500,0,500
+2023-12-22,1,Mtumbwi,Saidi Bakari,52,1,Kimia,05:30:00.000+03:00,10:17:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-22,2,Mtumbwi,Juma Mnimbo,45,1,Kimia,10:30:00.000+03:00,01:30:00.000+03:00,Kwa bi esta,Dindi,Matakani,Maji Mafu,Tulivu,0,0,100,0,100
+2023-12-22,3,Mtumbwi,Juma Waziri,35,1,Kimia,09:30:00.000+03:00,02:05:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,100,6000,6100
+2023-12-23,1,Mguu,Waziri,,1,Kokoro,05:00:00.000+03:00,10:01:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1300,0,0,0,1300
+2023-12-23,2,Mguu,Musa,,1,Kokoro,06:03:00.000+03:00,10:03:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,0,0,0,500
+2023-12-23,3,Mguu,Mjuti,,1,Kokoro,06:04:00.000+03:00,10:05:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,586,0,0,0,586
+2023-12-23,4,Mguu,Kibanda,,1,Kokoro,06:07:00.000+03:00,10:07:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1280,0,0,0,1280
+2023-12-23,5,Mguu,Jumaa,,1,Kokoro,05:08:00.000+03:00,10:08:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2023-12-24,1,Mguu,Mkombozi,,1,Kokoro,06:35:00.000+03:00,08:35:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-12-24,2,Mguu,Aly,,1,Kokoro,06:37:00.000+03:00,08:37:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-12-24,3,Mguu,Msingwa,,1,Kokoro,06:39:00.000+03:00,08:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-12-23,1,Mtumbwi,Zabwa Juma,20,1,Kimia,10:00:00.000+03:00,01:27:00.000+03:00,Jasini,Tope,Matakani,Maji Mafu,Tulivu,0,0,0,9000,9000
+2023-12-23,2,Mtumbwi,Gaspali Enoki,40,1,Kimia,09:30:00.000+03:00,01:30:00.000+03:00,Jasini,Tope,Matakani,Maji Mafu,Tulivu,0,0,0,6000,6000
+2023-12-23,3,Mtumbwi,Salimu Sadro,26,1,Kimia,09:00:00.000+03:00,01:35:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2023-12-24,1,Mtumbwi,Saidi Issa,40,1,Kimia,06:00:00.000+03:00,11:21:00.000+03:00,Jasini,Tope,Matakani,Maji Mafu,Tulivu,0,0,200,9000,9200
+2023-12-24,2,Mtumbwi,Shukurani Lazaro,35,1,Kimia,06:30:00.000+03:00,10:30:00.000+03:00,Jasini,Tope,Matakani,Maji Mafu,Tulivu,0,0,1500,9500,11000
+2023-12-24,3,Mtumbwi,Ramadhani Shabani,40,1,Kimia,07:00:00.000+03:00,11:28:00.000+03:00,Jasini,Tope,Matakani,Maji Mafu,Tulivu,0,0,0,6000,6000
+2023-12-24,4,Mtumbwi,Juma Mnimbo,40,1,Kimia,07:30:00.000+03:00,11:43:00.000+03:00,Mwinyiheri,Tope,Matakani,Maji Mafu,Tulivu,0,0,1500,9000,10500
+2023-12-24,5,Mtumbwi,Mtumweni Msengi,30,1,Kimia,08:30:00.000+03:00,11:46:00.000+03:00,Matakani,Mwamba,Matakani,Maji Mafu,Tulivu,0,0,0,2000,2000
+2023-12-25,1,Mguu,Amisi,,1,Kokoro,06:18:00.000+03:00,10:18:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2023-12-25,2,Mguu,Jumaa,,1,Kokoro,06:19:00.000+03:00,10:19:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,264,0,0,0,264
+2023-12-25,3,Mguu,Nundu,,1,Kokoro,06:21:00.000+03:00,10:21:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,301,0,0,0,301
+2023-12-25,4,Mguu,Said  asani,,1,Kokoro,06:23:00.000+03:00,10:23:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1100,0,0,0,1100
+2023-12-25,5,Mguu,Juma  atoni,,1,Kokoro,06:25:00.000+03:00,10:25:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,400,0,0,0,400
+2023-12-26,1,Mguu,Chazanda,,1,Kokoro,06:11:00.000+03:00,10:11:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,488,0,0,0,488
+2023-12-26,2,Mguu,Aly mtanga,,1,Kokoro,06:13:00.000+03:00,10:13:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2023-12-26,3,Mguu,Jumbe msenda,,1,Kokoro,06:15:00.000+03:00,10:15:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,800,0,0,0,800
+2023-12-26,4,Mguu,Nyola,,1,Kokoro,06:17:00.000+03:00,10:17:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1214,0,0,0,1214
+2023-12-24,1,Mtumbwi,Ally cheche,,1,Kokoro,00:00:00.000+03:00,04:13:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2023-12-24,2,Mtumbwi,Msafiri,,1,Kokoro,00:00:00.000+03:00,05:51:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1,0,0,0,1
+2023-12-22,1,Mguu,Kibanda,,1,Kokoro,06:00:00.000+03:00,07:38:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1280,0,0,0,1280
+2023-12-22,2,Mguu,Jumaa,,1,Kokoro,06:00:00.000+03:00,07:39:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2023-12-22,3,Mtumbwi,Ally mshauri,,1,Kokoro,06:00:00.000+03:00,07:41:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,0,0,0,500
+2023-12-26,1,Mguu,Odero,,1,Kokoro,00:00:00.000+03:00,01:18:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,2000,0,0,0,2000
+2023-12-26,2,Mguu,Waziri,,1,Kokoro,00:01:00.000+03:00,07:17:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,172,0,0,0,172
+2023-12-26,3,Mguu,Mwamedi mkombozi,,1,Kokoro,00:05:00.000+03:00,07:54:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1100,0,0,0,1100
+2023-12-26,4,Mguu,Jumaa makumbo,,1,Kokoro,00:23:00.000+03:00,07:37:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,332,0,0,0,332
+2023-12-25,1,Mguu,Msingwa,,1,Kokoro,00:02:00.000+03:00,01:06:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,257,0,0,0,257
+2023-12-25,2,Mguu,Feisali,,1,Kokoro,00:06:00.000+03:00,01:56:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,1100,0,0,0,1100
+2023-12-23,1,Mtumbwi,Ally kambenga,,1,Kokoro,00:04:00.000+03:00,04:08:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2023-12-23,2,Mtumbwi,Ngosha,,2,Kokoro,00:05:00.000+03:00,04:10:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,148,0,0,0,148
+2023-12-23,3,Mtumbwi,Bakary Ramadhani,,1,Kokoro,00:10:00.000+03:00,11:02:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,700,0,0,0,700
+2023-12-23,1,Mtumbwi,"Sarimu,juma",26,1,Kimia,05:00:00.000+03:00,09:33:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1500,0,1500
+2023-12-23,2,Mtumbwi,"Mausi,harifa",30,1,Kimia,05:00:00.000+03:00,09:36:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1000,0,1000
+2023-12-23,3,Mtumbwi,"Joji ,stuati",37,1,Kimia,05:00:00.000+03:00,10:10:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,200,0,200
+2023-12-24,1,Mtumbwi,"Issa,joni",35,1,Kimia,05:00:00.000+03:00,08:34:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,2000,0,2000
+2023-12-24,2,Mtumbwi,"Juma,mnimbo",40,1,Kimia,05:00:00.000+03:00,12:13:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-01-04,1,Mtumbwi,Màusi Alifa,30,1,Kimia,06:00:00.000+03:00,09:57:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,7000,0,0,7000
+2024-01-04,2,Mtumbwi,Ruano Yohana,55,1,Kimia,06:00:00.000+03:00,10:01:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,11000,0,0,11000
+2024-01-04,3,Mtumbwi,Emedi Frenki,30,1,Kimia,06:00:00.000+03:00,10:20:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,6000,0,0,6200
+2024-01-04,4,Mtumbwi,Mzee Msengi,45,1,Kimia,06:00:00.000+03:00,10:24:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,2900,3000,0,0,5900
+2024-01-04,5,Mtumbwi,Anodi Bonfasi,27,1,Kimia,06:00:00.000+03:00,10:32:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,1000,1600,0,0,2600
+2024-01-05,1,Mtumbwi,Amiri Mwemedi,55,1,Kimia,07:00:00.000+03:00,11:25:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,9000,0,0,9000
+2024-01-05,2,Mtumbwi,Mbwana Jeke,55,1,Kimia,07:00:00.000+03:00,11:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,5000,0,0,5000
+2024-01-05,3,Mtumbwi,Jumaa Waziri,35,1,Kimia,07:30:00.000+03:00,11:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,100,15300,0,0,15400
+2024-01-05,4,Mtumbwi,Amdala Kumurwa,38,1,Kimia,07:00:00.000+03:00,11:39:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,9000,0,0,9000
+2024-01-05,5,Mtumbwi,Jumaa Riko,25,1,Kimia,07:30:00.000+03:00,00:02:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,16500,0,0,16700
+2024-01-04,1,Mtumbwi,"Rukabi,bindo",33,1,Kimia,07:00:00.000+03:00,09:50:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,800,1900,0,0,2700
+2024-01-04,2,Mtumbwi,"Said,rutengano",36,1,Kimia,06:00:00.000+03:00,10:01:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2024-01-04,3,Mtumbwi,"Mtumweni,msengi",36,1,Kimia,08:00:00.000+03:00,10:41:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2024-01-04,4,Mtumbwi,"Juma,sarimu",27,1,Kimia,07:00:00.000+03:00,11:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,1600,4700,0,0,6300
+2024-01-04,5,Mtumbwi,"Ramadhani,mgamba",40,1,Kimia,07:00:00.000+03:00,11:37:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,4600,7000,0,0,11600
+2024-01-05,1,Mtumbwi,"Juma,msengi",52,1,Kimia,07:00:00.000+03:00,11:23:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,12000,0,0,12000
+2024-01-05,2,Mtumbwi,"Ramadhani,bindo",26,1,Kimia,07:00:00.000+03:00,11:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,6000,0,0,6000
+2024-01-05,3,Mtumbwi,"Adam,makerula",42,1,Kimia,07:15:00.000+03:00,11:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,13000,0,0,13000
+2024-01-05,4,Mtumbwi,"Chuba,bindo",23,1,Kimia,07:00:00.000+03:00,11:42:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1400,4800,0,0,6200
+2024-01-05,5,Mtumbwi,"Simon,sandro",31,1,Kimia,07:00:00.000+03:00,11:52:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,8400,0,0,8400
+2024-01-06,1,Mtumbwi,Juma.riko,25,1,Kimia,07:00:00.000+03:00,13:19:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,200,6500,0,0,6700
+2024-01-06,2,Mtumbwi,"Aliy,ulinda",42,1,Kimia,07:00:00.000+03:00,13:21:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,3600,0,0,3600
+2024-01-06,3,Mtumbwi,"Mtumweni,msengi",36,1,Kimia,07:15:00.000+03:00,13:24:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-01-06,4,Mtumbwi,"Ruhano,yohana",55,1,Kimia,07:00:00.000+03:00,13:45:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,800,3000,0,0,3800
+2024-01-06,5,Mtumbwi,"Shakur,razaro",37,1,Kimia,07:00:00.000+03:00,13:47:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1500,0,0,1500
+2024-01-07,1,Mtumbwi,"Issa,joni",35,1,Kimia,05:00:00.000+03:00,08:00:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,2000,0,2000
+2024-01-07,2,Mtumbwi,"Mfaume,bindo",24,1,Kimia,11:00:00.000+03:00,15:43:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2024-01-07,3,Mtumbwi,"Juma,riko",25,1,Kimia,11:01:00.000+03:00,15:45:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2024-01-07,4,Mtumbwi,"Bakari,zuberi",52,1,Kimia,11:15:00.000+03:00,16:01:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-01-08,1,Mtumbwi,Keipande,,1,Kokoro,04:50:00.000+03:00,09:50:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,319,0,0,0,319
+2024-01-08,2,Mtumbwi,Ally,,2,Kokoro,06:53:00.000+03:00,09:53:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,0,0,0,0,0
+2024-01-06,1,Mtumbwi,Ramadhani Juma,26,1,Kimia,06:30:00.000+03:00,01:19:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,7000,0,0,7000
+2024-01-06,2,Mtumbwi,Issa Joni,33,1,Kimia,06:30:00.000+03:00,01:23:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,500,8000,0,0,8500
+2024-01-06,3,Mtumbwi,Chuba Bindo,20,1,Kimia,06:30:00.000+03:00,01:30:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,200,12000,0,0,12200
+2024-01-06,4,Mtumbwi,Saidi Mula,25,1,Kimia,06:30:00.000+03:00,01:41:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,500,12000,0,0,12500
+2024-01-06,5,Mtumbwi,Adamu Makerure,37,1,Kimia,06:30:00.000+03:00,01:50:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,200,5000,0,0,5200
+2024-01-07,1,Mtumbwi,Mwamedi Saidi,55,1,Kimia,05:30:00.000+03:00,09:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,500,500,0,0,1000
+2024-01-07,2,Mtumbwi,M.bwana Jeke,55,1,Kimia,06:30:00.000+03:00,09:13:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,500,1000,0,0,1500
+2024-01-07,3,Mtumbwi,Salumu Sadro,26,1,Kimia,06:30:00.000+03:00,09:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,500,0,0,0,500
+2024-01-08,1,Mtumbwi,Saidi Bakari,55,1,Kimia,10:00:00.000+03:00,02:30:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-01-08,2,Mtumbwi,Mikidadi Ndombolo,19,1,Kimia,01:10:00.000+03:00,03:39:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-01-08,3,Mtumbwi,Ramadhani Binda,28,1,Kimia,01:30:00.000+03:00,15:42:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-01-08,1,Mtumbwi,"Kidume,maiko",50,1,Kimia,05:00:00.000+03:00,10:25:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-01-08,2,Mtumbwi,"Maneno,juma",26,1,Kimia,05:00:00.000+03:00,10:46:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1000,0,1000
+2024-01-08,3,Mtumbwi,"Mfaume,bindo",29,1,Kimia,06:00:00.000+03:00,10:46:00.000+03:00,Mwinyiheri,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-01-08,4,Mtumbwi,"Shaku,razaro",37,1,Kimia,05:00:00.000+03:00,10:55:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-01-21,1,Mguu,Mbwana makelele,,1,Kokoro,06:33:00.000+03:00,09:33:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,101,0,0,0,101
+2024-01-21,2,Mguu,Said asani,,1,Kokoro,06:35:00.000+03:00,09:35:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2024-01-19,1,Mtumbwi,Mzee Msengi,45,1,Kimia,07:30:00.000+03:00,11:50:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,5000,0,0,5000
+2024-01-19,2,Mtumbwi,Amdala Hemedi,45,1,Kimia,07:30:00.000+03:00,11:55:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-01-19,3,Mtumbwi,Ramadhani Halidi,20,1,Kimia,07:30:00.000+03:00,00:00:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,100,1900,0,0,2000
+2024-01-19,4,Mtumbwi,Mwemedi Saidi,55,1,Kimia,07:30:00.000+03:00,00:30:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,600,2500,0,0,3100
+2024-01-20,1,Mtumbwi,Mudi Bindo,28,1,Kimia,05:30:00.000+03:00,00:25:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,1500,0,0,1500
+2024-01-20,2,Mtumbwi,Jumaa Samweli,45,1,Kimia,06:00:00.000+03:00,00:30:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-01-20,3,Mtumbwi,M bwana Jeke,55,1,Kimia,06:30:00.000+03:00,01:00:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,100,1400,0,0,1500
+2024-01-20,4,Mtumbwi,Mtoo Hamnza,50,1,Kimia,06:00:00.000+03:00,01:10:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,900,2000,0,0,2900
+2024-01-20,5,Mtumbwi,Chuba Bindo,20,1,Kimia,06:30:00.000+03:00,01:25:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-01-21,2,Mtumbwi,Emedi Frenki,30,1,Kimia,07:30:00.000+03:00,01:53:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-01-21,3,Mtumbwi,Mausi Alifa,30,1,Kimia,08:00:00.000+03:00,02:18:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,200,5300,0,0,5500
+2024-01-21,4,Mtumbwi,Salimu Mbwana,35,1,Kimia,07:30:00.000+03:00,02:22:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,900,2200,0,0,3100
+2024-01-21,1,Mguu,Nasibu,,1,Kokoro,06:06:00.000+03:00,08:02:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Ukungu,0,0,0,0,0
+2024-01-21,2,Mguu,Ally mshuri,,1,Kokoro,06:23:00.000+03:00,08:13:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Ukungu,244,0,0,0,244
+2024-01-22,1,Mtumbwi,Ngosha,,2,Kokoro,06:25:00.000+03:00,09:25:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,0,0,0,0,0
+2024-01-22,2,Mtumbwi,Mbwani silaa,,1,Kokoro,06:29:00.000+03:00,09:29:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,0,0,0,0,0
+2024-01-22,1,Mtumbwi,Issa Joni,33,1,Kimia,06:30:00.000+03:00,02:26:00.000+03:00,,Dindi,Matakani,Maji Mafu,Tulivu,1300,4300,0,0,5600
+2024-01-22,2,Mtumbwi,Aly Ashimu,45,1,Kimia,06:30:00.000+03:00,02:45:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,400,8000,200,0,8600
+2024-01-22,3,Mtumbwi,Mtumweni Msengi,36,1,Kimia,07:30:00.000+03:00,02:50:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,300,2100,0,0,2400
+2024-01-22,4,Mtumbwi,Majaliwa Luiso,40,1,Kimia,06:30:00.000+03:00,02:54:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1900,2400,200,0,4500
+2024-01-21,1,Mtumbwi,Bakari,52,1,Kimia,06:00:00.000+03:00,14:08:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-01-21,2,Mtumbwi,Ruhano.yohana,55,1,Kimia,07:45:00.000+03:00,14:12:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,8000,0,0,8000
+2024-01-21,3,Mtumbwi,Salimu.juma,27,1,Kimia,08:00:00.000+03:00,14:27:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,500,1000,0,0,1500
+2024-01-21,4,Mtumbwi,Muhamedi.saidi,42,1,Kimia,08:00:00.000+03:00,14:36:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,600,2000,0,0,2600
+2024-01-21,5,Mtumbwi,Mzee.msengi,40,1,Kimia,08:00:00.000+03:00,14:40:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1000,3000,0,0,4000
+2024-01-22,1,Mtumbwi,Ramadhani.freki,40,1,Kimia,07:00:00.000+03:00,14:28:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-01-22,2,Mtumbwi,Isa.joni,37,1,Kimia,07:00:00.000+03:00,03:45:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,500,5000,0,0,5500
+2024-01-22,3,Mtumbwi,Aliy.hashimu,40,1,Kimia,08:00:00.000+03:00,15:50:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,600,3000,0,0,3600
+2024-01-22,4,Mtumbwi,Mtumweni.msengi,36,1,Kimia,07:15:00.000+03:00,15:51:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,200,3500,0,0,3700
+2024-01-22,5,Mtumbwi,Adamu,40,1,Kimia,07:00:00.000+03:00,15:51:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,700,5500,0,0,6200
+2024-01-23,1,Mtumbwi,Beteri.enoki,38,1,Kimia,08:13:00.000+03:00,13:35:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,100,1300,0,0,1400
+2024-01-23,2,Mtumbwi,Said.lssa,39,1,Kimia,08:00:00.000+03:00,14:37:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,200,1000,0,0,1200
+2024-01-23,3,Mtumbwi,Malaria.luiso,40,1,Kimia,07:30:00.000+03:00,15:33:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,1500,0,0,1500
+2024-01-23,1,Mtumbwi,Bakari.zuber,52,1,Kimia,07:00:00.000+03:00,16:08:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-01-20,1,Mtumbwi,Dura.kumurwa,38,1,Kimia,07:00:00.000+03:00,12:33:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2024-01-20,2,Mtumbwi,Shukrani,35,1,Kimia,07:00:00.000+03:00,12:56:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1000,500,0,0,1500
+2024-01-20,3,Mtumbwi,"Ramadhani,bindo",28,1,Kimia,06:00:00.000+03:00,13:00:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,1500,0,0,1500
+2024-01-20,4,Mtumbwi,Bakari.zuberi,52,1,Kimia,07:00:00.000+03:00,13:10:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2024-01-20,5,Mtumbwi,Ruhano.yohana,55,1,Kimia,06:00:00.000+03:00,13:14:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,2500,0,0,2500
+2024-01-25,1,Mguu,Selemani,,1,Kokoro,06:53:00.000+03:00,09:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-01-25,2,Mguu,Boli,,1,Kokoro,06:56:00.000+03:00,09:56:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-01-24,1,Mguu,Selemani,,1,Kokoro,07:45:00.000+03:00,08:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-01-24,2,Mguu,Ally mtanga,,1,Kokoro,06:41:00.000+03:00,08:59:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-01-24,3,Mguu,Bori,27,1,Kokoro,07:11:00.000+03:00,09:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-01-25,1,Mguu,Ally mtanga ,,1,Kokoro,06:04:00.000+03:00,08:13:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-01-25,2,Mguu,Alawi,,1,Kokoro,06:18:00.000+03:00,08:18:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,68,0,0,68
+2024-01-21,5,Mtumbwi,Eliya Petro,55,1,Kimia,19:20:00.000+03:00,02:30:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-03,1,Mtumbwi,Saidi Mula,36,1,Kimia,06:00:00.000+03:00,09:52:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1200,3000,0,0,4200
+2024-02-03,2,Mtumbwi,Emedi Frenki,36,1,Kimia,06:00:00.000+03:00,09:56:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1100,1300,0,0,2400
+2024-02-03,3,Mtumbwi,Kijoka Juma,23,1,Kimia,06:00:00.000+03:00,09:59:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,900,1600,0,0,2500
+2024-02-03,4,Mtumbwi,Juma Msengi,53,1,Kimia,06:00:00.000+03:00,09:59:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,500,700,0,0,1200
+2024-02-03,5,Mtumbwi,Kihiyo Switihat,45,1,Kimia,06:00:00.000+03:00,10:45:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,700,400,0,0,1100
+2024-01-21,1,Mtumbwi,"Bakari,zuberi",52,1,Kimia,06:00:00.000+03:00,14:08:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-01-21,2,Mtumbwi,Ruhano.yohana,55,1,Kimia,07:45:00.000+03:00,14:12:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,8000,0,0,8000
+2024-01-21,3,Mtumbwi,Salimu.juma,27,1,Kimia,08:00:00.000+03:00,14:27:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,500,1000,0,0,1500
+2024-01-21,4,Mtumbwi,Muhamedi.saidi,42,1,Kimia,08:00:00.000+03:00,14:36:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,600,2000,0,0,2600
+2024-01-21,5,Mtumbwi,Mzee.msengi,40,1,Kimia,08:00:00.000+03:00,14:40:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1000,3000,0,0,4000
+2024-02-03,6,Mtumbwi,Salimu.omar,45,1,Kimia,06:00:00.000+03:00,08:08:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-03,1,Mtumbwi,Said.lssa,40,1,Kimia,06:00:00.000+03:00,09:42:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,800,1800,0,0,2600
+2024-02-03,2,Mtumbwi,Akida.muhamedi,33,1,Kimia,06:00:00.000+03:00,10:18:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1000,1500,0,0,2500
+2024-02-03,3,Mtumbwi,Adamu.makerula,41,1,Kimia,06:00:00.000+03:00,10:51:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,800,2200,0,0,3000
+2024-02-03,4,Mtumbwi,Salimu.mbwana,37,1,Kimia,06:00:00.000+03:00,11:00:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,500,1200,0,0,1700
+2024-02-03,5,Mtumbwi,Alliy.hashimu,41,1,Kimia,06:00:00.000+03:00,11:15:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,300,4500,0,0,4800
+2024-02-04,1,Mtumbwi,Ramadhani Juma,28,1,Kimia,07:00:00.000+03:00,10:16:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-04,2,Mtumbwi,Salimu Mbwana,35,1,Kimia,06:30:00.000+03:00,10:20:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,300,2800,100,0,3200
+2024-02-04,3,Mtumbwi,Saidi Issa,42,1,Kimia,06:30:00.000+03:00,10:40:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,2500,500,0,3000
+2024-02-04,4,Mtumbwi,Ruano Yohana,55,1,Kimia,07:00:00.000+03:00,00:13:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,400,600,700,0,1700
+2024-02-04,5,Mtumbwi,Mzee Msengi,50,1,Kimia,07:00:00.000+03:00,00:16:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,500,4000,0,0,4500
+2024-02-05,1,Mguu,Haji kassim,,1,Kokoro,06:11:00.000+03:00,10:12:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Upepo,0,0,0,0,0
+2024-02-05,1,Mtumbwi,Mudi Bindo,35,1,Kimia,07:00:00.000+03:00,01:36:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,2400,0,0,2600
+2024-02-05,2,Mtumbwi,Saidi Bakari,53,1,Kimia,07:00:00.000+03:00,01:40:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1300,3000,500,0,4800
+2024-02-05,3,Mtumbwi,Adamu Makerure,45,1,Kimia,07:00:00.000+03:00,01:45:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1500,3600,700,0,5800
+2024-02-05,4,Mtumbwi,Aly Ashimu,45,1,Kimia,07:00:00.000+03:00,02:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,900,4300,0,0,5200
+2024-02-07,1,Mguu,Kadoda,,1,Kokoro,06:09:00.000+03:00,10:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Upepo,0,0,0,0,0
+2024-02-06,1,Mtumbwi,Ruano Yohana,55,1,Kimia,07:30:00.000+03:00,10:50:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,1000,0,0,1500
+2024-02-06,2,Mtumbwi,Emedi Frenki,36,1,Kimia,07:30:00.000+03:00,10:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,1500,0,0,1700
+2024-02-06,3,Mtumbwi,Saidi Issa,42,1,Kimia,07:30:00.000+03:00,11:18:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,1400,0,0,1700
+2024-02-06,4,Mtumbwi,Salimu Mbwana,35,1,Kimia,07:30:00.000+03:00,11:25:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,2500,200,0,3100
+2024-02-06,5,Mtumbwi,Mtumweni Msengi,36,1,Kimia,07:30:00.000+03:00,00:34:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,100,2000,0,0,2100
+2024-02-04,1,Mtumbwi,Chuba.bindo,27,1,Kimia,10:15:00.000+03:00,12:28:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,700,400,0,0,1100
+2024-02-04,2,Mtumbwi,Malaria.juliasi,40,1,Kimia,07:00:00.000+03:00,13:02:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,600,2400,0,0,3000
+2024-02-04,3,Mtumbwi,Miki.selemani,25,1,Kimia,10:35:00.000+03:00,01:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,5000,0,0,5300
+2024-02-04,4,Mtumbwi,Aliy.hashimu,41,1,Kimia,07:00:00.000+03:00,13:28:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,600,2500,0,0,3100
+2024-02-04,5,Mtumbwi,Simon.sandro,31,1,Kimia,07:00:00.000+03:00,13:41:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1600,1400,0,0,3000
+2024-02-05,1,Mtumbwi,Muhamedi.ramadhani,37,1,Kimia,06:00:00.000+03:00,10:52:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,800,1600,0,0,2400
+2024-02-05,2,Mtumbwi,Mausi.halfa,32,1,Kimia,06:00:00.000+03:00,11:33:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1000,24000,0,0,25000
+2024-02-05,3,Mtumbwi,Ramadhani.bindo,28,1,Kimia,06:00:00.000+03:00,11:38:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,4500,0,0,5000
+2024-02-05,4,Mtumbwi,Salimu.mbwana,37,1,Kimia,06:15:00.000+03:00,11:43:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,3900,0,0,4300
+2024-02-05,5,Mtumbwi,Simon.sandro,30,1,Kimia,06:00:00.000+03:00,13:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,2200,3700,0,0,5900
+2024-02-06,1,Mtumbwi,Bakari.zuberi,52,1,Kimia,05:00:00.000+03:00,11:50:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-06,2,Mtumbwi,Mmajariwa.juliasi,40,1,Kimia,07:35:00.000+03:00,10:51:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,1500,0,0,2000
+2024-02-06,3,Mtumbwi,Mausi.halfa,31,1,Kimia,07:15:00.000+03:00,11:19:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,2200,0,0,2500
+2024-02-06,4,Mtumbwi,Miki.sele,22,1,Kimia,07:17:00.000+03:00,11:43:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,1200,0,0,1600
+2024-02-07,1,Mguu,Ally mshauri,,1,Kokoro,06:35:00.000+03:00,08:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-02-07,1,Mtumbwi,Salimu Mbwana,35,1,Kimia,08:00:00.000+03:00,01:02:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,1000,0,0,1200
+2024-02-07,2,Mtumbwi,Adamu Makerure,40,1,Kimia,08:00:00.000+03:00,00:25:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-07,3,Mtumbwi,Ramadhani Juma,28,1,Kimia,10:00:00.000+03:00,01:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-07,1,Mtumbwi,Aliy.hashimu,44,1,Kimia,07:00:00.000+03:00,12:16:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,700,0,0,700
+2024-02-07,2,Mtumbwi,Bakari.zuberi,52,1,Kimia,07:00:00.000+03:00,12:40:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,400,0,0,400
+2024-02-07,3,Mtumbwi,Mtumweni.msengi,36,1,Kimia,08:00:00.000+03:00,13:43:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,200,0,0,200
+2024-02-20,1,Mguu,Ali kobogo,,1,Kokoro,06:37:00.000+03:00,09:37:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,120,0,0,0,120
+2024-02-20,2,Mguu,Mjuti,,1,Kokoro,06:40:00.000+03:00,09:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2024-02-18,1,Mtumbwi,Mwanuru.bindo,27,1,Kimia,06:00:00.000+03:00,10:27:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,100,1000,0,0,1100
+2024-02-18,2,Mtumbwi,Majariwa.juliasi,40,1,Kimia,06:00:00.000+03:00,11:19:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,600,2300,0,0,2900
+2024-02-18,3,Mtumbwi,Issa.joni,37,1,Kimia,06:00:00.000+03:00,11:57:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1100,4000,0,0,5100
+2024-02-18,4,Mtumbwi,Joji.stivini,36,1,Kimia,06:00:00.000+03:00,12:20:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1200,2400,0,0,3600
+2024-02-18,5,Mtumbwi,Saidi.rutengano,35,1,Kimia,06:00:00.000+03:00,12:23:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1400,600,0,0,2000
+2024-02-17,1,Mtumbwi,Simoni.sandro,31,1,Kimia,06:15:00.000+03:00,11:18:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-17,2,Mtumbwi,Halide.ramadhani,37,1,Kimia,06:36:00.000+03:00,11:36:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-19,1,Mtumbwi,Muhamedi.saidi,42,1,Kimia,06:15:00.000+03:00,11:54:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,600,2500,0,0,3100
+2024-02-19,2,Mtumbwi,"Ruhano
+Yohana",55,1,Kimia,06:17:00.000+03:00,11:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,800,0,0,1100
+2024-02-19,3,Mtumbwi,Ramadhani.haridi,24,1,Kimia,07:00:00.000+03:00,11:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,1700,0,0,1900
+2024-02-19,4,Mtumbwi,Bakari.zuberi,52,1,Kimia,06:00:00.000+03:00,11:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,1800,0,0,2300
+2024-02-19,5,Mtumbwi,Aliy.juliasi,40,1,Kimia,06:30:00.000+03:00,11:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,800,0,0,1100
+2024-02-18,1,Mtumbwi,Haji Rajabu,45,1,Kimia,07:30:00.000+03:00,11:26:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,200,1600,0,0,1800
+2024-02-18,2,Mtumbwi,Bakari Zuberi,52,1,Kimia,06:30:00.000+03:00,11:55:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,800,2400,0,0,3200
+2024-02-18,3,Mtumbwi,Saidi Issa,42,1,Kimia,06:30:00.000+03:00,00:00:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,400,1600,0,0,2000
+2024-02-18,4,Mtumbwi,Aly Hashimu,45,1,Kimia,06:30:00.000+03:00,00:20:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,100,2800,0,0,2900
+2024-02-18,5,Mtumbwi,Majenda Balozi,45,1,Kimia,06:30:00.000+03:00,00:30:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,1000,2500,200,0,3700
+2024-02-17,1,Mtumbwi,Ruano  Yohana ,55,1,Kimia,06:30:00.000+03:00,11:30:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-17,2,Mtumbwi,Saidi Bakari,52,1,Kimia,06:30:00.000+03:00,11:35:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-02-19,1,Mtumbwi,Adidas Mwanjovu,55,1,Kimia,06:30:00.000+03:00,11:52:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,1600,0,0,1800
+2024-02-19,2,Mtumbwi,Hoseni Musa,45,1,Kimia,06:30:00.000+03:00,11:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,700,3500,0,0,4200
+2024-02-19,3,Mtumbwi,Joni Ngolingoli,40,1,Kimia,06:30:00.000+03:00,00:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,1600,0,0,1900
+2024-02-19,4,Mtumbwi,Akida Muhamme,30,1,Kimia,07:00:00.000+03:00,00:08:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,4000,0,0,4400
+2024-02-19,5,Mtumbwi,Juma Waziri,38,1,Kimia,07:00:00.000+03:00,00:18:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,1000,0,0,1300
+2024-03-02,1,Mtumbwi,Shabani.salehe,35,1,Kimia,06:00:00.000+03:00,09:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1100,0,0,1100
+2024-03-02,2,Mtumbwi,Mausi.harifa,32,1,Kimia,06:12:00.000+03:00,09:31:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1400,0,0,1400
+2024-03-02,3,Mtumbwi,Bakari.zuberi,52,1,Kimia,06:30:00.000+03:00,09:42:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-02,1,Mtumbwi,Aly Hashimu,45,1,Kimia,06:15:00.000+03:00,09:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-02,2,Mtumbwi,Shukurani Lazaro,40,1,Kimia,06:00:00.000+03:00,09:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-02,3,Mtumbwi,Mwemedi Saidi,50,1,Kimia,06:00:00.000+03:00,10:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-03,1,Mtumbwi,Mtumweni  Msengi,36,1,Kimia,06:00:00.000+03:00,09:28:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-03,2,Mtumbwi,Bakari Mkande,52,1,Kimia,06:00:00.000+03:00,09:32:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,800,0,0,800
+2024-03-03,3,Mtumbwi,Gaspali Enoki,40,1,Kimia,06:00:00.000+03:00,09:41:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,700,0,0,700
+2024-03-03,4,Mtumbwi,Ruano Yohana,55,1,Kimia,06:00:00.000+03:00,09:45:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-03,1,Mtumbwi,Mwanuru.bindo,27,1,Kimia,06:31:00.000+03:00,09:12:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-03,2,Mtumbwi,Simoni.sandro,31,1,Kimia,06:11:00.000+03:00,09:35:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,300,0,0,300
+2024-03-03,3,Mtumbwi,Batoni.kipogoro,49,1,Kimia,06:15:00.000+03:00,09:49:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,800,0,0,800
+2024-03-03,4,Mtumbwi,Salimu.mbwana,35,1,Kimia,06:37:00.000+03:00,09:52:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-04,1,Mtumbwi,Issa Joni,33,1,Kimia,07:00:00.000+03:00,10:11:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,1100,0,0,1500
+2024-03-04,2,Mtumbwi,Chuba Bindo,21,1,Kimia,07:00:00.000+03:00,10:18:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,1000,0,0,1300
+2024-03-04,3,Mtumbwi,Mikidadi Ndombolo,20,1,Kimia,07:00:00.000+03:00,10:23:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,600,600,0,0,1200
+2024-03-04,4,Mtumbwi,Adamu Makerure,40,1,Kimia,07:00:00.000+03:00,10:37:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,1500,0,0,2000
+2024-03-04,5,Mtumbwi,Salumu Sadro,26,1,Kimia,07:30:00.000+03:00,10:42:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,1000,0,0,1500
+2024-03-05,1,Mguu,Omari. Bausi,,1,Kokoro,06:42:00.000+03:00,08:42:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-03-05,2,Mguu,Jumaa atoni,,1,Kokoro,06:44:00.000+03:00,08:44:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-03-04,1,Mtumbwi,Gaspari.enoki,42,1,Kimia,07:15:00.000+03:00,10:45:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,2000,0,0,2400
+2024-03-04,2,Mtumbwi,Bakari.zuberi,52,1,Kimia,06:37:00.000+03:00,10:51:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,1300,0,0,1700
+2024-03-04,3,Mtumbwi,Ruhano.yohana,55,1,Kimia,07:00:00.000+03:00,11:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,2500,0,0,3000
+2024-03-04,4,Mtumbwi,Rmadhani.mwanyiro,33,1,Kimia,07:00:00.000+03:00,11:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,100,1000,0,0,1100
+2024-03-04,5,Mtumbwi,Sarimu.mbwana,35,1,Kimia,07:17:00.000+03:00,11:06:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,2500,0,0,3000
+2024-03-05,1,Mtumbwi,Ramadhani Mwanyiro,23,1,Kimia,07:00:00.000+03:00,11:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-05,2,Mtumbwi,Ramadhani Mwemedi,23,1,Kimia,07:30:00.000+03:00,11:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,900,1700,0,0,2600
+2024-03-05,3,Mtumbwi,Kijoka Juma,26,1,Kimia,07:30:00.000+03:00,11:56:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,600,3000,0,0,3600
+2024-03-05,4,Mtumbwi,Saidi Bakari,52,1,Kimia,07:30:00.000+03:00,00:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,1300,0,0,1700
+2024-03-05,5,Mtumbwi,Saidi Mula,35,1,Kimia,07:30:00.000+03:00,00:20:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,800,3800,0,0,4600
+2024-03-05,1,Mguu,Ally mshauri,,1,Kokoro,06:30:00.000+03:00,08:39:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-03-05,2,Mguu,Ally mtanga,,1,Kokoro,06:30:00.000+03:00,08:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-03-06,1,Mguu,Waziri,,1,Kokoro,06:00:00.000+03:00,07:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,37,0,0,0,37
+2024-03-06,2,Mguu,Ally mshauri,,1,Kokoro,06:00:00.000+03:00,07:43:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,456,115,0,0,571
+2024-03-06,3,Mguu,Halifa,,1,Kokoro,06:00:00.000+03:00,07:45:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2024-03-06,4,Mguu,Haji kasimu,,1,Kokoro,07:00:00.000+03:00,07:48:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,800,0,0,0,800
+2024-03-06,5,Mguu,Mussa mngumi,,1,Kokoro,06:00:00.000+03:00,07:50:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,500,0,0,1000
+2024-03-06,1,Mguu,Abasi,,1,Kokoro,06:09:00.000+03:00,10:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,900,0,0,0,900
+2024-03-06,2,Mguu,Yahaya,,1,Kokoro,06:10:00.000+03:00,10:10:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,88,0,0,588
+2024-03-06,3,Mguu,Odero,,1,Kokoro,06:12:00.000+03:00,10:12:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2024-03-06,4,Mguu,Issa mrisho,,1,Kokoro,06:14:00.000+03:00,10:14:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2024-03-06,5,Mguu,Mohamedi pwagu,,1,Kokoro,06:15:00.000+03:00,10:15:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,800,0,0,0,800
+2024-03-05,1,Mtumbwi,Mausi.halfa,32,1,Kimia,07:15:00.000+03:00,10:59:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,600,1300,0,0,1900
+2024-03-05,2,Mtumbwi,Saidi.lssa,40,1,Kimia,06:00:00.000+03:00,10:59:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,2600,0,0,3100
+2024-03-05,3,Mtumbwi,Shukrani.razaro,37,1,Kimia,07:12:00.000+03:00,11:05:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1400,0,0,1400
+2024-03-05,4,Mtumbwi,Shabani.lddi,31,1,Kimia,07:00:00.000+03:00,11:27:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,3000,0,0,3000
+2024-03-05,5,Mtumbwi,Josefu.muhina,34,1,Kimia,07:11:00.000+03:00,12:26:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,100,500,0,0,600
+2024-03-06,1,Mtumbwi,Maneno.juma,28,1,Kimia,06:00:00.000+03:00,10:33:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,1500,0,0,1700
+2024-03-06,2,Mtumbwi,Miki.selemani,23,1,Kimia,06:00:00.000+03:00,10:33:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2024-03-06,3,Mtumbwi,Ramadhani.mgamba,41,1,Kimia,07:00:00.000+03:00,11:00:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,1000,0,0,1300
+2024-03-06,4,Mtumbwi,Alliy.hashimu,44,1,Kimia,07:17:00.000+03:00,11:11:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-06,6,Mtumbwi,Juma.riko,28,1,Kimia,07:15:00.000+03:00,11:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,100,1500,0,0,1600
+2024-03-07,1,Mguu,Yahaya mwamed ,,1,Kokoro,06:11:00.000+03:00,09:11:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2024-03-07,2,Mguu,Alawi aly,,1,Kokoro,06:13:00.000+03:00,09:13:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,263,0,0,0,263
+2024-03-07,3,Mguu,Omari bausi,,1,Kokoro,06:14:00.000+03:00,09:14:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,374,0,0,0,374
+2024-03-07,4,Mguu,Shebani,,1,Kokoro,06:16:00.000+03:00,09:16:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,508,0,0,0,508
+2024-03-07,5,Mguu,Jumaa,,1,Kokoro,06:17:00.000+03:00,09:17:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,850,0,0,0,850
+2024-03-08,1,Mguu,Vumi,,1,Kokoro,06:41:00.000+03:00,09:41:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,251,0,0,0,251
+2024-03-08,2,Mguu,Shee,,1,Kokoro,06:42:00.000+03:00,09:42:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,800,0,0,0,800
+2024-03-08,3,Mguu,Abasi,,1,Kokoro,06:44:00.000+03:00,09:44:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,400,0,0,0,400
+2024-03-08,1,Mguu,Maliyawene,,1,Kokoro,06:02:00.000+03:00,08:59:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,202,0,0,0,202
+2024-03-08,2,Mguu,Abdalla mshauri,,1,Kokoro,06:03:00.000+03:00,09:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,320,0,0,0,320
+2024-03-08,3,Mguu,Haji kassim ,,1,Kokoro,06:10:00.000+03:00,08:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2024-03-08,4,Mguu,Kassim Muhammad ,,1,Kokoro,07:05:00.000+03:00,08:20:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2024-03-08,5,Mguu,Alawi,,1,Kokoro,07:11:00.000+03:00,08:38:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,0,0,0,500
+2024-03-06,1,Mtumbwi,Issa Joni,33,1,Kimia,07:00:00.000+03:00,09:57:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,500,1000,0,0,1500
+2024-03-06,2,Mtumbwi,Mausi Alifa,30,1,Kimia,07:00:00.000+03:00,09:59:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,1400,0,0,1700
+2024-03-06,3,Mtumbwi,Jumaa Jabiri,35,1,Kimia,07:00:00.000+03:00,10:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,1500,0,0,1800
+2024-03-06,4,Mtumbwi,Mtumweni Msengi,36,1,Kimia,07:00:00.000+03:00,10:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,200,1200,0,0,1400
+2024-03-09,1,Mguu,Omari  bausi,,1,Kokoro,06:21:00.000+03:00,10:21:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,230,0,0,0,230
+2024-03-09,2,Mguu,Aweso,,1,Kokoro,06:24:00.000+03:00,10:24:00.000+03:00,Panduka,Mchanga,Panduka,Maji kujaa,Tulivu,2800,0,0,0,2800
+2024-03-09,3,Mguu,Shabani,,1,Kokoro,06:26:00.000+03:00,10:26:00.000+03:00,Panduka,Mchanga,Panduka,Maji kujaa,Tulivu,1800,0,0,0,1800
+2024-03-09,4,Mguu,Musa ,,1,Kokoro,06:28:00.000+03:00,10:28:00.000+03:00,Panduka,Mchanga,Panduka,Maji kujaa,Tulivu,3600,0,0,0,3600
+2024-03-09,5,Mguu,Ali,,1,Kokoro,06:34:00.000+03:00,10:34:00.000+03:00,Muhembo,Mchanga,Panduka,Maji kujaa,Tulivu,1200,0,0,0,1200
+2024-03-09,1,Mguu,Abdallah,,1,Kokoro,06:45:00.000+03:00,07:01:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2024-03-09,2,Mguu,Kadoda,,1,Kokoro,07:55:00.000+03:00,09:03:00.000+03:00,Panduka,Mchanga,Panduka,Maji kujaa,Tulivu,1149,0,0,0,1149
+2024-03-09,3,Mguu,Kingwabai,,1,Kokoro,07:19:00.000+03:00,09:20:00.000+03:00,Panduka,Mchanga,Panduka ,Maji kujaa,Tulivu,300,0,0,0,300
+2024-03-09,3,Mguu,Kadoda,,1,Kokoro,08:27:00.000+03:00,09:50:00.000+03:00,Panduka,Mchanga,Panduka ,Maji kujaa,Tulivu,1149,0,0,0,1149
+2024-03-18,1,Mtumbwi,Shukurani  Lazaro ,35,1,Kimia,06:30:00.000+03:00,09:45:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-03-18,2,Mtumbwi,Ramadhani  Frenki,40,1,Kimia,06:30:00.000+03:00,09:48:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-03-18,3,Mtumbwi,Mtumweni  Msengi ,36,1,Kimia,06:30:00.000+03:00,10:16:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,100,200,0,0,300
+2024-03-18,4,Mtumbwi,Salimu  Mbwana ,35,1,Kimia,07:00:00.000+03:00,11:27:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,1400,0,0,1400
+2024-03-19,1,Mtumbwi,Jumaa Jabiri,37,1,Kimia,08:00:00.000+03:00,00:12:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,300,0,0,600
+2024-03-19,2,Mtumbwi,Kijoka Juma ,26,1,Kimia,08:30:00.000+03:00,00:13:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,300,700,0,0,1000
+2024-03-19,3,Mtumbwi,Issa Joni,33,1,Kimia,08:00:00.000+03:00,00:20:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1200,500,0,0,1700
+2024-03-19,4,Mtumbwi,Saidi Mula,36,1,Kimia,08:30:00.000+03:00,00:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1800,700,0,0,2500
+2024-03-19,5,Mtumbwi,Adamu Makerure,40,1,Kimia,08:30:00.000+03:00,00:36:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1700,4700,0,0,6400
+2024-03-18,1,Mtumbwi,Ramadhani.mgamba,41,1,Kimia,06:00:00.000+03:00,09:45:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-03-18,2,Mtumbwi,Bakari.zuberi,52,1,Kimia,06:00:00.000+03:00,10:00:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-03-18,3,Mtumbwi,Issa.joni,37,1,Kimia,06:00:00.000+03:00,11:20:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,100,2000,0,0,2100
+2024-03-18,4,Mtumbwi,Salimu.juma,27,1,Kimia,06:15:00.000+03:00,11:31:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Tulivu,100,1500,0,0,1600
+2024-03-19,1,Mtumbwi,Ruhano.yohana,55,1,Kimia,08:00:00.000+03:00,12:12:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,700,900,0,0,1600
+2024-03-19,2,Mtumbwi,Mtumweni. Msengi,37,1,Kimia,07:33:00.000+03:00,12:13:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,200,0,0,600
+2024-03-19,3,Mtumbwi,Salimu.mbwana,35,1,Kimia,08:11:00.000+03:00,12:13:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1000,1300,0,0,2300
+2024-03-19,4,Mtumbwi,Simon.sandro,31,1,Kimia,07:00:00.000+03:00,12:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-03-19,1,Mtumbwi,Ruhano.yohana,55,1,Kimia,08:00:00.000+03:00,12:12:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,700,900,0,0,1600
+2024-03-19,2,Mtumbwi,Mtumweni Msengi,37,1,Kimia,07:33:00.000+03:00,12:13:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,200,0,0,600
+2024-03-19,3,Mtumbwi,Salimu.mbwana,35,1,Kimia,08:11:00.000+03:00,12:13:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,1000,1300,0,0,2300
+2024-03-19,4,Mtumbwi,Simoni.sandro,31,1,Kimia,07:00:00.000+03:00,12:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,400,500,0,0,900
+2024-03-19,6,Mtumbwi,Said.lssa,40,1,Kimia,08:00:00.000+03:00,12:18:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,800,4000,0,0,4800
+2024-03-20,1,Mguu,Ally mtanga ,,1,Kimia,06:00:00.000+03:00,08:39:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-03-20,2,Mguu,Hamisi maneno ,,1,Kokoro,06:00:00.000+03:00,08:52:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,118,0,0,0,118
+2024-03-20,3,Mguu,Kadoda,,1,Kokoro,06:00:00.000+03:00,09:29:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,220,0,0,0,220
+2024-03-20,1,Mtumbwi,Mausi.halfa,32,1,Kimia,07:20:00.000+03:00,10:43:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1500,0,0,1500
+2024-03-20,2,Mtumbwi,Akida. Mwanjovu,57,1,Kimia,07:30:00.000+03:00,11:46:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-20,3,Mtumbwi,Maneno.juma,28,1,Kimia,07:00:00.000+03:00,11:50:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-20,4,Mtumbwi,Aliy.hashimu,44,1,Kimia,07:15:00.000+03:00,11:55:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2500,0,0,2500
+2024-03-20,5,Mtumbwi,Adamu.makerula,41,1,Kimia,08:58:00.000+03:00,11:58:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,2000,0,0,2000
+2024-03-20,1,Mguu,Kingwabai,,1,Kokoro,06:00:00.000+03:00,08:52:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-03-20,2,Mguu,Miraji,,1,Kokoro,07:00:00.000+03:00,08:57:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,97,28,0,0,125
+2024-03-20,3,Mguu,Ally mshauri ,,1,Kokoro,07:48:00.000+03:00,09:52:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,200,0,0,0,200
+2024-03-21,1,Mguu,Kadoda,,1,Kokoro,06:06:00.000+03:00,09:06:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,381,0,0,0,381
+2024-03-21,2,Mguu,Alalaeni,,1,Kokoro,06:08:00.000+03:00,09:08:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,31,0,0,0,31
+2024-03-21,3,Mguu,Shabani jumaa,,1,Kokoro,06:09:00.000+03:00,09:09:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,176,0,0,0,176
+2024-03-21,4,Mguu,Mwamadi ,,1,Kokoro,06:11:00.000+03:00,09:11:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,30,0,0,0,30
+2024-03-21,5,Mguu,Adala omari,,1,Kokoro,06:12:00.000+03:00,09:12:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,500,0,0,0,500
+2024-03-20,1,Mtumbwi,Jumaa Riko ,25,1,Kimia,07:30:00.000+03:00,11:23:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,400,0,0,400
+2024-03-20,2,Mtumbwi,Ruano Yohana,55,1,Kimia,07:30:00.000+03:00,11:47:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-20,3,Mtumbwi,Salimu Mbwana ,36,1,Kimia,07:00:00.000+03:00,11:50:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-03-20,4,Mtumbwi,Shabani Salehe,36,1,Kimia,07:30:00.000+03:00,11:56:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1800,0,0,1800
+2024-03-20,5,Mtumbwi,Juma Msengi,53,1,Kimia,07:30:00.000+03:00,00:10:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-21,1,Mtumbwi,Ramadhani  Juma ,26,1,Kimia,08:00:00.000+03:00,00:10:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-21,2,Mtumbwi,Salumu Sadro ,26,1,Kimia,08:30:00.000+03:00,12:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,400,0,0,400
+2024-03-21,3,Mtumbwi,Ruano  Yohana ,55,1,Kimia,08:30:00.000+03:00,00:23:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-21,1,Mguu,Kingwabai,,1,Kokoro,06:00:00.000+03:00,08:15:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,62,0,0,0,62
+2024-03-21,2,Mguu,Ally mtanga,,1,Kokoro,06:00:00.000+03:00,08:51:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,316,0,0,0,316
+2024-03-21,3,Mguu,Selemani,,1,Kokoro,07:00:00.000+03:00,08:50:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-03-21,4,Mguu,Shabani,,1,Kokoro,06:00:00.000+03:00,08:10:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,500,0,0,0,500
+2024-03-21,5,Mguu,Halifa,,1,Kokoro,07:06:00.000+03:00,08:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,310,0,0,0,310
+2024-01-04,1,Mguu,Ally mtanga,,1,Kokoro,00:03:00.000+03:00,09:04:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mawimbi,0,0,0,0,0
+2024-03-22,2,Mguu,Mkombozi,,1,Kokoro,06:00:00.000+03:00,08:30:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2024-03-22,3,Mguu,Abdallah mshauri ,,1,Kokoro,07:00:00.000+03:00,10:45:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,685,0,0,0,685
+2024-03-22,1,Mguu,1,,1,Kokoro,06:30:00.000+03:00,08:38:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,100,0,0,0,100
+2024-03-22,5,Mguu,Juma,,1,Kokoro,08:53:00.000+03:00,10:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,900,0,0,0,900
+2024-03-22,5,Mguu,Selemani,,1,Kokoro,08:55:00.000+03:00,09:22:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,600,0,0,0,600
+2024-03-22,1,Mtumbwi,Ruano  Yohana ,55,1,Kimia,05:00:00.000+03:00,08:10:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,200,300,0,0,500
+2024-03-22,2,Mtumbwi,Akida Mwanjovu,55,1,Kimia,05:00:00.000+03:00,08:20:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,300,500,0,0,800
+2024-03-22,3,Mtumbwi,Ramadhani  juma ,26,1,Kimia,05:30:00.000+03:00,08:26:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,200,0,0,200
+2024-03-21,1,Mtumbwi,Muhamedi.ramadhani,38,1,Kimia,08:00:00.000+03:00,12:10:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-03-21,2,Mtumbwi,Batoni. Kipogoro,44,1,Kimia,07:37:00.000+03:00,12:13:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-21,3,Mtumbwi,Bakari.zuberi,52,1,Kimia,08:12:00.000+03:00,12:24:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,400,0,0,400
+2024-03-22,1,Mtumbwi,Mtumweni.msengi,37,1,Kimia,07:00:00.000+03:00,11:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-03-22,2,Mtumbwi,Rama.mwanyiro,31,1,Kimia,06:00:00.000+03:00,10:15:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Tulivu,400,500,0,0,900
+2024-03-22,3,Mtumbwi,X,0,1,Kimia,05:00:00.000+03:00,10:37:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,100,0,0,100
+2024-03-22,1,Mtumbwi,Pendano,,1,Kokoro,10:27:00.000+03:00,15:27:00.000+03:00,Muhembo,Mwamba,Magarawani,Maji kujaa,Tulivu,264,0,0,0,264
+2024-03-22,2,Mtumbwi,Usompend,,1,Kokoro,10:32:00.000+03:00,15:33:00.000+03:00,Muhembo,Mchanga,Magarawani,Maji kujaa,Tulivu,500,0,0,0,500
+2024-04-02,1,Mtumbwi,Salimu Mmbwana,35,1,Kimia,06:00:00.000+03:00,10:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-02,2,Mtumbwi,Kijoka Juma,26,1,Kimia,06:30:00.000+03:00,10:10:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-02,3,Mtumbwi,Emedi Frenki,36,1,Kimia,06:30:00.000+03:00,10:15:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-03,1,Mguu,Alifa,,1,Kokoro,06:21:00.000+03:00,10:21:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,197,0,0,0,197
+2024-04-03,2,Mguu,Abdala mchauli,,1,Kokoro,06:24:00.000+03:00,10:24:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,164,0,0,0,164
+2024-04-03,3,Mguu,Mwamadi,,1,Kokoro,06:26:00.000+03:00,10:26:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,536,0,0,0,536
+2024-04-03,1,Mtumbwi,Jumaa Jabiri ,35,1,Kimia,08:00:00.000+03:00,10:44:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-04-03,2,Mtumbwi,Ruano Yohana ,55,1,Kimia,08:45:00.000+03:00,10:54:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-04-03,3,Mtumbwi,Mtumweni Msengi ,36,1,Kimia,09:05:00.000+03:00,11:23:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-04-03,4,Mtumbwi,Alidi Ramadhani ,40,1,Kimia,08:15:00.000+03:00,11:30:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-04-03,1,Mguu,Jumaa Antony,,1,Kokoro,06:00:00.000+03:00,08:15:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji Mafu,Mvua,119,0,0,0,119
+2024-04-03,2,Mguu,Doto,,1,Kokoro,06:05:00.000+03:00,08:18:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mvua,620,0,0,0,620
+2024-04-03,3,Mguu,Jumaa Bamu,,1,Kokoro,06:23:00.000+03:00,08:32:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Mvua,200,0,0,0,200
+2024-04-02,1,Mtumbwi,Simoni.sandro,31,1,Kimia,06:00:00.000+03:00,09:31:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-02,2,Mtumbwi,Mwanuru.bindo,27,1,Kimia,06:03:00.000+03:00,10:00:00.000+03:00,Mwembe bwabwa,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-02,3,Mtumbwi,Issa.joni,37,1,Kimia,06:00:00.000+03:00,10:02:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-03,1,Mtumbwi,Juma.samweri,41,1,Kimia,07:00:00.000+03:00,11:09:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-03,2,Mtumbwi,Muhamed ramadhani,39,1,Kimia,07:00:00.000+03:00,11:10:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-03,3,Mtumbwi,Juma.riko,28,1,Kimia,07:01:00.000+03:00,11:11:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-03,4,Mtumbwi,Salimu.mbwana,35,1,Kimia,06:15:00.000+03:00,11:27:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-04,1,Mtumbwi,Gaspari.enoki,42,1,Kimia,08:00:00.000+03:00,11:31:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-04,2,Mtumbwi,Bakari.zuberi,52,1,Kimia,08:05:00.000+03:00,12:00:00.000+03:00,Jasini,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-04,3,Mtumbwi,Mtumweni.msengi,37,1,Kimia,07:00:00.000+03:00,12:11:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-04,4,Mtumbwi,Ramadhani freki,40,1,Kimia,08:00:00.000+03:00,12:15:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-04,5,Mtumbwi,Juma.msengi,40,1,Kimia,08:00:00.000+03:00,12:31:00.000+03:00,Matakani,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-05,1,Mguu,Mbwana,,1,Kokoro,06:00:00.000+03:00,07:13:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,180,0,0,0,180
+2024-04-05,2,Mguu,Abdallah,,1,Kokoro,06:00:00.000+03:00,07:20:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2024-04-05,3,Mguu,Abdallah mbegu,,1,Kokoro,06:00:00.000+03:00,07:32:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,227,100,0,0,327
+2024-04-05,4,Mguu,Mwanzome,,1,Kokoro,06:02:00.000+03:00,08:21:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,74,0,0,0,74
+2024-04-05,1,Mtumbwi,Emedi Frenki ,36,1,Kimia,07:30:00.000+03:00,11:15:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-04-05,2,Mtumbwi,Mbwana Jeke ,65,1,Kimia,07:30:00.000+03:00,00:28:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,500,0,0,500
+2024-04-05,3,Mtumbwi,Ruano Yohana ,55,1,Kimia,08:30:00.000+03:00,01:34:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,200,0,0,0,200
+2024-04-05,1,Mguu,Semani,,1,Kokoro,06:53:00.000+03:00,08:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,291,119,0,0,410
+2024-04-05,2,Mguu,Chuli,,1,Kokoro,06:56:00.000+03:00,08:56:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2024-04-05,3,Mguu,Haji,,1,Kokoro,06:57:00.000+03:00,08:57:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2024-04-05,4,Mguu,Jumaa,,1,Kokoro,06:59:00.000+03:00,08:59:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,0,0,0,500
+2024-04-06,1,Mguu,Alawi,,1,Kokoro,06:41:00.000+03:00,09:42:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,267,0,0,0,267
+2024-04-06,2,Mguu,Mwamedi,,1,Kokoro,06:45:00.000+03:00,09:45:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,188,0,0,0,188
+2024-04-06,3,Mguu,Jumbe,,1,Kokoro,06:47:00.000+03:00,09:47:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,300,0,0,0,300
+2024-04-06,4,Mguu,Msingw,,1,Kokoro,06:48:00.000+03:00,09:48:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2024-04-05,1,Mtumbwi,Aliy.hashimu,44,1,Kimia,08:00:00.000+03:00,13:05:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,100,0,0,100
+2024-04-05,2,Mtumbwi,Maneno.juma,28,1,Kimia,08:15:00.000+03:00,13:27:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,400,0,0,0,400
+2024-04-05,3,Mtumbwi,Bakari.zuberi,52,1,Kimia,08:35:00.000+03:00,13:35:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,1000,0,0,1000
+2024-04-06,1,Mguu,Mussa mngumi,,1,Kokoro,06:31:00.000+03:00,07:41:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,422,220,0,0,642
+2024-04-06,2,Mguu,Stambuli,,1,Kokoro,06:34:00.000+03:00,07:40:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,362,0,0,0,362
+2024-04-06,3,Mguu,Kassimu,,1,Kokoro,06:41:00.000+03:00,08:33:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,500,0,0,0,500
+2024-04-06,4,Mguu,Ally mtanga,,1,Kokoro,07:38:00.000+03:00,08:17:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,0,0,0,0
+2024-04-06,1,Mtumbwi,Jumaa Jabiri,35,1,Kimia,07:30:00.000+03:00,11:48:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,200,0,200
+2024-04-06,2,Mtumbwi,Saidi Bakari ,52,1,Kimia,19:30:00.000+03:00,03:15:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-04-06,3,Mtumbwi,Ruano Yohana ,55,1,Kimia,08:30:00.000+03:00,04:00:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,50,200,0,0,250
+2024-04-06,1,Mtumbwi,Gaspari.enoki,42,1,Kimia,08:15:00.000+03:00,13:02:00.000+03:00,Machebe,Dindi,Matakani,Maji Mafu,Mvua,65,41,0,0,106
+2024-04-06,2,Mtumbwi,Adamu.makerula,41,1,Kimia,08:31:00.000+03:00,13:15:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Mvua,0,0,0,0,0
+2024-04-06,3,Mtumbwi,Saidi.bakari,56,1,Kimia,07:30:00.000+03:00,13:32:00.000+03:00,Machebe,Dindi,Matakani,Maji kujaa,Mvua,0,200,0,0,200
+2024-04-07,1,Mguu,Mwamadi ,,1,Kokoro,06:46:00.000+03:00,09:46:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,0,400,0,39,439
+2024-04-07,2,Mguu,Jumaa,,1,Kokoro,06:53:00.000+03:00,09:53:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,200,0,0,0,200
+2024-04-07,1,Mtumbwi,Emedi  Frenki ,36,1,Kimia,08:30:00.000+03:00,00:10:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-04-07,2,Mtumbwi,Ramadhani  Twaha,35,1,Kokoro,08:30:00.000+03:00,00:20:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,1000,0,1000
+2024-04-07,3,Mtumbwi,Waziri  Ngozi ,40,1,Kimia,07:30:00.000+03:00,00:39:00.000+03:00,Buyuni,Dindi,Matakani,Maji Mafu,Tulivu,0,0,0,0,0
+2024-04-07,1,Mguu,Abdallah mshauri,,1,Kokoro,06:00:00.000+03:00,07:30:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,129,0,0,0,129
+2024-04-07,2,Mguu,Mbwna,,1,Kokoro,06:00:00.000+03:00,08:49:00.000+03:00,Muhembo,Mchanga,Muhembo,Maji kujaa,Tulivu,193,52,0,0,245
